@@ -888,6 +888,19 @@
         "file": "icml25-unisolver.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "算子",
+      "id": "score-replace-same-slots",
+      "name": "打分、筛除、同槽替换",
+      "when": "序列先对各块打分，低质量位置用同一个全局表示或其他候选替换，但槽位不移动。",
+      "draw": "原序列与新序列固定一列一槽；保留位置上下同形同色，低分位置先标异常，再用供体颜色替换。供体只画一次，短分支对齐被替换位置。",
+      "avoid": "不把替换误画成剪掉后压缩，不把低分判断和供体来源混成同一步。",
+      "aliases": "patch replacement; quality gating; low-score tokens; 时序缺块",
+      "asset": {
+        "file": "icml26-seer.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
