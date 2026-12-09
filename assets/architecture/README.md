@@ -139,3 +139,7 @@
 ![ReGen：多等级表征的注入口与读出端](icml26-regen.svg)
 
 [ReGen 可编辑组件](icml26-regen.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![Open-Det：视觉和文字 token 的两向对齐](icml25-open-det.svg)
+
+[Open-Det 可编辑组件](icml25-open-det.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
