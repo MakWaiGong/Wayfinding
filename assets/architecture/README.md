@@ -147,3 +147,7 @@
 ![GHOST：空间对齐的硬掩膜、透明度和前景](icml26-ghost.svg)
 
 [GHOST 可编辑组件](icml26-ghost.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![PRISM：候选轨道在同一时间轴上剪枝、分叉与收尾](icml26-prism-search.svg)
+
+[PRISM 可编辑组件](icml26-prism-search.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。

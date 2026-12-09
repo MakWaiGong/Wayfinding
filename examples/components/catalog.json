@@ -1005,6 +1005,19 @@
         "file": "icml26-ghost.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "布局",
+      "id": "prune-branch-time-bands",
+      "name": "候选搜索：同一时间轴上的剪枝与再分叉",
+      "when": "并行候选会在不同阶段被保留、删除或分叉，最终只展开少数幸存轨迹。",
+      "draw": "横轴是步骤进展、纵向是候选轨迹。剪枝用红色终止点，让被淘汰的线止于该时刻；新分叉从真实保留父状态处分出。阶段用浅色背景定位，不占一排大标题框。",
+      "avoid": "不要从被剪枝分支画出后继；不要把变宽变窄的树误作每一步等预算的模型结构。",
+      "aliases": "hierarchical search; prune and branch; inference trajectory; dynamic beam",
+      "asset": {
+        "file": "icml26-prism-search.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [

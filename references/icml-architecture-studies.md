@@ -148,3 +148,9 @@
 - [PMLR 论文](https://proceedings.mlr.press/v306/zhao26m.html) · Fig. 1–2，PDF 第 2–3 页。
 - **设计与布局**：上半图先输出二值 mask，下半图将这个结果和同一 RGB 一起送入下一模型；Alpha 与 Foreground 各有独立头。图像比较中保留同一相机与构图，读者看到的是表示变化，不是换了对象。
 - **提取的组件**：`mask-alpha-foreground-triptych`。原创杯形图元，来自任务关系，不含作者照片或生成结果。
+
+## 24｜PRISM · ICML 2026
+
+- [PMLR 论文](https://proceedings.mlr.press/v306/bai26f.html) · Fig. 2(b)，PDF 第 6 页。
+- **设计与布局**：左图说明同一提示下有多条推理轨迹，右图用纵向候选轨道和横向阶段色带表现探索、缩减及收尾；红色终止位置保留到筛选时点，新候选从幸存轨迹分叉。局部重遮蔽仅放一个展开图。
+- **提取的组件**：`prune-branch-time-bands`，减少不同阶段画成若干平级卡片的误读。
