@@ -55,3 +55,9 @@
 - 来源：[CVF 正式论文](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_AnchorSplat_Feed-Forward_3D_Gaussian_Splatting_With_3D_Geometric_Priors_CVPR_2026_paper.pdf#page=4)，Fig. 3，PDF 第 4 页。
 - **设计与布局**：原图分别给各 Gaussian 属性窄头，渲染场景在解码后真实可见；Refiner 中同时输入原 Gaussians、回投的逐视角特征误差和 Anchor Features 长旁路。需要让读者认出误差从图像格回到相同基元，不是重新预测一套几何。
 - **提取的组件**：`render-residual-backproject-to-primitive`。原创可编辑示意，不包含原图或实测数据。
+
+## HPCM · ICCV 2025
+
+- [CVF 官方论文](https://openaccess.thecvf.com/content/ICCV2025/papers/Li_Learned_Image_Compression_with_Hierarchical_Progressive_Context_Modeling_ICCV_2025_paper.pdf#page=3) · Fig. 2，PDF 第 3 页（会议页 18836）。
+- **设计与布局**：从不同通道组抽出空间格，把上一尺度已编码格放回下一尺度的对应位置；网格颜色表示尺度，格内号码另表示步骤。累计上下文用底部的一条通道连接所有阶段，不为每一步重画整个编码器。
+- **提取的组件**：`coarse-coded-cells-refill-finer-grid`。原创规律网格仅示意回填关系，不复现论文的通道分组和 11 步日程。
