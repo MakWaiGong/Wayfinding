@@ -263,3 +263,7 @@
 ![ViTaM-D：贴合与防穿透约束共用接触界面](iccv25-vitam-d.svg)
 
 [ViTaM-D 可编辑组件](iccv25-vitam-d.svg) · [ICCV 逐篇拆解](../../references/conference-architecture-studies.md)。
+
+![TopoFormer：同一图的双向展开与中轴融合](iclr26-topoformer.svg)
+
+[TopoFormer · ICLR 2026 可编辑组件](iclr26-topoformer.svg) · [ICLR 逐篇拆解](../../references/conference-architecture-studies.md)。
