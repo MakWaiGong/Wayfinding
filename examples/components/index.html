@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>架构图组件库 | 问渡</title><meta name="description" content="按绘图问题查找问渡的组件、技法和参考案例。">
+<title>科研图形库 | 问渡</title><meta name="description" content="按绘图问题查找问渡的组件、技法和参考案例。">
 <style>
 :root{color-scheme:light;--bg:#f5f3ed;--paper:#fffef9;--ink:#202a28;--muted:#52625c;--line:#cbd1c8;--accent:#28564c;--wash:#e7efe7}*{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Arial,"Noto Sans CJK SC","Microsoft YaHei",sans-serif}
@@ -25,62 +25,120 @@ h1{font-size:clamp(34px,5vw,56px);letter-spacing:-.04em;line-height:1.08;margin:
 footer{padding:20px 0 28px;color:var(--muted);font-size:12px}
 @media(max-width:680px){.wrap{width:calc(100% - 24px)}.bar{align-items:flex-start}.site-nav{gap:8px}header{grid-template-columns:1fr;align-items:start;gap:13px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.item{padding:8px}.item .picture{height:68px}.picture svg{width:100px;height:56px}}
 @media(max-width:420px){.grid{grid-template-columns:1fr}.bar{flex-direction:column;gap:5px}.stats strong{font-size:20px}}
+.library-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px}.library-nav .tabs{display:flex}.pane-note{font-size:13px;margin:2px 0 7px}.subnav{margin:2px 0 7px}.subnav:empty{display:none}
+.grid-sections section+section{margin-top:20px}.group-title{display:flex;align-items:baseline;gap:8px;margin:0 0 8px;font-size:19px}.group-title span{font-size:12px;color:var(--muted);font-weight:normal}.item .picture img{width:85%;height:78px;object-fit:contain}.item .variations{display:flex;flex-wrap:wrap;gap:5px;margin:4px 0}.variations [aria-pressed=true],#case-mode[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.source-status{font-size:12px;color:var(--muted)}.source-card .picture{background:#fff}.source-only{padding:9px 0 2px;font-size:12px;color:var(--muted)}.element-count{font-variant-numeric:tabular-nums}
+@media(max-width:600px){.library-nav{align-items:flex-start}.library-nav .tabs{margin-top:0}.item .picture img{height:56px}.group-title{font-size:17px}}
 </style></head><body><div class="wrap">
 <nav class="bar" aria-label="站点导航"><a class="brand" href="https://github.com/MakWaiGong/Wayfinding">问渡 / WAYFINDING</a><div class="site-nav"><a href="https://github.com/MakWaiGong/Wayfinding/blob/main/references/external-asset-index.md">外部素材</a><a href="https://github.com/MakWaiGong/Wayfinding/blob/main/references/icml-architecture-studies.md">ICML 拆解</a><a href="https://github.com/MakWaiGong/Wayfinding/blob/main/references/conference-architecture-studies.md">CVPR／ICCV／ICLR 拆解</a><a href="https://github.com/MakWaiGong/Wayfinding/blob/main/references/architecture-figures.md">绘图 Skill</a><a href="https://github.com/MakWaiGong/Wayfinding/tree/main/assets/architecture">源文件</a></div></nav>
-<header><div><h1>架构图组件库</h1><p class="hint">先找要表达的关系，再选组件。</p></div><div class="stats" id="stats" aria-label="库内数量"></div></header>
+<header><div><h1>科研图形库</h1><p class="hint">技法思路告诉你怎么画；元素组件给你可复用的图形和素材。</p></div><div class="stats" id="stats" aria-label="库内数量"></div></header>
 <main>
-<div class="search"><input id="q" type="search" placeholder="搜索：ICML、CVPR、ICCV、ICLR、Transformer…" aria-label="搜索组件或触发条件"><button class="light" id="clear" type="button">清空</button></div>
-<div class="tabs" id="tabs" aria-label="浏览方式"></div><div class="rail"><div id="filters" class="filters" aria-label="技法类别"></div><span class="muted" id="result" role="status">正在载入目录…</span></div>
+<div class="search"><input id="q" type="search" placeholder="搜索：小鼠、显微镜、放大展开、Transformer…" aria-label="搜索组件或触发条件"><button class="light" id="clear" type="button">清空</button></div>
+<div class="library-nav"><div class="tabs" id="tabs" aria-label="馆藏类型"></div><button class="light" id="case-mode" type="button">参考案例</button></div>
+<p class="hint pane-note" id="pane-note"></p><div class="tabs subnav" id="groups" aria-label="元素子类"></div>
+<div class="rail"><div id="filters" class="filters" aria-label="分类筛选"></div><span class="muted" id="result" role="status">正在载入目录…</span></div>
 <div id="content"></div>
 <noscript><p>本页筛选需要 JavaScript。可直接查看<a href="https://github.com/MakWaiGong/Wayfinding/blob/main/references/architecture-techniques.md">技法与触发表</a>。</p></noscript>
-</main><footer>所有预览都是可复用的示意，不是论文原图或实测数据。图源、许可和适用边界请按项目核对。</footer>
+</main><footer>可编辑图元是示意，不是论文实验结果；第三方素材单独标注作者和许可。仅有来源索引的，不提供原文件。</footer>
 </div>
 <script>
+
 (function(){
-let data,mode='组件',cat='全部';
+let data,mode='元素组件',group='全部元素',cat='全部';
 const $=id=>document.getElementById(id);
 const make=(tag,s,cls)=>{const e=document.createElement(tag);if(s!=null)e.textContent=s;if(cls)e.className=cls;return e};
-const buttons=(box,items,selected,call)=>{box.replaceChildren();items.forEach(x=>{let b=make('button',x);b.type='button';b.setAttribute('aria-pressed',String(x===selected));b.onclick=()=>{call(x);render()};box.append(b)})};
+const buttons=(box,items,selected,call,local=false)=>{box.replaceChildren();items.forEach(x=>{let b=make('button',x);b.type='button';b.setAttribute('aria-pressed',String(x===selected));b.onclick=()=>{call(x);if(!local)render()};box.append(b)})};
 const has=(obj,q)=>{const hay=JSON.stringify(obj).toLocaleLowerCase();return q.every(k=>hay.includes(k));};
-const btns=['组件','全部技法','参考案例'];
+const btns=['技法思路','元素组件'];
 const svgNS='http://www.w3.org/2000/svg';
-function card(o){
+function card(o,showAsset=true){
+ const visibleAsset=showAsset&&o.asset;
  const e=make('article',null,'item');
- if(o.asset){
+ if(visibleAsset){
   const p=make('a',null,'picture'),svg=document.createElementNS(svgNS,'svg'),u=document.createElementNS(svgNS,'use');
-  p.href='../../assets/architecture/'+o.asset.file;p.setAttribute('aria-label','打开 '+o.name+' 的 SVG 预览');svg.setAttribute('viewBox',o.asset.box);svg.setAttribute('aria-hidden','true');u.setAttribute('href','../../assets/architecture/'+o.asset.file+'#'+o.id);svg.append(u);p.append(svg);e.append(p);
+  const choices=[{name:'默认',file:o.asset.file,box:o.asset.box,symbol:o.id},...(o.asset.variants||[])].filter(s=>/^[a-z0-9-]+\.svg$/.test(s.file)&&typeof s.name==='string');
+  const choose=(v)=>{p.href='../../assets/architecture/'+v.file;p.setAttribute('aria-label','打开 '+o.name+' · '+v.name+' 的 SVG 预览');svg.setAttribute('viewBox',v.box||o.asset.box);u.setAttribute('href','../../assets/architecture/'+v.file+'#'+(v.symbol||o.id));if(choices.length>1)buttons(nav,choices.map(x=>x.name),v.name,n=>choose(choices.find(x=>x.name===n)),true);};
+  const nav=make('div',null,'variations');svg.setAttribute('aria-hidden','true');svg.append(u);p.append(svg);e.append(p);if(choices.length>1)e.append(nav);choose(choices[0]);
  }
- e.append(make('div',(o.venue?o.venue+' · ':'')+o.cat+' · '+(o.asset?'可编辑 SVG':'画法'), 'category'),make('h2',o.name));
+ e.append(make('div',(o.venue?o.venue+' · ':'')+o.cat+' · '+(visibleAsset?'可编辑 SVG':'技法'), 'category'),make('h2',o.name));
  [['触发',o.when],['画法',o.draw],['不用',o.avoid]].forEach(([k,v])=>{const p=make('p');p.append(make('strong',k+'：'),document.createTextNode(v));e.append(p)});
  const foot=make('div',null,'foot'), b=make('button','复制提示','light');b.type='button';b.onclick=async()=>{const val='遇到：'+o.when+'。用法：'+o.draw+'。不要：'+o.avoid+'。';try{await navigator.clipboard.writeText(val);b.textContent='已复制'}catch{window.prompt('复制提示词',val)}};
  foot.append(b);
- if(o.asset){const l=make('a','查看 SVG 源文件');l.href='../../assets/architecture/'+o.asset.file;foot.append(l)}
+ if(visibleAsset){const l=make('a','查看 SVG 源文件');l.href='../../assets/architecture/'+o.asset.file;foot.append(l)}
  if(typeof o.source==='string' && o.source.startsWith('https://')){const s=make('a','论文与图源');s.href=o.source;s.title=o.paper||'论文';foot.append(s);}
  e.append(foot);return e;
 }
+
+const groups=['全部元素','绘图图元','科研素材'];
+const urlOK=url=>typeof url==='string'&&url.startsWith('https://');
+const safeAsset=f=>typeof f==='string'&&/^[a-z0-9-]+\/[a-z0-9-]+\.svg$/.test(f);
+function sourceCard(o){
+ const e=make('article',null,'item source-card');
+ let selected=0;
+ const variants=(o.variants||[]).filter(v=>safeAsset(v.file));
+ const renderVariant=()=>{
+  image.src='../../assets/'+variants[selected].file; image.alt=o.name+' / '+variants[selected].name;
+  view.href=image.src;
+  direct.href=image.src;
+  original.href=variants[selected].source;
+  origin.textContent=variants[selected].name+' · '+variants[selected].license;
+  buttons(control,variants.map(v=>v.name),variants[selected].name,v=>{selected=variants.findIndex(x=>x.name===v);renderVariant()},true);
+ };
+ const view=make('a',null,'picture'),image=make('img'),control=make('div',null,'variations');
+ const foot=make('div',null,'foot'),original=make('a','查看图源'),direct=make('a','查看 SVG'),origin=make('p',null,'source-status');
+ if(variants.length){view.append(image);e.append(view);}
+ e.append(make('div',o.cat+' · '+o.kind+' · '+o.provider,'category'),make('h2',o.name),make('p',o.when));
+ if(variants.length){e.append(control,origin);foot.append(direct,original);renderVariant();}
+ else{e.append(make('p',o.license,'source-only'));if(urlOK(o.source)){original.href=o.source;foot.append(original);}}
+ e.append(foot);return e;
+}
+function section(title,count,rows,makeCard){
+ if(!rows.length)return;
+ const s=make('section'), head=make('h2',title,'group-title'),g=make('div',null,'grid');
+ head.append(make('span',count+' 项','element-count'));s.append(head,g);
+ rows.forEach(x=>g.append(makeCard(x)));$('content').append(s);
+}
 function render(){
  if(!data)return;
- buttons($('tabs'),btns,mode,v=>{mode=v;cat='全部'});
- buttons($('filters'),mode==='参考案例'?[]:['全部',...new Set(data.rules.map(x=>x.cat))],cat,v=>{cat=v});
+ buttons($('tabs'),btns,mode,v=>{mode=v;group='全部元素';cat='全部'});
+ $('case-mode').setAttribute('aria-pressed',String(mode==='参考案例'));
+ buttons($('groups'),mode==='元素组件'?groups:[],group,v=>{group=v;cat='全部'});
  const q=$('q').value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
- $('content').className=mode==='参考案例'?'cases':'grid';
- $('content').replaceChildren();
- const rs=mode==='参考案例'?data.cases.filter(c=>has({...c,names:c.rules.map(id=>data.byId[id].name)},q)):data.rules.filter(x=>(mode!=='组件'||x.asset)&&(cat==='全部'||x.cat===cat)&&has(x,q));
- $('result').textContent=rs.length+' 项';
- if(!rs.length){$('content').append(make('p','没有找到匹配项。可切换到「全部技法」，或试试更短的关键词。','muted'));return;}
- if(mode!=='参考案例'){rs.forEach(o=>$('content').append(card(o)));return;}
- rs.forEach(o=>{
-  const e=make('div',null,'case');e.append(make('strong',o.id),make('span',o.note));const tags=make('div',null,'tags');
-  o.rules.forEach(id=>{const b=make('button',data.byId[id].name,'light tag');b.type='button';b.onclick=()=>{mode='全部技法';cat='全部';$('q').value=id;render()};tags.append(b)});
-  e.append(tags);$('content').append(e);
+ let all,source=[];
+ if(mode==='元素组件'){all=group==='科研素材'?[]:data.rules.filter(x=>x.asset);source=group==='绘图图元'?[]:data.external;}
+ else if(mode==='技法思路'){all=data.rules;}
+ else{all=data.cases;}
+ let caps=[];
+ if(mode!=='参考案例')caps=['全部',...new Set([...all,...source].map(x=>x.cat))];
+ buttons($('filters'),caps,cat,v=>{cat=v});
+ $('pane-note').textContent=mode==='技法思路'?'看什么时候用、为什么这样画；不要求每条技法都有一张 SVG。':mode==='元素组件'?'绘图图元用于搭架构；科研素材用于画真实对象。不同变体仍算同一组件。':'按已读案例查相关技法；案例不计作新组件。';
+ const el=$('content');el.replaceChildren();el.className=mode==='元素组件'?'grid-sections':mode==='参考案例'?'cases':'grid';
+ const picks=all.filter(x=>(cat==='全部'||x.cat===cat)&&has(mode==='参考案例'?{...x,names:x.rules.map(id=>data.byId[id]?.name)}:x,q));
+ const supplies=source.filter(x=>(cat==='全部'||x.cat===cat)&&has(x,q));
+ $('result').textContent=(picks.length+supplies.length)+' 项';
+ if(!picks.length&&!supplies.length){
+  el.append(make('p','当前类别没有匹配项。试试更短的词，或切回全部元素。','muted'));return;
+ }
+ if(mode==='元素组件'){
+  section('绘图图元',picks.length,picks,x=>card(x));
+  section('科研素材',supplies.length,supplies,sourceCard);
+  return;
+ }
+ if(mode==='技法思路'){picks.forEach(o=>el.append(card(o,false)));return;}
+ picks.forEach(o=>{
+  const e=make('div',null,'case'); e.append(make('strong',o.id),make('span',o.note));
+  const tg=make('div',null,'tags');
+  o.rules.forEach(id=>{const b=make('button',data.byId[id]?.name||id,'light tag');b.type='button';b.onclick=()=>{mode='技法思路';cat='全部';$('q').value=id;render()};tg.append(b)});
+  e.append(tg);el.append(e);
  });
 }
-$('q').addEventListener('input',render);
-$('clear').onclick=()=>{$('q').value='';$('q').focus();render()};
+$('case-mode').onclick=()=>{mode=mode==='参考案例'?'元素组件':'参考案例';group='全部元素';cat='全部';render()};
+$('q').addEventListener('input',()=>{cat='全部';render()});
+$('clear').onclick=()=>{$('q').value='';cat='全部';$('q').focus();render()};
 fetch('catalog.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(x=>{
- data=x;data.byId=Object.fromEntries(data.rules.map(r=>[r.id,r]));
- [[data.rules.filter(r=>r.asset).length,'可编辑组件'],[data.rules.length,'触发规则'],[data.cases.length,'参考案例']].forEach(([n,k])=>{const e=make('span');e.append(make('strong',n),document.createTextNode(k));$('stats').append(e)});
+ data=x;data.external=x.external||[];data.byId=Object.fromEntries(data.rules.map(r=>[r.id,r]));
+ [[data.rules.filter(r=>r.asset).length,'绘图图元'],[data.external.length,'科研素材条目'],[data.rules.length,'技法条目']].forEach(([n,k])=>{const e=make('span');e.append(make('strong',n),document.createTextNode(k));$('stats').append(e)});
  render();
-}).catch(()=>{$('result').textContent='目录暂时未载入';const a=make('a','改在 GitHub 阅读技法与触发条件');a.href='https://github.com/MakWaiGong/Wayfinding/blob/main/references/architecture-techniques.md';$('content').append(a)});
+}).catch(()=>{$('result').textContent='目录暂时未载入';const a=make('a','在 GitHub 查看技法和素材');a.href='https://github.com/MakWaiGong/Wayfinding/blob/main/references/architecture-techniques.md';$('content').append(a)});
 })();
 </script></body></html>
