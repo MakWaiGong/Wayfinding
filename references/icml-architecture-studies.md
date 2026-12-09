@@ -11,3 +11,10 @@
   - `token-neuron-two-axis`：确有行、列两种选择，且后一个依赖前一个；不能当作 Q×K 注意力图。
   - `prefill-decode-carry`：跨阶段交付的两类持久状态各有用途；阶段仅存在时间顺序但无状态复用时不画。
   - `same-image-question-mask`：同一输入、不同问题改变保留位置；不同输入不冒充同尺度空间对照。
+
+## 02｜Learning to (Learn at Test Time): RNNs with Expressive Hidden States
+
+- 来源：[ICML 2025 / PMLR 正式版](https://proceedings.mlr.press/v267/sun25h.html)，PDF **Fig. 2（第 3 页）**、**Fig. 3（第 4 页）**，对应 §2.1、§2.4。原图和图注均已核对。
+- 作者的取舍：Fig. 2 先用一条共享的“输入→状态→输出”时间骨架对齐概念，再通过表格把 RNN、Self-attention 和 TTT 的初始化、更新、读出与代价放到同一套坐标，不为每个模型画一张完整架构。Fig. 3 只展开第一个 mini-batch：同一批梯度读取固定参考状态，但各步的前缀累积状态和各自的输出仍是不同对象。
+- 设计经验：如果主要区别是规则而非模块拓扑，画一次共同骨架，再比较规则，信息密度比画三条重复主干高。并行计算和串行累积同时存在时，分别画成上方共享参考线和中间前缀状态线；用不同位置表达不同依赖，不靠一个“并行”标签。
+- 新件：[原创 SVG](../assets/architecture/icml25-ttt.svg)：`state-update-readout-grid`（多个方法有可比的共同状态接口）；`shared-anchor-prefix-update`（局部计算共享不变参考态，但后续状态逐步累积）。若局部梯度实际依赖刚更新的状态，不套并行参考线。
