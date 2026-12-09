@@ -901,6 +901,19 @@
         "file": "icml26-seer.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "布局",
+      "id": "typed-interleaving-roundtrip",
+      "name": "有序交错输入与输出：分编、合流、再解码",
+      "when": "输入与输出都是多模态交错序列，共用主干但各模态编码和解码不同。",
+      "draw": "先画一条带真实短文字与小波形的交错带，两种类型沿编码两路到一根混合 token 条，再经共享主干；输出重用同样颜色，但排列与数量允许改变。",
+      "avoid": "不把交错序列画成文本全在前、时序全在后；共享主干只画一次，输出也不要强行镜像输入。",
+      "aliases": "interleaved text and timeseries; mixed-order token; modality-specific decoding",
+      "asset": {
+        "file": "icml26-tsllm.svg",
+        "box": "0 0 180 110"
+      }
     }
   ],
   "cases": [
