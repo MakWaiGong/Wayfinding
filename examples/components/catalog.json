@@ -940,6 +940,19 @@
         "file": "icml26-sam-audio.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "数据",
+      "id": "cross-view-patch-pair",
+      "name": "同一物体的跨视角补丁对应",
+      "when": "不同视图的图像位置不同，却需要表达两块 patch 指向同一个三维局部。",
+      "draw": "两个视图里保留可辨认的共同物体，薄网格在图像内；同色边框圈出对应 patch，亮线端点接到两个被选局部。旁边只放真正用于计算对应的额外信息。",
+      "avoid": "不要只画两个同色格而不保留场景线索；不要让两个格子占相同像素位置，也不要为连线拥挤把图像位置标记挪到框外。",
+      "aliases": "cross-view correspondence; patch matching; 同物跨视图; image pair",
+      "asset": {
+        "file": "icml26-hatch.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
