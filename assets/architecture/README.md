@@ -71,3 +71,7 @@
 ![TurboGS：共享投影和梯度流原创示意](icml26-turbogs.svg)
 
 [TurboGS 可编辑组件](icml26-turbogs.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![TabICL：表格轴切换与带标签上下文原创示意](icml25-tabicl.svg)
+
+[TabICL 可编辑组件](icml25-tabicl.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
