@@ -116,3 +116,8 @@
 - [PMLR 论文](https://proceedings.mlr.press/v306/gong26g.html) · Fig. 3，PDF 第 4 页。
 - **设计与布局**：底排用帧、波形、文本区分模态，进入共同编码后沿原列向上流动。音频和视频加入同一 Top‑K 打分池；文本原样通过。最后用虚线槽提醒被裁掉的位置，实际序列只保留选中的 token 和原位置索引。
 - **提取的组件**：`joint-topk-original-indices`，用于区分“移除 token”与“改变剩余 token 的时间坐标”；与 SEER 的同槽替换不同。
+### 21. ReGen · ICML 2026
+
+- [PMLR 论文](https://proceedings.mlr.press/v306/lee26f.html) · Fig. 1(a–b)，PDF 第 3 页。
+- **设计与布局**：两种模型使用相同高度和方向的层叠，便于定位变化；提出的方法把语义、频谱、波形沿层级分开注入，从上方不同端口读出，且颜色从提示延续到读出。最右方独立机制小图不打断两列架构对照。
+- **提取的组件**：`hierarchical-representation-taps`，示例使用简化的三层注入/读出关系，而非复刻原图的精确层号。
