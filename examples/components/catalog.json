@@ -1164,6 +1164,22 @@
       "venue": "CVPR",
       "paper": "VGGT",
       "source": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_VGGT_Visual_Geometry_Grounded_Transformer_CVPR_2025_paper.pdf#page=3"
+    },
+    {
+      "cat": "算子",
+      "id": "typed-tracker-state-residual-loop",
+      "name": "位置、置信度、可见性分别残差更新",
+      "when": "迭代跟踪器同时维护坐标和两种含义不同的质量状态，更新后将整组状态反馈下一轮。",
+      "draw": "三行分别画位置（小图与偏移点）、置信度和可见性（不同刻度或图形），残差与当前值逐行对应；三行只接一条共用反馈回路。末端仍保留三个输出，不把两个质量量混成一个。",
+      "avoid": "不把低置信度画成必定被遮挡；若质量量在内部是 logits，避免把环中的读数标成概率。",
+      "aliases": "track residual update; visibility vs confidence; iterative state tuple",
+      "asset": {
+        "file": "iccv25-cotracker3.svg",
+        "box": "0 0 190 92"
+      },
+      "venue": "ICCV",
+      "paper": "CoTracker3",
+      "source": "https://openaccess.thecvf.com/content/ICCV2025/papers/Karaev_CoTracker3_Simpler_and_Better_Point_Tracking_by_Pseudo-Labelling_Real_Videos_ICCV_2025_paper.pdf#page=4"
     }
   ],
   "cases": [

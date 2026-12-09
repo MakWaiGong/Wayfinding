@@ -7,3 +7,9 @@
 - 来源：[CVF 正式论文](https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_VGGT_Visual_Geometry_Grounded_Transformer_CVPR_2025_paper.pdf#page=3)，Fig. 2，PDF 第 3 页。
 - **设计与布局**：原图先保持帧 token 顺序并插入相机 token，再通过一个全局罩与若干局部罩来区分作用范围；相机 token 最后与所有 patch token 分开送头，摄像机、深度、点图等用各自的真实输出做终点。
 - **提取的组件**：`same-token-bank-alternating-scope`。原创可编辑示意，不包含原图或实测数据。
+
+## CoTracker3 · ICCV 2025
+
+- [CVF 官方论文](https://openaccess.thecvf.com/content/ICCV2025/papers/Karaev_CoTracker3_Simpler_and_Better_Point_Tracking_by_Pseudo-Labelling_Real_Videos_ICCV_2025_paper.pdf#page=4) · Fig. 2，PDF 第 4 页（会议页 6016）。
+- **设计与布局**：图上排固定查询帧的高亮窗口，再把同一窗口与每帧当前估计处的特征窗口相对照；下排让位置、置信度和可见性形成同一个迭代状态，沿一条回线传回去。输出的置信度、可见性才过 sigmoid，不能用同一个“质量”框抹平。
+- **提取的组件**：`typed-tracker-state-residual-loop`。原创短路径和状态示意，不含论文视频帧，主表达是三元组迭代状态而非单次跨帧点轨迹。

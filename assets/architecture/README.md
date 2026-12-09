@@ -195,3 +195,7 @@
 ![VGGT：同一批 token 交替看全局和单帧](cvpr25-vggt.svg)
 
 [VGGT 可编辑组件](cvpr25-vggt.svg) · [CVPR 逐篇拆解](../../references/conference-architecture-studies.md)。
+
+![CoTracker3：三种跟踪状态分别更新再共同反馈](iccv25-cotracker3.svg)
+
+[CoTracker3 可编辑组件](iccv25-cotracker3.svg) · [ICCV 逐篇拆解](../../references/conference-architecture-studies.md)。
