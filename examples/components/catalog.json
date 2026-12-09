@@ -1109,6 +1109,19 @@
         "file": "icml26-usmoe.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "数据",
+      "id": "query-point-to-trajectory-with-occlusion",
+      "name": "查询点展开为跨帧轨迹，遮挡用断段",
+      "when": "模型从一个坐标和时间查询，输出同一点贯穿多帧的位置与可见性。",
+      "draw": "将画面按时间轻叠，查询点在其所属帧用空心环定位；同色路径将对应点串起来。被遮挡的位置仍保留对应时间，按实际输出改用虚线或降低透明度。",
+      "avoid": "不要让每一帧各画一个身份不同的点；不要把看不见误画成轨迹被删除，或把可见性和重建误差共用颜色。",
+      "aliases": "point query; video trajectory; occlusion flag; frame stack",
+      "asset": {
+        "file": "icml25-trajan.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [

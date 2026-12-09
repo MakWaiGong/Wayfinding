@@ -196,3 +196,9 @@
 - [PMLR 论文](https://proceedings.mlr.press/v306/do26b.html) · Fig. 2，PDF 第 5 页。
 - **设计与布局**：图左上下并排分别让一个 token 选专家、让一个专家选 token，图右把两维合一张着色矩阵。核心差异在预算/筛选沿着哪个轴，不需要重画三套专家网络。
 - **提取的组件**：`routing-budget-row-column-joint`。对照共用同一输入与专家坐标，示例预算为图元演示，不复刻论文路由。
+
+## 32｜TRAJAN · ICML 2025
+
+- [PMLR 论文](https://proceedings.mlr.press/v267/allen25a.html) · Fig. 1（第 2 页）、Fig. 2（第 4 页）。
+- **设计与布局**：架构图分轨迹编码器和查询点解码器，固定大小的运动 latent 是明确的交接物；查询一处，输出一条贯穿帧的轨迹及遮挡指标。机制画法可借 Fig. 1 让轨迹穿过帧，而非把轨迹变成抽象线条。原 Fig. 1 的红蓝表示重建误差，不表示遮挡。
+- **提取的组件**：`query-point-to-trajectory-with-occlusion`，将空间位置和可见性联合表达，节点和帧均为原创示例。

@@ -179,3 +179,7 @@
 ![USMoE：三类路由预算放到同一输入 × 专家坐标](icml26-usmoe.svg)
 
 [USMoE 可编辑组件](icml26-usmoe.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![TRAJAN：查询点、跨帧轨迹与遮挡](icml25-trajan.svg)
+
+[TRAJAN 可编辑组件](icml25-trajan.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
