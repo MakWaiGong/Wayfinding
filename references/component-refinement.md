@@ -55,7 +55,7 @@
 | `mixture-target-residual-same-time` | [SVG](../assets/architecture/icml26-sam-audio.svg) | 已精修 | 按逐时刻相加生成混合轨道，三轨共用时间窗口与对齐线 |
 | `cross-view-patch-pair` | [SVG](../assets/architecture/icml26-hatch.svg) | 已精修 | 跨视图复用同一表面，标记位置随视角改变，连线落在被圈局部 |
 | `joint-topk-original-indices` | [SVG](../assets/architecture/icml26-echoingpixels.svg) | 已精修 | 按统一分数预算保留原位索引，把未进预算的旁路位独立标出 |
-| `hierarchical-representation-taps` | [SVG](../assets/architecture/icml26-regen.svg) | 待精修 | — |
+| `hierarchical-representation-taps` | [SVG](../assets/architecture/icml26-regen.svg) | 已精修 | 用一条 DiT 堆栈定位三层提示入口与三种向量场读出，区分时域波形、频谱与语义表示 |
 | `asymmetric-bidirectional-token-align` | [SVG](../assets/architecture/icml25-open-det.svg) | 已精修 | 用两组不同长度的 token 及 4×6 图文分数阵，分开标出两种对齐方向 |
 | `mask-alpha-foreground-triptych` | [SVG](../assets/architecture/icml26-ghost.svg) | 已精修 | 用同一组像素计算二值轮廓、连续透明度与前景 RGB 乘透明度 |
 | `prune-branch-time-bands` | [SVG](../assets/architecture/icml26-prism-search.svg) | 已精修 | 分叉和剪枝直接作用于示例 token 串，保留对象身份与共享前缀 |
