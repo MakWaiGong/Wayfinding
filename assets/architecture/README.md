@@ -235,3 +235,7 @@
 ![DiSCO：保留原索引的可追溯证据子表](icml26-disco.svg)
 
 [DiSCO / Table-GLS 可编辑组件](icml26-disco.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![HPCM：粗尺度格回填到细尺度对应格](iccv25-hpcm.svg)
+
+[HPCM 可编辑组件](iccv25-hpcm.svg) · [ICCV 逐篇拆解](../../references/conference-architecture-studies.md)。
