@@ -101,3 +101,8 @@
 - [PMLR 论文](https://proceedings.mlr.press/v306/yang26ac.html) · Fig. 3，PDF 第 4 页。
 - **设计与布局**：总图只展开三维 Transformer 块，把每一层的注意力操作在右侧对到一个张量切片。三个小立方体不是三种输入，而是同一个张量沿变量、时间、上下文三个轴分别计算。可重用的原则是**固定投影，让变化只发生在被操作的轴**。
 - **提取的组件**：`fixed-tensor-three-axis-attention`。图元按变量→时间→上下文排列，其他任务可按实际顺序调整。
+### 18. SAM Audio · ICML 2026
+
+- [PMLR 论文](https://proceedings.mlr.press/v306/shi26u.html) · Fig. 1，PDF 第 3 页。
+- **设计与布局**：主图输入里同时看见影像和波形；不同提示有各自形状，通过短支线收进共享模型。解码器上下分别放目标和残余波形，把“输出不是单一路径”直接画出来。
+- **提取的组件**：`mixture-target-residual-same-time`，通用合成波形；可迁移到频谱分离、去噪余项诊断等，不假装实测。
