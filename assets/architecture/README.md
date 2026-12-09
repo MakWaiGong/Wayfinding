@@ -279,3 +279,7 @@
 ![Score-Fusion：两组正交切片回到同一体坐标](icml25-score-fusion.svg)
 
 [Score-Fusion 可编辑组件](icml25-score-fusion.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![NeST：粗细两层共享时间刻度、预测窗错开](icml26-nest.svg)
+
+[NeST 可编辑组件](icml26-nest.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。

@@ -1488,6 +1488,19 @@
         "file": "icml25-score-fusion.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "布局",
+      "id": "two-resolution-offset-forecast-windows",
+      "name": "粗细两层用同一时钟，预测窗错开",
+      "when": "高层先给更长/更靠后的引导，低层在另一时窗预测，读者必须能判断未来信息从何而来。",
+      "draw": "在同一时间刻度上下画粗粒度波形与细粒度样本。实测、已预测用于下一层的输入、待预测使用三种边界状态；上下错位的窗口按真实时间段对齐。",
+      "avoid": "不要把不同范围的将来画成一个对齐输出，不要把评测真值暗示为推理输入，不要用同色框混淆训练和推理可见性。",
+      "aliases": "nested forecasting; dual-horizon; regional guidance; staggered forecast window",
+      "asset": {
+        "file": "icml26-nest.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
