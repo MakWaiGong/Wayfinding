@@ -99,3 +99,7 @@
 ![Segment Anyword：同词掩膜与局部可优化状态](icml25-segment-anyword.svg)
 
 [Segment Anyword 可编辑组件](icml25-segment-anyword.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![WorldMirror：分视图 token 包和多头输出墙](icml26-worldmirror.svg)
+
+[WorldMirror 可编辑组件](icml26-worldmirror.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
