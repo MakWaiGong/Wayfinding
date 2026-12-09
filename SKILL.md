@@ -9,7 +9,9 @@ description: 为科研组会、阶段汇报、答辩和研究研讨整理证据�
 
 ## 0｜判定交付
 
-当前只执行**进展汇报**；**文献分享**保留为占位，不自动套用进展汇报流程。
+- **进展汇报**：使用本技能的 [进展汇报模块](references/progress-modules.md)；不要把目录模板化。
+- **文献分享 / 单篇**：借用 [Sounding 的单篇「测深」](https://github.com/MakWaiGong/sounding#1-sounding-论文阅读法)，按论文类型组织问题、证据图、结论与边界。问渡只把读后的证据变成能放映、能讨论的页面，不另造阅读骨架。
+- **文献分享 / 多篇**：先测深，再借用 [Sounding 的多篇「观潮」](https://github.com/MakWaiGong/sounding/blob/main/reference-wave.md)；按共同问题横向比较证据、能力与分歧，不把多篇分享做成逐篇摘要串讲。专用页面样式与细则仍留待讨论。
 
 | 要做什么 | 交付 |
 | --- | --- |
