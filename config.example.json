@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "timezone": "Asia/Shanghai",
+  "projects": {
+    "example-project": {
+      "source": {
+        "transport": null,
+        "via_device": null,
+        "ssh_host_alias": null,
+        "remote_workdir": null,
+        "repository_url": null
+      },
+      "schedule": {
+        "provider": null,
+        "url": null,
+        "event_query": null
+      },
+      "progress_log": {
+        "provider": null,
+        "url": null
+      },
+      "archive": {
+        "destination": "progress_log",
+        "files": [
+          "html",
+          "md"
+        ],
+        "publish_to_github": false
+      }
+    }
+  }
+}
