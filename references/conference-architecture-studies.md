@@ -19,3 +19,9 @@
 - [ICLR 正式版](https://proceedings.iclr.cc/paper_files/paper/2025/file/722fcbc1a6667f2075d75ea79a1b3552-Paper-Conference.pdf#page=4) · Fig. 3，第 4 页。
 - **设计与布局**：图像只入一次，视觉编码后才出现粗细可选的 token 组。套娃隐喻放在序列边上，控制器指向组，不指向下游 LLM；右侧文本提示保持独立。图元把层级改画为对齐的嵌套条，不重用原图素材。
 - **提取的组件**：`nested-granularity-budget-selector`，原创示意，可替换示例配色和对象。
+
+## DAM4SAM · CVPR 2025
+
+- 来源：[CVF 正式论文](https://openaccess.thecvf.com/content/CVPR2025/papers/Videnovic_A_Distractor-Aware_Memory_for_Visual_Object_Tracking_with_SAM2_CVPR_2025_paper.pdf#page=4)，Fig. 2，PDF 第 4 页。
+- **设计与布局**：改造点不是模型整体：左图让一排带时间戳的槽位直接面对当前帧；右图维持固定初始帧，把两条 FIFO 用边界和标签分开，并把旧的始终更新换成有条件的管理。逐帧更新和事件记忆的差异由结构可见。
+- **提取的组件**：`fixed-anchor-event-and-time-buffers`。原创可编辑示意，不包含原图或实测数据。

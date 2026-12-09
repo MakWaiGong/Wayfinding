@@ -1196,6 +1196,22 @@
       "venue": "ICLR",
       "paper": "Matryoshka Multimodal Models · ICLR 2025",
       "source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/722fcbc1a6667f2075d75ea79a1b3552-Paper-Conference.pdf#page=4"
+    },
+    {
+      "cat": "布局",
+      "id": "fixed-anchor-event-and-time-buffers",
+      "name": "固定锚点、事件队列与近期队列的对照",
+      "when": "对比以时间推进的原缓存与把关键事件单独写入的缓存；固定锚点不参与出队。",
+      "draw": "两排按同一栅格放固定锚点和本次输入。普通方案以连续括线圈出 FIFO；分流方案为事件槽和近期槽留明确间隔，从新输入的写入策略画出两路回边。",
+      "avoid": "不要给事件槽画固定时间戳，亦不要让两条回边暗示每次都双写；读出箭头和写入箭头用不同端口。",
+      "aliases": "event memory; fixed anchor; FIFO; distractor memory; dual buffer",
+      "asset": {
+        "file": "cvpr25-damsam.svg",
+        "box": "0 0 206 104"
+      },
+      "venue": "CVPR",
+      "paper": "DAM4SAM",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/papers/Videnovic_A_Distractor-Aware_Memory_for_Visual_Object_Tracking_with_SAM2_CVPR_2025_paper.pdf#page=4"
     }
   ],
   "cases": [
