@@ -121,3 +121,8 @@
 - [PMLR 论文](https://proceedings.mlr.press/v306/lee26f.html) · Fig. 1(a–b)，PDF 第 3 页。
 - **设计与布局**：两种模型使用相同高度和方向的层叠，便于定位变化；提出的方法把语义、频谱、波形沿层级分开注入，从上方不同端口读出，且颜色从提示延续到读出。最右方独立机制小图不打断两列架构对照。
 - **提取的组件**：`hierarchical-representation-taps`，示例使用简化的三层注入/读出关系，而非复刻原图的精确层号。
+### 22. Open-Det · ICML 2025
+
+- [PMLR 论文](https://proceedings.mlr.press/v267/cao25h.html) · Fig. 2 右下角，PDF 第 4 页。
+- **设计与布局**：主图左端用同一照片展示输入与带框输出，推理分支与右边灰色训练对齐区域分开。右下只展开最需要解释的两流对齐：查询和文本 token 规模不同，两个方向分成各自的窄线，不用一个泛泛的 Fusion 框。
+- **提取的组件**：`asymmetric-bidirectional-token-align`。默认只表达两方向，不默认添加论文训练分支。
