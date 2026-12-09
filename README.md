@@ -54,7 +54,7 @@
 
 [打开交互演示](https://makwaigong.github.io/Wayfinding/examples/rnaloc/) 可直接在浏览器运行；[HTML 源文件](examples/rnaloc/index.html)也可下载离线使用。
 
-## 架构图组件库 · 11 个可编辑组件
+## 架构图组件库
 
 | 分类 | 目前收录 |
 | --- | --- |
@@ -62,9 +62,14 @@
 | **知识图与多模态输入 · 4** | 根节点邻域、关系边计数、属性二值槽、只补缺失槽 |
 | **张量与运算 · 4** | token 矩阵、残差相加、嵌套窄算子组、注意力 query 行 |
 
+| **布局与 Transformer 变体 · 6** | 全局阶段带、冻结／更新交接、侧边展开、Pre-LN、Post-LN、交叉注意力 |
+| **存储 · 2** | 数据库、数据库检索 |
+
 ![分布示意组件](assets/architecture/distribution.svg)
 
 ![知识图数据与算子组件](assets/architecture/graph-tensors.svg)
+
+**[打开组件库网页](https://makwaigong.github.io/Wayfinding/examples/components/)**（可搜索 **19 个可编辑组件、52 条触发规则、62 张参考案例的画法索引**）。
 
 [组件目录与用法](assets/architecture/README.md) · [分布 SVG](assets/architecture/distribution.svg) · [图数据和算子 SVG](assets/architecture/graph-tensors.svg) · [架构图绘制与验收](references/architecture-figures.md)
 
