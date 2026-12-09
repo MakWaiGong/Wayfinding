@@ -1318,6 +1318,22 @@
         "file": "icml26-disco.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "数据",
+      "id": "coarse-coded-cells-refill-finer-grid",
+      "name": "粗尺度已解码格回填到细格",
+      "when": "分层编码或生成中，粗层格被回填至下一细层的对应位置，并用它们作为尚未编码格的上下文。",
+      "draw": "画尺寸递增的网格；已编码的格保持原色和编号，映射到更细网格里正确的原位。当前才出现的格换一色，等待格留浅底；下方可加一根贯穿阶段的上下文线。",
+      "avoid": "不要用整图变大暗示插值铺值；不要把颜色同时用来表示编码时刻和数值大小。",
+      "aliases": "hierarchical coding; coarse-to-fine refill; decoded latent cells; context causality",
+      "asset": {
+        "file": "iccv25-hpcm.svg",
+        "box": "0 0 190 98"
+      },
+      "venue": "ICCV",
+      "paper": "HPCM",
+      "source": "https://openaccess.thecvf.com/content/ICCV2025/papers/Li_Learned_Image_Compression_with_Hierarchical_Progressive_Context_Modeling_ICCV_2025_paper.pdf#page=3"
     }
   ],
   "cases": [
