@@ -244,3 +244,9 @@
 - [PMLR 论文](https://proceedings.mlr.press/v306/ai26f.html) · Fig. 1，PDF 第 4 页。
 - **设计与布局**：上方单独展示从节点序列到区域代表曲线的过程；下方两条路线仍画真实的时间窗而不是只有模块名。节点已有历史、粗区域的未来引导和更远的区域输出落在不同时段；图例分清已滚动预测的输入与真实数据。
 - **提取的组件**：`two-resolution-offset-forecast-windows`。只示范时窗关系，不复刻全部训练与跨尺度模型。
+
+## 40｜PnP-Corrector · ICML 2026
+
+- [PMLR 论文](https://proceedings.mlr.press/v306/wu26bo.html) · Fig. 3 中部，PDF 第 5 页；对应 §4.2 的 Axially-Gated Block。
+- **设计与布局**：主图给整体进出与可见的投影/回写，左边两个窄详图才拆几何平流和门控算子。中间两个横/纵卷积显露作用轴，再汇总、门控、归一化，不靠两只同名盒子表达不同维度。
+- **提取的组件**：`axial-depthwise-kernels-gated-mix`，只显示卷积核方向与门控位置，省略正常化及残差细节。

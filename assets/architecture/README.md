@@ -283,3 +283,7 @@
 ![NeST：粗细两层共享时间刻度、预测窗错开](icml26-nest.svg)
 
 [NeST 可编辑组件](icml26-nest.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![PnP-Corrector：两组窄卷积核与门控混合](icml26-pnp-corrector.svg)
+
+[PnP-Corrector 可编辑组件](icml26-pnp-corrector.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。

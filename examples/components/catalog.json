@@ -1501,6 +1501,19 @@
         "file": "icml26-nest.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "算子",
+      "id": "axial-depthwise-kernels-gated-mix",
+      "name": "横向核与纵向核分别作用，再门控混合",
+      "when": "空间算子分解为横/纵两个窄核并行运算，且混合后才有门控或残差加回。",
+      "draw": "画两张等坐标的局部网格，分别高亮一整行和一整列；在分支会合处写核的形状，门从局部短线插入。保留残差的旁路，不把每行算子都画成文字卡片。",
+      "avoid": "并行操作不要画成连续串行；若门控发生在混合后，不画成分别对两个分支门控。",
+      "aliases": "axial gated block; depthwise separable kernels; row and column kernel; spatial gating",
+      "asset": {
+        "file": "icml26-pnp-corrector.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
