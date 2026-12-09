@@ -96,3 +96,8 @@
 - [PMLR 论文](https://proceedings.mlr.press/v306/parker26a.html) · Fig. 1，PDF 第 4 页。
 - **设计与布局**：把交错的蓝／绿片段直接排到序列里，保留原位置；编码、混合主干、解码上下相接。颜色说明类型而非阶段。输出也是交错类型，但片段数与宽度不绑定输入。
 - **提取的组件**：`typed-interleaving-roundtrip`，短句和波形均为通用占位。
+### 17. Baguan-TS · ICML 2026
+
+- [PMLR 论文](https://proceedings.mlr.press/v306/yang26ac.html) · Fig. 3，PDF 第 4 页。
+- **设计与布局**：总图只展开三维 Transformer 块，把每一层的注意力操作在右侧对到一个张量切片。三个小立方体不是三种输入，而是同一个张量沿变量、时间、上下文三个轴分别计算。可重用的原则是**固定投影，让变化只发生在被操作的轴**。
+- **提取的组件**：`fixed-tensor-three-axis-attention`。图元按变量→时间→上下文排列，其他任务可按实际顺序调整。
