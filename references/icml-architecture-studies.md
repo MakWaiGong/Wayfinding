@@ -51,3 +51,8 @@
 - [PMLR 论文](https://proceedings.mlr.press/v306/yuan26d.html) · Fig. 2(a–c)，PDF 第 4 页。
 - **设计与布局**：先用两条同色映射说明“分布 → 空间中的一个对象”，再把目标加噪的路径放在去噪器上方，未加噪参考从右侧进入；最后只展开两路在算子里的联合计算，不把三种层级平铺成同一种步骤。代码字段不必进总图。
 - **提取的组件**：`distribution-code-color-continuity`、`target-only-noise-control-bypass`。均是新画的通用图元，不包含论文原图或实测数据。
+### 08. GraphGPT · ICML 2025
+
+- [PMLR 论文](https://proceedings.mlr.press/v267/zhao25r.html) · Fig. 1，PDF 第 3 页。
+- **设计与布局**：最左边留给可辨认的小图，从一次具体走访读出序列。三种属性排法都从同一个编号序列分叉，右边用紧凑的矩阵、长条对比容量与位置；不画三个独立的输入图。
+- **提取的组件**：`graph-walk-identity-to-token`。原创示意改用小型通用拓扑，并用颜色强化重复访问不等于新身份。
