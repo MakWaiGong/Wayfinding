@@ -31,3 +31,9 @@
 - [ICLR 正式版](https://proceedings.iclr.cc/paper_files/paper/2025/file/e32aefe039c94b95505b243e4cff8aa2-Paper-Conference.pdf#page=4) · Fig. 2(b–c)，第 4 页。
 - **设计与布局**：在 (b) 用横向回路交代上一层重构量怎样从输入扣除，再把残差交给下一层；在 (c) 单独展开低帧率编码器、量化与上采样，不在主图重复五个子算子。图元固定时间跨度，以格宽表达帧率，抽象重画该因果关系。
 - **提取的组件**：`multirate-quantization-residual-steps`，原创示意，可替换示例配色和对象。
+
+## DreamCube · ICCV 2025
+
+- [CVF 官方论文](https://openaccess.thecvf.com/content/ICCV2025/papers/Huang_DreamCube_RGB-D_Panorama_Generation_via_Multi-plane_Synchronization_ICCV_2025_paper.pdf#page=5) · Fig. 4，PDF 第 5 页（会议页 24926）。
+- **设计与布局**：作者不是把 RGB、深度、位置和掩膜放成四个文字框，而是重复同一六面展开形状，读者可逐面看见不同模态对应同一坐标；训练与推理两行同向排列，重用网络形状，只替换条件覆盖与收尾箭头。
+- **提取的组件**：`fixed-cubemap-net-four-encodings`。原创配色和小线条，不含作者的场景图；掩膜用点标已知面，不规定模型里的黑白数值。

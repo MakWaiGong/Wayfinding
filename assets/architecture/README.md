@@ -211,3 +211,7 @@
 ![HALL‑E：不同帧率上的残差量化](iclr25-halle.svg)
 
 [HALL-E · ICLR 2025 可编辑组件](iclr25-halle.svg) · [ICLR 逐篇拆解](../../references/conference-architecture-studies.md)。
+
+![DreamCube：固定展开拓扑的 RGB、深度、位置、掩膜对齐](iccv25-dreamcube.svg)
+
+[DreamCube 可编辑组件](iccv25-dreamcube.svg) · [ICCV 逐篇拆解](../../references/conference-architecture-studies.md)。

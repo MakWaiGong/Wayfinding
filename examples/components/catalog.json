@@ -1228,6 +1228,22 @@
       "venue": "ICLR",
       "paper": "HALL-E · ICLR 2025",
       "source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/e32aefe039c94b95505b243e4cff8aa2-Paper-Conference.pdf#page=4"
+    },
+    {
+      "cat": "数据",
+      "id": "fixed-cubemap-net-four-encodings",
+      "name": "同一立方体展开图承载四种编码",
+      "when": "模型在立方体多面上联合处理 RGB、深度、位置和已知区域标记，且各分支需要逐面对应。",
+      "draw": "四种面板用完全同样的六面展开、面编号和朝向。RGB 画具体边界，深度用单调阶，位置用方向色，掩膜仅编码已知/待生成。网络入口把它们并排放入同一个细边界。",
+      "avoid": "不要把六面并成无朝向含义的六张卡，也不要把未观测的面提前填成预测成品；具体的零/一约定以代码为准。",
+      "aliases": "cubemap net; six face alignment; RGB depth positional encoding; unknown face mask",
+      "asset": {
+        "file": "iccv25-dreamcube.svg",
+        "box": "0 0 190 92"
+      },
+      "venue": "ICCV",
+      "paper": "DreamCube",
+      "source": "https://openaccess.thecvf.com/content/ICCV2025/papers/Huang_DreamCube_RGB-D_Panorama_Generation_via_Multi-plane_Synchronization_ICCV_2025_paper.pdf#page=5"
     }
   ],
   "cases": [
