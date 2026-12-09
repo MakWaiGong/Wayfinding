@@ -25,13 +25,13 @@
 | `domain-gap-band` | [SVG](../assets/architecture/distribution.svg) | 已精修 | 同轴双组与带内跨度 |
 | `database-store` | [SVG](../assets/architecture/storage.svg) | 已精修 | 层次和存储索引同实体 |
 | `database-lookup` | [SVG](../assets/architecture/storage.svg) | 已精修 | 源内命中与目的记录保留同一键 |
-| `token-neuron-two-axis` | [SVG](../assets/architecture/icml25-corematching.svg) | 待精修 | — |
-| `prefill-decode-carry` | [SVG](../assets/architecture/icml25-corematching.svg) | 待精修 | — |
-| `same-image-question-mask` | [SVG](../assets/architecture/icml25-corematching.svg) | 待精修 | — |
-| `state-update-readout-grid` | [SVG](../assets/architecture/icml25-ttt.svg) | 待精修 | — |
-| `shared-anchor-prefix-update` | [SVG](../assets/architecture/icml25-ttt.svg) | 待精修 | — |
-| `grid-to-memory-order` | [SVG](../assets/architecture/icml26-hilberta.svg) | 待精修 | — |
-| `fixed-order-sliding-window` | [SVG](../assets/architecture/icml26-hilberta.svg) | 待精修 | — |
+| `token-neuron-two-axis` | [SVG](../assets/architecture/icml25-corematching.svg) | 已精修 | 由同一组 FFN 单元的激活频次与交集导出逐 token 分数 |
+| `prefill-decode-carry` | [SVG](../assets/architecture/icml25-corematching.svg) | 已精修 | 追踪同一编号从预填充到 KV 缓存与解码 FFN |
+| `same-image-question-mask` | [SVG](../assets/architecture/icml25-corematching.svg) | 已精修 | 保留同一示意图块的位置和特征，对比两种查询选择 |
+| `state-update-readout-grid` | [SVG](../assets/architecture/icml25-ttt.svg) | 已精修 | 用固定列位置对照三种不同可读写状态 |
+| `shared-anchor-prefix-update` | [SVG](../assets/architecture/icml25-ttt.svg) | 已精修 | 区分共享梯度锚点、逐项累计权重与各位置读出 |
+| `grid-to-memory-order` | [SVG](../assets/architecture/icml26-hilberta.svg) | 已精修 | 同编号二维 Hilbert 走线与连续存储保持一一映射 |
+| `fixed-order-sliding-window` | [SVG](../assets/architecture/icml26-hilberta.svg) | 已精修 | 固定索引展示逐层平移和末尾折回 |
 | `shared-projection-raster-compare` | [SVG](../assets/architecture/icml26-turbogs.svg) | 待精修 | — |
 | `operation-gradient-legend` | [SVG](../assets/architecture/icml26-turbogs.svg) | 待精修 | — |
 | `table-axis-transition` | [SVG](../assets/architecture/icml25-tabicl.svg) | 待精修 | — |
