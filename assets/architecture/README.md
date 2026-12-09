@@ -135,3 +135,7 @@
 ![EchoingPixels：跨模态共用筛选预算并保留位置](icml26-echoingpixels.svg)
 
 [EchoingPixels 可编辑组件](icml26-echoingpixels.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![ReGen：多等级表征的注入口与读出端](icml26-regen.svg)
+
+[ReGen 可编辑组件](icml26-regen.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
