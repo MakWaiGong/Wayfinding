@@ -115,3 +115,7 @@
 ![SEER：低质量补丁按原位置替换](icml26-seer.svg)
 
 [SEER 可编辑组件](icml26-seer.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![TsLLM：多模态交错输入、共享主干和双路解码](icml26-tsllm.svg)
+
+[TsLLM 可编辑组件](icml26-tsllm.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
