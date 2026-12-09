@@ -61,3 +61,8 @@
 - [PMLR 论文](https://proceedings.mlr.press/v306/ruan26b.html) · Fig. 2，PDF 第 3 页。
 - **设计与布局**：左栏交代输入组织如何变化，中下留作首尾连贯的生成主干，中上用同一色系展开瓶颈编码器；右边窄栏收束结构约束。位置本身说明“这是主干、这是内部、这是训练比较”，无需让读者按下拉编号找。
 - **提取的组件**：`aligned-operator-above-backbone`，通用机器学习布局示意，不带生物数据或实验操作。
+### 10. PDE-Transformer · ICML 2025
+
+- [PMLR 论文](https://proceedings.mlr.press/v267/holzschuh25a.html) · Fig. 2，PDF 第 3 页。
+- **设计与布局**：同一输入居中跨两栏，左右才展开混合与独立通道的区别；左侧层宽与等尺度跳连交代多尺度拓扑，详细的注意力与归一化只在局部拆开。不需要重复画两幅输入场。
+- **提取的组件**：`aligned-mixed-vs-separate-channels`、`same-resolution-skip-ladder`。各为通用矢量实例，未复制论文里的物理图。
