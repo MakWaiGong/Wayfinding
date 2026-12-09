@@ -875,6 +875,19 @@
         "file": "icml25-reper.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "算子",
+      "id": "typed-condition-bus-injection",
+      "name": "局部条件与全局条件各走一条总线",
+      "when": "同一块既接收逐位置变化的条件，也接收整幅输入共用的条件，而且两者会注入多个内部算子。",
+      "draw": "主干算子横排，把两类条件放在下层。局部输入画带空间轴的小网格，全局输入画一根短向量；各用一致的色线接到真正接收条件的具体算子，用有形注入口区分。",
+      "avoid": "不要把条件当成主序列的一步，不要把随位置变化的条件标成全局参数；两色相交不要误画为融合节点。",
+      "aliases": "point-wise; domain-wise; modulation bus; 条件注入; AdaLN",
+      "asset": {
+        "file": "icml25-unisolver.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
