@@ -63,3 +63,7 @@
 ![TTT：状态接口与固定参考态原创示意](icml25-ttt.svg)
 
 [TTT 可编辑组件](icml25-ttt.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![HilbertA：固定网格、顺序条和滑动窗口原创示意](icml26-hilberta.svg)
+
+[HilbertA 可编辑组件](icml26-hilberta.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
