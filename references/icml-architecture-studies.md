@@ -86,3 +86,8 @@
 - [PMLR 论文](https://proceedings.mlr.press/v267/zhou25r.html) · Fig. 3，PDF 第 4 页。
 - **设计与布局**：单独划出语义明确的下层，先区分位置相关与域范围共同条件，再用双色接入 Scale & Shift / Select；正常算子主线在上方不断。可复用的是“输入的作用范围决定布局”，而非论文中的具体变量和走线交叉。
 - **提取的组件**：`typed-condition-bus-injection`。新图元将同色支线正交对齐，端口才代表注入。
+### 15. SEER · ICML 2026
+
+- [PMLR 论文](https://proceedings.mlr.press/v306/qiu26n.html) · Fig. 3(c–d)，PDF 第 4 页。
+- **设计与布局**：分数、保留／筛除状态和 token 排成同列；进入替换注意力后，系列级 token 用另一种颜色，跟被替换位置对上。主图与右侧算子详图分工明确，不把全部步骤挤成同类方框。
+- **提取的组件**：`score-replace-same-slots`。数值为通用示例，不是论文测量。
