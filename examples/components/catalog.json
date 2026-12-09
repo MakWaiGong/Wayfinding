@@ -1070,6 +1070,19 @@
         "file": "icml26-equicad.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "算子",
+      "id": "transport-plan-projects-separate-features",
+      "name": "结构寻配，传输计划再投影属性",
+      "when": "映射先凭结构或位置计算，但真正要搬过去的是另一份属性矩阵。",
+      "draw": "结构矩阵走上路算计划 T，原属性矩阵走下路保持独立；用维度对齐的矩阵明确画出 T 与属性相乘后输出哪套节点。计划的列对应目标节点，颜色延续到输出行。",
+      "avoid": "不把结构图和节点属性混为同一个输入，不把最优传输画成逐行的一一匹配。",
+      "aliases": "optimal transport; alignment plan; graph feature projection; T transpose X",
+      "asset": {
+        "file": "icml26-scgfm.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
