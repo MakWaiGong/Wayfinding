@@ -758,6 +758,19 @@
         "file": "icml26-perturbdiff.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "数据",
+      "id": "graph-walk-identity-to-token",
+      "name": "图游走到序列：同节点恒同色",
+      "when": "输入为图，主模型处理线性序列，且某个节点会在遍历中多次出现时。",
+      "draw": "先画具体节点、原图边和遍历顺序，再紧贴路径下方排 token。重复访问沿用原节点符号与颜色；若为遍历添加边，用虚线先区分再转成序列。",
+      "avoid": "不把重复访问画成新节点；不让辅助遍历边和输入原图边视觉相同；不把重编号画成重新排序。",
+      "aliases": "graph traversal; Eulerian path; 重访; graph-to-token",
+      "asset": {
+        "file": "icml25-graphgpt.svg",
+        "box": "0 0 200 90"
+      }
     }
   ],
   "cases": [
