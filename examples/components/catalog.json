@@ -667,6 +667,32 @@
         "file": "icml26-hilberta.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "布局",
+      "id": "shared-projection-raster-compare",
+      "name": "共享投影下的密集／稀疏前向对照",
+      "when": "两个方案共用同一几何输入和投影，但真正差异是处理整个像素网格还是一组采样位置。",
+      "draw": "把共享投影摆在分岔前，两支用同尺度、同坐标的网格；一支填整块，一支高亮选中的像素，并标明未采样不等于无信号。",
+      "avoid": "两种条件的成像坐标、分辨率或观察对象不一致时，不要用相同网格暗示可直接逐像素比较。",
+      "aliases": "TurboGS 3DGS 投影 光栅化 像素 sparse Gaussian rendering",
+      "asset": {
+        "file": "icml26-turbogs.svg",
+        "box": "0 0 180 92"
+      }
+    },
+    {
+      "cat": "关系",
+      "id": "operation-gradient-legend",
+      "name": "操作流与梯度流分色",
+      "when": "前向数据流和反向梯度流经过相同区域但方向、对象或作用不同，且反传本身值得说明。",
+      "draw": "用同一地点的两套有向线，并加短图例：前向传观测或输出，反向传梯度；尽量用并行短线不压文字。误差统计回写应另区分，不等于梯度。",
+      "avoid": "纯推理或没有联合优化的模块不要补梯度箭头；普通顺序线不能叫梯度。",
+      "aliases": "TurboGS 梯度 回传 前向 backward Gaussian rasterizer",
+      "asset": {
+        "file": "icml26-turbogs.svg",
+        "box": "0 0 180 92"
+      }
     }
   ],
   "cases": [
