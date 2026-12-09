@@ -21,7 +21,7 @@
 ## 两种汇报
 
 - **进展汇报（当前）**：围绕项目证据，说明做到了哪、还剩哪道问题值得一起判断。
-- **文献分享（占位）**：暂不定义流程及视觉规则。
+- **文献分享**：单篇借 [Sounding「测深」](https://github.com/MakWaiGong/sounding#1-sounding-论文阅读法)，多篇借 [Sounding「观潮」](https://github.com/MakWaiGong/sounding/blob/main/reference-wave.md)。沿用阅读与比较方法；问渡负责把证据转成现场汇报，专用页式暂未定。
 
 ## 先看这里
 
