@@ -107,3 +107,7 @@
 ![Perception in Reflection：双角色跨轮交接](icml25-reper.svg)
 
 [Perception in Reflection 可编辑组件](icml25-reper.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![Unisolver：逐位置和全局条件的独立总线](icml25-unisolver.svg)
+
+[Unisolver 可编辑组件](icml25-unisolver.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
