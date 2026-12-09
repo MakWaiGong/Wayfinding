@@ -1292,6 +1292,19 @@
       "venue": "CVPR",
       "paper": "AnchorSplat",
       "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_AnchorSplat_Feed-Forward_3D_Gaussian_Splatting_With_3D_Geometric_Priors_CVPR_2026_paper.pdf#page=4"
+    },
+    {
+      "cat": "数据",
+      "id": "frame-then-patch-compression",
+      "name": "先整帧去重，再局部删 patch",
+      "when": "长序列有两个不同粒度的压缩阶段，例如视频先删除冗余帧、再压缩保留帧的空间 patch。",
+      "draw": "入口画有具体内容的胶片；中排保留原帧位次并把整帧缺口留虚线；下排对仍有内容的帧各自标出缺失局部格。真实任务优先用连续实拍帧。",
+      "avoid": "不要在阶段一画成空间裁切，不要在阶段二让局部空格误读成整帧删除；不重新编号隐藏来源。",
+      "aliases": "long video token compression; temporal pruning; spatial patch; 帧与块两层压缩",
+      "asset": {
+        "file": "icml25-longvu.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [

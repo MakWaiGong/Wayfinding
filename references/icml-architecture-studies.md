@@ -214,3 +214,9 @@
 - [PMLR 论文](https://proceedings.mlr.press/v267/gurbuz25a.html) · Fig. 1（第 1 页）与 Fig. 2（第 3 页）。
 - **设计与布局**：流程图交代初始化、增量选择、最后训练；但真正解释为何选在 Fig. 1，同坐标下并排固定原有样本，再把选中的点、类别中心和边界变化画出来。几何空间里的相似关系与模型误差是两个信号，不由读者从颜色猜。
 - **提取的组件**：`candidate-selection-boundary-update`，通用点位与示意边界并非实测，机制图与训练调度分开。
+
+## 35｜LongVU · ICML 2025
+
+- [PMLR 论文](https://proceedings.mlr.press/v267/shen25j.html) · Fig. 2，PDF 第 3 页。
+- **设计与布局**：用真实胶片做入口；第一组变化沿时间轴删整帧，第二组变化只发生在仍存在的帧内部。示意的上下对齐比给一条抽象“Compression”箭头更清楚：可以直接指出何时缺了整帧、何时只是少几个 token。
+- **提取的组件**：`frame-then-patch-compression`，可替换胶片与 token 组，不含论文图片。

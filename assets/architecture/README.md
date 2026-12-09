@@ -227,3 +227,7 @@
 ![AnchorSplat：二维渲染差值回投为三维基元更新](cvpr26-anchorsplat.svg)
 
 [AnchorSplat 可编辑组件](cvpr26-anchorsplat.svg) · [CVPR 逐篇拆解](../../references/conference-architecture-studies.md)。
+
+![LongVU：先整帧去重，再在保留帧内压缩补丁](icml25-longvu.svg)
+
+[LongVU 可编辑组件](icml25-longvu.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
