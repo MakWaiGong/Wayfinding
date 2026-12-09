@@ -54,6 +54,8 @@ description: 为科研组会、阶段汇报、答辩和研究研讨整理证据�
 
 ## 4｜按需取模板并验收
 
+- 组织进展汇报时，查 [进展汇报模块设计稿](references/progress-modules.md)。按本次证据、受众和讨论目标选模块，不能套成固定目录。
+
 - 制作放映稿、动态图、交互 HTML 或逐页口播时，读 [放映与交付](references/presentation.md)。
 - 准备讨论、会后纪要或实验日志时，读 [研讨与进展](references/discussion.md)。
 
