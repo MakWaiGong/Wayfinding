@@ -154,3 +154,9 @@
 - [PMLR 论文](https://proceedings.mlr.press/v306/bai26f.html) · Fig. 2(b)，PDF 第 6 页。
 - **设计与布局**：左图说明同一提示下有多条推理轨迹，右图用纵向候选轨道和横向阶段色带表现探索、缩减及收尾；红色终止位置保留到筛选时点，新候选从幸存轨迹分叉。局部重遮蔽仅放一个展开图。
 - **提取的组件**：`prune-branch-time-bands`，减少不同阶段画成若干平级卡片的误读。
+
+## 25｜PRISM（仿真推断） · ICML 2026
+
+- [PMLR 论文](https://proceedings.mlr.press/v306/gloeckler26a.html) · Fig. 3，PDF 第 3 页。与另一篇层级搜索 PRISM 不同。
+- **设计与布局**：结构选择和参数推断使用并列的两个窄 Transformer，配色和行高让相同算子自动对齐。真正的变化只露出在输入 token、因果/掩码注意力和最终读出；共享观测从侧边接入。作者注明省略残差，没让局部展开吞没主旨。
+- **提取的组件**：`matched-block-stacks-different-tokens`，用作同骨架双列对照，不意味着共享权重。

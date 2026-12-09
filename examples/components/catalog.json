@@ -1018,6 +1018,19 @@
         "file": "icml26-prism-search.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "布局",
+      "id": "matched-block-stacks-different-tokens",
+      "name": "并列同骨架，不同 token 与单点算子差异",
+      "when": "两条可比较的块堆叠拥有相同的大部分算子，只在输入 token 类型、注意力方式或读出上不同。",
+      "draw": "两列用同宽、同行高、同色画对应算子，输入用任务相关的两种符号；只在真正有区别的那行改变描边/标签。共享条件从侧边接到两列同一对应位置。",
+      "avoid": "不能因两列共享画法暗示共享权重，不需要给完全相同的算子另加一整列说明。",
+      "aliases": "matched stacks; conditional Transformer; causal versus masked attention; paired block architectures",
+      "asset": {
+        "file": "icml26-prism-model-inference.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [

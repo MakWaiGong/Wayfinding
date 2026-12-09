@@ -151,3 +151,7 @@
 ![PRISM：候选轨道在同一时间轴上剪枝、分叉与收尾](icml26-prism-search.svg)
 
 [PRISM 可编辑组件](icml26-prism-search.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![仿真推断 PRISM：共骨架的双列 Transformer](icml26-prism-model-inference.svg)
+
+[PRISM simulation-based inference 可编辑组件](icml26-prism-model-inference.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
