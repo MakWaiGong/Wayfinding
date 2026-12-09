@@ -2230,5 +2230,85 @@
         "prototype-merge"
       ]
     }
+  ],
+  "external": [
+    {
+      "id": "mouse-silhouette",
+      "name": "小鼠剪影",
+      "cat": "实验动物",
+      "kind": "授权文件",
+      "provider": "PhyloPic",
+      "when": "队列、样本来源或模式生物总览；剪影不用于区分具体品系或表型。",
+      "aliases": "小鼠 模式生物 轮廓 mouse rodents Mus musculus",
+      "variants": [
+        {
+          "name": "Arcadia Science",
+          "file": "research-elements/mouse-arcadia.svg",
+          "source": "https://www.phylopic.org/images/b1e0d893-a8e2-48e9-9850-4045d29ec2be/mus-musculus",
+          "license": "CC0 1.0"
+        },
+        {
+          "name": "Matthew Schmitz",
+          "file": "research-elements/mouse-schmitz.svg",
+          "source": "https://www.phylopic.org/images/11ccace5-9ad4-409b-97fe-9320058280c7/mus-musculus",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "id": "biogdp-mouse-collection",
+      "name": "BioGDP 小鼠素材合集",
+      "cat": "实验动物",
+      "kind": "来源索引",
+      "provider": "BioGDP",
+      "when": "查侧位、正位、背位、站立及行为或特殊形态素材。小红书帖号：6b190285000000001203bf6d。",
+      "source": "https://biogdp.com/",
+      "license": "未核实原件再分发许可",
+      "aliases": "小鼠 动物 毛色 体位 裸鼠 生物图标 小红书"
+    },
+    {
+      "id": "bioicons-cell-tissue",
+      "name": "Bioicons · 细胞与组织",
+      "cat": "细胞组织",
+      "kind": "来源索引",
+      "provider": "Bioicons",
+      "when": "查细胞类型、细胞膜、细胞器、组织和细胞培养图元。",
+      "source": "https://bioicons.com/",
+      "license": "逐项核对 CC0、CC BY-SA 或 MIT 等许可",
+      "aliases": "cell tissue organelle 细胞核 细胞器"
+    },
+    {
+      "id": "scidraw-apparatus",
+      "name": "SciDraw · 成像与实验器材",
+      "cat": "实验器材",
+      "kind": "来源索引",
+      "provider": "SciDraw",
+      "when": "查显微镜、移液器等装置，放在数据采集或样本工作流里。",
+      "source": "https://scidraw.io/search",
+      "license": "逐图查作者、DOI 和 CC BY／CC0 条款",
+      "aliases": "显微镜 microscope 共聚焦 摄像 成像 移液器"
+    },
+    {
+      "id": "bioicons-molecular",
+      "name": "Bioicons · 分子结构",
+      "cat": "分子结构",
+      "kind": "来源索引",
+      "provider": "Bioicons",
+      "when": "查核酸、蛋白质、化学和分子图元；机制须与数据及算法一致。",
+      "source": "https://bioicons.com/",
+      "license": "逐项核对素材页许可",
+      "aliases": "DNA RNA 核酸 amino acid 分子"
+    },
+    {
+      "id": "bioicons-plot-shapes",
+      "name": "Bioicons · 科研图表形状",
+      "cat": "图表示例",
+      "kind": "来源索引",
+      "provider": "Bioicons",
+      "when": "借坐标、箭头、抽象图表作为表示语言；成品数据图用真实数值绘制。",
+      "source": "https://bioicons.com/",
+      "license": "逐项核对素材页许可",
+      "aliases": "科学图表 scientific graphs chart 统计"
+    }
   ]
 }
