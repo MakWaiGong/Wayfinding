@@ -588,7 +588,10 @@
       "asset": {
         "file": "icml25-corematching.svg",
         "box": "0 0 160 82"
-      }
+      },
+      "venue": "ICML",
+      "paper": "CoreMatching",
+      "source": "https://proceedings.mlr.press/v267/wang25eb.html"
     },
     {
       "cat": "关系",
@@ -601,7 +604,10 @@
       "asset": {
         "file": "icml25-corematching.svg",
         "box": "0 0 160 82"
-      }
+      },
+      "venue": "ICML",
+      "paper": "CoreMatching",
+      "source": "https://proceedings.mlr.press/v267/wang25eb.html"
     },
     {
       "cat": "表达",
@@ -614,7 +620,10 @@
       "asset": {
         "file": "icml25-corematching.svg",
         "box": "0 0 160 82"
-      }
+      },
+      "venue": "ICML",
+      "paper": "CoreMatching",
+      "source": "https://proceedings.mlr.press/v267/wang25eb.html"
     },
     {
       "cat": "布局",
@@ -627,7 +636,10 @@
       "asset": {
         "file": "icml25-ttt.svg",
         "box": "0 0 170 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "Learning to (Learn at Test Time): RNNs with Expressive Hidden States",
+      "source": "https://proceedings.mlr.press/v267/sun25h.html"
     },
     {
       "cat": "关系",
@@ -640,7 +652,10 @@
       "asset": {
         "file": "icml25-ttt.svg",
         "box": "0 0 170 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "Learning to (Learn at Test Time): RNNs with Expressive Hidden States",
+      "source": "https://proceedings.mlr.press/v267/sun25h.html"
     },
     {
       "cat": "数据",
@@ -653,7 +668,10 @@
       "asset": {
         "file": "icml26-hilberta.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "HilbertA",
+      "source": "https://proceedings.mlr.press/v306/zheng26m.html"
     },
     {
       "cat": "布局",
@@ -666,7 +684,10 @@
       "asset": {
         "file": "icml26-hilberta.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "HilbertA",
+      "source": "https://proceedings.mlr.press/v306/zheng26m.html"
     },
     {
       "cat": "布局",
@@ -679,7 +700,10 @@
       "asset": {
         "file": "icml26-turbogs.svg",
         "box": "0 0 180 92"
-      }
+      },
+      "venue": "ICML",
+      "paper": "TurboGS",
+      "source": "https://proceedings.mlr.press/v306/dong26k.html"
     },
     {
       "cat": "关系",
@@ -692,7 +716,10 @@
       "asset": {
         "file": "icml26-turbogs.svg",
         "box": "0 0 180 92"
-      }
+      },
+      "venue": "ICML",
+      "paper": "TurboGS",
+      "source": "https://proceedings.mlr.press/v306/dong26k.html"
     },
     {
       "cat": "数据",
@@ -705,7 +732,10 @@
       "asset": {
         "file": "icml25-tabicl.svg",
         "box": "0 0 190 86"
-      }
+      },
+      "venue": "ICML",
+      "paper": "TabICL",
+      "source": "https://proceedings.mlr.press/v267/qu25d.html"
     },
     {
       "cat": "算子",
@@ -718,7 +748,10 @@
       "asset": {
         "file": "icml25-tabicl.svg",
         "box": "0 0 190 86"
-      }
+      },
+      "venue": "ICML",
+      "paper": "TabICL",
+      "source": "https://proceedings.mlr.press/v267/qu25d.html"
     },
     {
       "cat": "数据",
@@ -731,7 +764,10 @@
       "asset": {
         "file": "icml25-dd3d.svg",
         "box": "0 0 190 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "Point Cloud Dataset Distillation (DD3D)",
+      "source": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/bo25a/bo25a.pdf#page=4"
     },
     {
       "cat": "表达",
@@ -744,7 +780,10 @@
       "asset": {
         "file": "icml26-perturbdiff.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "PerturbDiff",
+      "source": "https://proceedings.mlr.press/v306/yuan26d.html"
     },
     {
       "cat": "关系",
@@ -757,7 +796,10 @@
       "asset": {
         "file": "icml26-perturbdiff.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "PerturbDiff",
+      "source": "https://proceedings.mlr.press/v306/yuan26d.html"
     },
     {
       "cat": "数据",
@@ -770,7 +812,10 @@
       "asset": {
         "file": "icml25-graphgpt.svg",
         "box": "0 0 200 90"
-      }
+      },
+      "venue": "ICML",
+      "paper": "GraphGPT",
+      "source": "https://proceedings.mlr.press/v267/zhao25r.html"
     },
     {
       "cat": "布局",
@@ -783,7 +828,10 @@
       "asset": {
         "file": "icml26-scbig.svg",
         "box": "0 0 240 96"
-      }
+      },
+      "venue": "ICML",
+      "paper": "scBIG",
+      "source": "https://proceedings.mlr.press/v306/ruan26b.html"
     },
     {
       "cat": "数据",
@@ -796,7 +844,10 @@
       "asset": {
         "file": "icml25-pde-transformer.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "PDE-Transformer",
+      "source": "https://proceedings.mlr.press/v267/holzschuh25a.html"
     },
     {
       "cat": "关系",
@@ -809,7 +860,10 @@
       "asset": {
         "file": "icml25-pde-transformer.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "PDE-Transformer",
+      "source": "https://proceedings.mlr.press/v267/holzschuh25a.html"
     },
     {
       "cat": "关系",
@@ -822,7 +876,10 @@
       "asset": {
         "file": "icml25-segment-anyword.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "Segment Anyword",
+      "source": "https://proceedings.mlr.press/v267/liu25bj.html"
     },
     {
       "cat": "表达",
@@ -835,7 +892,10 @@
       "asset": {
         "file": "icml25-segment-anyword.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "Segment Anyword",
+      "source": "https://proceedings.mlr.press/v267/liu25bj.html"
     },
     {
       "cat": "数据",
@@ -848,7 +908,10 @@
       "asset": {
         "file": "icml26-worldmirror.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "WorldMirror",
+      "source": "https://proceedings.mlr.press/v306/liu26cw.html"
     },
     {
       "cat": "布局",
@@ -861,7 +924,10 @@
       "asset": {
         "file": "icml26-worldmirror.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "WorldMirror",
+      "source": "https://proceedings.mlr.press/v306/liu26cw.html"
     },
     {
       "cat": "布局",
@@ -874,7 +940,10 @@
       "asset": {
         "file": "icml25-reper.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "Perception in Reflection",
+      "source": "https://proceedings.mlr.press/v267/wei25r.html"
     },
     {
       "cat": "算子",
@@ -887,7 +956,10 @@
       "asset": {
         "file": "icml25-unisolver.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "Unisolver",
+      "source": "https://proceedings.mlr.press/v267/zhou25r.html"
     },
     {
       "cat": "算子",
@@ -900,7 +972,10 @@
       "asset": {
         "file": "icml26-seer.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "SEER",
+      "source": "https://proceedings.mlr.press/v306/qiu26n.html"
     },
     {
       "cat": "布局",
@@ -913,7 +988,10 @@
       "asset": {
         "file": "icml26-tsllm.svg",
         "box": "0 0 180 110"
-      }
+      },
+      "venue": "ICML",
+      "paper": "TsLLM",
+      "source": "https://proceedings.mlr.press/v306/parker26a.html"
     },
     {
       "cat": "表达",
@@ -926,7 +1004,10 @@
       "asset": {
         "file": "icml26-baguan-ts.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "Baguan-TS",
+      "source": "https://proceedings.mlr.press/v306/yang26ac.html"
     },
     {
       "cat": "数据",
@@ -939,7 +1020,10 @@
       "asset": {
         "file": "icml26-sam-audio.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "SAM Audio",
+      "source": "https://proceedings.mlr.press/v306/shi26u.html"
     },
     {
       "cat": "数据",
@@ -952,7 +1036,10 @@
       "asset": {
         "file": "icml26-hatch.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "HATCH",
+      "source": "https://proceedings.mlr.press/v306/oi26a.html"
     },
     {
       "cat": "关系",
@@ -965,7 +1052,10 @@
       "asset": {
         "file": "icml26-echoingpixels.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "EchoingPixels",
+      "source": "https://proceedings.mlr.press/v306/gong26g.html"
     },
     {
       "cat": "算子",
@@ -978,7 +1068,10 @@
       "asset": {
         "file": "icml26-regen.svg",
         "box": "0 0 196 124"
-      }
+      },
+      "venue": "ICML",
+      "paper": "ReGen",
+      "source": "https://proceedings.mlr.press/v306/lee26f.html"
     },
     {
       "cat": "关系",
@@ -991,7 +1084,10 @@
       "asset": {
         "file": "icml25-open-det.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "Open-Det",
+      "source": "https://proceedings.mlr.press/v267/cao25h.html"
     },
     {
       "cat": "数据",
@@ -1004,7 +1100,10 @@
       "asset": {
         "file": "icml26-ghost.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "GHOST",
+      "source": "https://proceedings.mlr.press/v306/zhao26m.html"
     },
     {
       "cat": "布局",
@@ -1017,7 +1116,10 @@
       "asset": {
         "file": "icml26-prism-search.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "PRISM",
+      "source": "https://proceedings.mlr.press/v306/bai26f.html"
     },
     {
       "cat": "布局",
@@ -1030,7 +1132,10 @@
       "asset": {
         "file": "icml26-prism-model-inference.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "PRISM（仿真推断）",
+      "source": "https://proceedings.mlr.press/v306/gloeckler26a.html"
     },
     {
       "cat": "数据",
@@ -1043,7 +1148,10 @@
       "asset": {
         "file": "icml26-hint.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "HInT",
+      "source": "https://proceedings.mlr.press/v306/lee26p.html"
     },
     {
       "cat": "数据",
@@ -1056,7 +1164,10 @@
       "asset": {
         "file": "icml26-retreever.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "Retreever",
+      "source": "https://proceedings.mlr.press/v306/gupta26c.html"
     },
     {
       "cat": "数据",
@@ -1069,7 +1180,10 @@
       "asset": {
         "file": "icml26-equicad.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "EquiCAD",
+      "source": "https://proceedings.mlr.press/v306/su26g.html"
     },
     {
       "cat": "算子",
@@ -1082,7 +1196,10 @@
       "asset": {
         "file": "icml26-scgfm.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "SCGFM",
+      "source": "https://proceedings.mlr.press/v306/he26l.html"
     },
     {
       "cat": "数据",
@@ -1095,7 +1212,10 @@
       "asset": {
         "file": "icml25-infinity-video.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "∞-Video",
+      "source": "https://proceedings.mlr.press/v267/santos25a.html"
     },
     {
       "cat": "算子",
@@ -1108,7 +1228,10 @@
       "asset": {
         "file": "icml26-usmoe.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "USMoE",
+      "source": "https://proceedings.mlr.press/v306/do26b.html"
     },
     {
       "cat": "数据",
@@ -1121,7 +1244,10 @@
       "asset": {
         "file": "icml25-trajan.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "TRAJAN",
+      "source": "https://proceedings.mlr.press/v267/allen25a.html"
     },
     {
       "cat": "关系",
@@ -1134,7 +1260,10 @@
       "asset": {
         "file": "icml26-cameranoise.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "CameraNoise",
+      "source": "https://proceedings.mlr.press/v306/zhao26l.html"
     },
     {
       "cat": "表达",
@@ -1147,7 +1276,10 @@
       "asset": {
         "file": "icml25-peaks.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "PEAKS",
+      "source": "https://proceedings.mlr.press/v267/gurbuz25a.html"
     },
     {
       "cat": "布局",
@@ -1304,7 +1436,10 @@
       "asset": {
         "file": "icml25-longvu.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "LongVU",
+      "source": "https://proceedings.mlr.press/v267/shen25j.html"
     },
     {
       "cat": "数据",
@@ -1317,7 +1452,10 @@
       "asset": {
         "file": "icml26-disco.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "DiSCO / Table-GLS",
+      "source": "https://proceedings.mlr.press/v306/zhu26a.html"
     },
     {
       "cat": "数据",
@@ -1474,7 +1612,10 @@
       "asset": {
         "file": "icml26-scdataset.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "scDataset",
+      "source": "https://proceedings.mlr.press/v306/d-ascenzo26a.html"
     },
     {
       "cat": "表达",
@@ -1487,7 +1628,10 @@
       "asset": {
         "file": "icml25-score-fusion.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "Score-Fusion",
+      "source": "https://proceedings.mlr.press/v267/zhu25j.html"
     },
     {
       "cat": "布局",
@@ -1500,7 +1644,10 @@
       "asset": {
         "file": "icml26-nest.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "NeST",
+      "source": "https://proceedings.mlr.press/v306/ai26f.html"
     },
     {
       "cat": "算子",
@@ -1513,7 +1660,10 @@
       "asset": {
         "file": "icml26-pnp-corrector.svg",
         "box": "0 0 180 88"
-      }
+      },
+      "venue": "ICML",
+      "paper": "PnP-Corrector",
+      "source": "https://proceedings.mlr.press/v306/wu26bo.html"
     }
   ],
   "cases": [
