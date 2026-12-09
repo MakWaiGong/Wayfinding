@@ -73,3 +73,9 @@
 - 来源：[CVF 正式论文](https://openaccess.thecvf.com/content/CVPR2025/papers/Lin_VoteFlow_Enforcing_Local_Rigidity_in_Self-Supervised_Scene_Flow_CVPR_2025_paper.pdf#page=1)，Fig. 1（PDF 第 1 页）、Fig. 2（PDF 第 4 页）。
 - **设计与布局**：Fig. 1 先用三个近邻各自的平移候选将对应连线落在具体两帧，再通过共同的位移投票槽解释一致运动；Fig. 2 把这个机制插入解码前，后续由 CNN 汇总投票特征，而非简单选最长柱。
 - **提取的组件**：`motion-candidates-vote-in-offset-space`。原创可编辑示意，不包含原图或实测数据。
+
+## GauUpdate · ICCV 2025
+
+- [CVF 官方论文](https://openaccess.thecvf.com/content/ICCV2025/papers/Ren_GauUpdate_New_Object_Insertion_in_3D_Gaussian_Fields_with_Consistent_ICCV_2025_paper.pdf#page=3) · Fig. 3，PDF 第 3 页（会议页 28655）。
+- **设计与布局**：左边以不同的高斯场和相机标记源/目标；配准、分割、内禀分解和融合分区。被分割的新物体在分割和合入结果之间沿用身份，场景的照明与阴影在最后一块另行处理，不能把合入画成将源场整体覆盖目标场。
+- **提取的组件**：`local-primitive-set-composition`。程序绘制的通用椭球集合与原位底图只说明组合拓扑，不包含原图、实际形态或光照优化结果。

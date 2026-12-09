@@ -247,3 +247,7 @@
 ![VoteFlow：局部对应按位移投票，而不是按点位置投票](cvpr25-voteflow.svg)
 
 [VoteFlow 可编辑组件](cvpr25-voteflow.svg) · [CVPR 逐篇拆解](../../references/conference-architecture-studies.md)。
+
+![GauUpdate：局部原语提取与基底保留两支路](iccv25-gauupdate.svg)
+
+[GauUpdate 可编辑组件](iccv25-gauupdate.svg) · [ICCV 逐篇拆解](../../references/conference-architecture-studies.md)。

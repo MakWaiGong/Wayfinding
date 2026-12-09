@@ -1366,6 +1366,22 @@
       "venue": "CVPR",
       "paper": "VoteFlow",
       "source": "https://openaccess.thecvf.com/content/CVPR2025/papers/Lin_VoteFlow_Enforcing_Local_Rigidity_in_Self-Supervised_Scene_Flow_CVPR_2025_paper.pdf#page=1"
+    },
+    {
+      "cat": "关系",
+      "id": "local-primitive-set-composition",
+      "name": "局部原语插入已对齐的基底场",
+      "when": "模型并非重建整个场，而是从源场提取一个局部原语集合，再把它放入已对齐的目标基底。",
+      "draw": "先把源/目标画成方向一致的原语云。背景原语在目标和结果里共享位置方向与中性色；仅候选局部在源场、单独裁出的局部和结果里用同一强调色。由两条短支路显示基底保留与局部合入。",
+      "avoid": "不把输出重绘成完全不同的场，也不用前后两色遮掉局部证据。配准、材质或照明如果变化，另标在具体模块。",
+      "aliases": "Gaussian primitive insertion; local composition; fixed base field; causal object change",
+      "asset": {
+        "file": "iccv25-gauupdate.svg",
+        "box": "0 0 190 108"
+      },
+      "venue": "ICCV",
+      "paper": "GauUpdate",
+      "source": "https://openaccess.thecvf.com/content/ICCV2025/papers/Ren_GauUpdate_New_Object_Insertion_in_3D_Gaussian_Fields_with_Consistent_ICCV_2025_paper.pdf#page=3"
     }
   ],
   "cases": [
