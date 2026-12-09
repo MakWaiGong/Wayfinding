@@ -1276,6 +1276,22 @@
       "venue": "ICLR",
       "paper": "Bundle Neural Networks · ICLR 2025",
       "source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/2ac879d1865475a7abc8dfc7a9c15c27-Paper-Conference.pdf#page=4"
+    },
+    {
+      "cat": "关系",
+      "id": "render-residual-backproject-to-primitive",
+      "name": "二维渲染差值回投为三维基元更新",
+      "when": "预测可渲染到已知观测视角，图像或特征空间差异依靠几何映射修正原有三维基元。",
+      "draw": "用同一相机并排观测和渲染，再让差值以规则二维网格显形；再通过带相机的可追踪回投线把选中误差格连回原基元。把‘初始基元→更新基元’画作旁路，沿用基元颜色和编号。",
+      "avoid": "不把回投箭头画成相机换视角；不暗示调整无关基元。若误差在特征空间计算就不得写成像素误差，更不能将特征反馈混标成梯度。",
+      "aliases": "render and compare; feature residual; back-projection; Gaussian refinement",
+      "asset": {
+        "file": "cvpr26-anchorsplat.svg",
+        "box": "0 0 206 104"
+      },
+      "venue": "CVPR",
+      "paper": "AnchorSplat",
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_AnchorSplat_Feed-Forward_3D_Gaussian_Splatting_With_3D_Geometric_Priors_CVPR_2026_paper.pdf#page=4"
     }
   ],
   "cases": [
