@@ -1,0 +1,1146 @@
+{
+  "rules": [
+    {
+      "id": "stage-rail",
+      "cat": "布局",
+      "name": "全局阶段带",
+      "when": "需要读者定位当前轮次、阶段或展开区域",
+      "draw": "阶段等高对齐；标当前区；箭头只表达真实顺序",
+      "avoid": "普通调用链不再叠阶段带",
+      "aliases": "全局进度条 时间轴 阶段",
+      "asset": {
+        "file": "layout-variants.svg",
+        "box": "0 0 150 78"
+      }
+    },
+    {
+      "id": "freeze-swap",
+      "cat": "布局",
+      "name": "冻结／更新交接带",
+      "when": "同一批模块跨阶段改变冻结状态，尤其交替更新",
+      "draw": "固定模块位置，用同一雪花／火焰标记；并排或叠两行比较",
+      "avoid": "仅 epoch、学习率变化或始终冻结一个模块，不使用",
+      "aliases": "雪花 火焰 冻结 更新 进度条",
+      "asset": {
+        "file": "layout-variants.svg",
+        "box": "0 0 150 78"
+      }
+    },
+    {
+      "id": "zoom-fan",
+      "cat": "布局",
+      "name": "侧边局部展开",
+      "when": "一个关键模块需要放大，但详图不是下一步",
+      "draw": "源侧边框出区间，两条边向更宽的详图自然张开，连接点贴边，无箭头",
+      "avoid": "正常数据流或无局部细节，不画展开线",
+      "aliases": "放大展开 放大线 放大镜 引线",
+      "asset": {
+        "file": "layout-variants.svg",
+        "box": "0 0 150 78"
+      }
+    },
+    {
+      "id": "overview-detail",
+      "cat": "布局",
+      "name": "总图与算子详图",
+      "when": "主流程可追踪，但一个或几个算子有关键内部机制",
+      "draw": "沿主图对齐放详图，共用输入、输出和符号",
+      "avoid": "不要把详图摆成并列阶段",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "contrast-lanes",
+      "cat": "布局",
+      "name": "等尺度对照并排",
+      "when": "多个方法或条件要比同一现象",
+      "draw": "固定输入、尺度和裁切，对齐变化位置",
+      "avoid": "没有可对齐的对象不硬用对称分栏",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "parallel-modalities",
+      "cat": "布局",
+      "name": "模态／双流泳道",
+      "when": "同一实体的输入按模态处理并在后段交互",
+      "draw": "根对象居左，分支行等基线，共享编号",
+      "avoid": "不把所有串行层都铺成泳道",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "multi-stage-alignment",
+      "cat": "布局",
+      "name": "多尺度对齐布局",
+      "when": "不同分辨率／尺度之间有实际传递",
+      "draw": "按尺寸变化排列，融合节点绑定尺度",
+      "avoid": "纯装饰透视不要画成尺度变化",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "local-legend",
+      "cat": "布局",
+      "name": "就地图例与色卡",
+      "when": "几种稳定的状态、颜色或边型难从标签自明",
+      "draw": "贴近第一次出现的对象，复用相同符号",
+      "avoid": "不用无语义色卡代替图区",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "shared-fork",
+      "cat": "关系",
+      "name": "共享对象分岔",
+      "when": "同一个中间对象被复用到多路",
+      "draw": "一段干线后再分叉，在节点处标出共享对象",
+      "avoid": "不同来源不要用同一个分叉点",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "converge",
+      "cat": "关系",
+      "name": "多路汇合／聚合",
+      "when": "多个对象实际进入同一加和、拼接或汇总",
+      "draw": "端口分别接到操作符，输出条形反映保留范围",
+      "avoid": "真实独立输出不能看成聚合",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "residual-add",
+      "cat": "关系",
+      "name": "残差旁路",
+      "when": "原输入绕过变换后确实用加法合回",
+      "draw": "有向旁路线接到加法节点，用同一维度的两条输入",
+      "avoid": "门控或拼接不能画成加号",
+      "aliases": "",
+      "asset": {
+        "file": "graph-tensors.svg",
+        "box": "0 0 150 78"
+      }
+    },
+    {
+      "id": "conditional-gate",
+      "cat": "关系",
+      "name": "条件／门控",
+      "when": "分支是否启用取决于条件、置信度或选择",
+      "draw": "条件贴在分岔处；状态变化直接标在被控对象",
+      "avoid": "普通分组不画门，不暗示硬筛选",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "feedback-loop",
+      "cat": "关系",
+      "name": "反馈环",
+      "when": "评价结果、动作结果或状态返回前面，因果上进入下一轮",
+      "draw": "返回线贴外侧并标清携带物",
+      "avoid": "单纯的可视对照不画成循环",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "cross-dashed",
+      "cat": "关系",
+      "name": "跨图对齐／参考映射",
+      "when": "A、B 中有对应对象，但不是一条计算链",
+      "draw": "保留同色或短虚线，仅标匹配端点",
+      "avoid": "不得用虚线混淆放大、可选和对齐三种关系",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "state-handoff",
+      "cat": "关系",
+      "name": "跨阶段状态交接",
+      "when": "阶段输出被后续阶段持续使用",
+      "draw": "把具体记忆、原型、参数或状态放在交界处",
+      "avoid": "脚本执行顺序不等于状态传递",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "weighting",
+      "cat": "关系",
+      "name": "加权或注意力显著性",
+      "when": "权重变化是解释模型如何分配影响的关键",
+      "draw": "权重条、矩阵高亮和后续乘法使用同一编码",
+      "avoid": "不把示例权重画成实测结果",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "rooted-neighborhood",
+      "cat": "数据",
+      "name": "根节点邻域",
+      "when": "有一个当前实体与其局部邻居需要追踪",
+      "draw": "用同一根标记固定关键节点的相对位置",
+      "avoid": "不能以装饰性网格代替真实依赖",
+      "aliases": "",
+      "asset": {
+        "file": "graph-tensors.svg",
+        "box": "0 0 150 78"
+      }
+    },
+    {
+      "id": "edge-type-counts",
+      "cat": "数据",
+      "name": "关系边折叠为计数",
+      "when": "源码将关联边按类别聚合",
+      "draw": "边型、计数槽和编码输出一一对应",
+      "avoid": "不能乱填计数或改口径",
+      "aliases": "",
+      "asset": {
+        "file": "graph-tensors.svg",
+        "box": "0 0 150 78"
+      }
+    },
+    {
+      "id": "attribute-presence",
+      "cat": "数据",
+      "name": "属性键的存在向量",
+      "when": "模型读的是属性键存在而不是属性值",
+      "draw": "保留键名和稀疏 0/1 槽",
+      "avoid": "连续数值或计数不能套二值",
+      "aliases": "",
+      "asset": {
+        "file": "graph-tensors.svg",
+        "box": "0 0 150 78"
+      }
+    },
+    {
+      "id": "missing-slot",
+      "cat": "数据",
+      "name": "保留观测并补缺位",
+      "when": "仅缺失行被替换、插入或推断",
+      "draw": "让缺位用空槽，观测项原样贯穿",
+      "avoid": "不表示重建了真实照片",
+      "aliases": "",
+      "asset": {
+        "file": "graph-tensors.svg",
+        "box": "0 0 150 78"
+      }
+    },
+    {
+      "id": "real-image-strips",
+      "cat": "数据",
+      "name": "真实小图／多帧片",
+      "when": "视觉输入、模态或输出是可见对象",
+      "draw": "选同尺度小图；视频可用胶片标序；注明来源",
+      "avoid": "不生造照片作实测",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "patch-grid",
+      "cat": "数据",
+      "name": "图像 patch 网格",
+      "when": "实际使用切块、选择、丢弃或重组",
+      "draw": "保留同一图像网格与位置，画选中和未选中",
+      "avoid": "不是分块模型不要套 patch 格",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "token-matrix",
+      "cat": "数据",
+      "name": "Token × Channel 矩阵",
+      "when": "有明确的序列与特征两个轴",
+      "draw": "标行列意义，同一 token 的高亮贯穿",
+      "avoid": "照片和图结构不要提前画成 token",
+      "aliases": "",
+      "asset": {
+        "file": "graph-tensors.svg",
+        "box": "0 0 150 78"
+      }
+    },
+    {
+      "id": "feature-slab",
+      "cat": "数据",
+      "name": "特征体／多尺度叠片",
+      "when": "形状维度或分辨率的升降与结论有关",
+      "draw": "用可辨识比例的层片和少量维度注释",
+      "avoid": "不凭透视暗示多了物理空间维度",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "waveform-window",
+      "cat": "数据",
+      "name": "波形与时间窗",
+      "when": "需要显示时序偏移、滑窗、异常段",
+      "draw": "同横轴画窗口和可变化的段落",
+      "avoid": "定性示意不能冒充实测曲线",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "distribution-glyph",
+      "cat": "数据",
+      "name": "中心、边界、域间隔",
+      "when": "需区分中心位置、组内散布和群间差异",
+      "draw": "三角标中心，虚线椭圆标范围，必要时加间隔带；图例复用同一符号",
+      "avoid": "无定义不叫置信椭圆",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "prototype-merge",
+      "cat": "数据",
+      "name": "实例到类原型",
+      "when": "多个同类对象被汇为一个类别表示",
+      "draw": "按身份把实例中心和尺度汇到一个明确原型",
+      "avoid": "平均并不等于模型只保留均值",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "heatmap-axis",
+      "cat": "数据",
+      "name": "激活／关系／得分矩阵",
+      "when": "行列分别是可解释的查询、键、样本、类别或位置",
+      "draw": "标轴、色标和比较口径；共享尺度时才共用颜色",
+      "avoid": "不能用矩阵纹理占位",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "nested-operator-group",
+      "cat": "算子",
+      "name": "嵌套窄算子组",
+      "when": "大模块里存在几步紧密交互",
+      "draw": "外层分组、内层窄块、短走线接实，实虚框表达层级",
+      "avoid": "不为任何标签机械套嵌套",
+      "aliases": "transformer 模块 嵌套 窄块",
+      "asset": {
+        "file": "graph-tensors.svg",
+        "box": "0 0 150 78"
+      }
+    },
+    {
+      "id": "transformer-pre-ln",
+      "cat": "算子",
+      "name": "Pre-LN Transformer",
+      "when": "代码先归一化再 Attention/FFN 后相加",
+      "draw": "明确两个归一化先于变换；原输入绕过子层",
+      "avoid": "不得把 Pre-LN 改成 Post-LN",
+      "aliases": "Transformer Attention FFN 残差 预归一化",
+      "asset": {
+        "file": "layout-variants.svg",
+        "box": "0 0 150 78"
+      }
+    },
+    {
+      "id": "transformer-post-ln",
+      "cat": "算子",
+      "name": "Post-LN Transformer",
+      "when": "代码明确用 Add 后 LayerNorm",
+      "draw": "残差回接加号后才接归一化",
+      "avoid": "只看到 LN 字样不能判定版本",
+      "aliases": "Transformer Attention FFN 残差 后归一化",
+      "asset": {
+        "file": "layout-variants.svg",
+        "box": "0 0 150 78"
+      }
+    },
+    {
+      "id": "cross-attention",
+      "cat": "算子",
+      "name": "交叉注意力",
+      "when": "Q 与 K/V 来自不同输入",
+      "draw": "Q 独立支路、K/V 同源支路，画清注意力矩阵是查询×来源",
+      "avoid": "纯 self-attention 不套双来源",
+      "aliases": "",
+      "asset": {
+        "file": "layout-variants.svg",
+        "box": "0 0 150 78"
+      }
+    },
+    {
+      "id": "attention-query-row",
+      "cat": "算子",
+      "name": "注意力单行展开",
+      "when": "要解释某个 token 如何聚合其他位置",
+      "draw": "突出该 query 行，并逐槽映射至 value 汇聚",
+      "avoid": "仅讲模型总览可以收成一个块",
+      "aliases": "",
+      "asset": {
+        "file": "graph-tensors.svg",
+        "box": "0 0 150 78"
+      }
+    },
+    {
+      "id": "attention-mask",
+      "cat": "算子",
+      "name": "掩码／窗口注意力",
+      "when": "矩阵单元真的被因果、窗口、填充等约束屏蔽",
+      "draw": "在同一注意力矩阵上画被屏蔽位置与允许位置",
+      "avoid": "不能用同样遮罩代替门控或低分",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "encoder-decoder",
+      "cat": "算子",
+      "name": "编码器／解码器",
+      "when": "存在明确的瓶颈或分辨率下降后恢复",
+      "draw": "顺着分辨率变窄再变宽，跳接按源码跨到对侧",
+      "avoid": "单独编码器不强行补 Decoder",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "multihead-concat",
+      "cat": "算子",
+      "name": "并行注意力头及拼接",
+      "when": "解释多头而不是示意单头",
+      "draw": "同一输入分叉，各头输出在 Concat 汇合，再过输出投影",
+      "avoid": "不能误画成头 1→头 2 串行",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "mix-experts",
+      "cat": "算子",
+      "name": "专家路由与重组",
+      "when": "确实有可选择的多个专家",
+      "draw": "让门控权重/索引指向专家组并接回聚合",
+      "avoid": "多个普通并行卷积不是 MoE",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "spatial-warp",
+      "cat": "算子",
+      "name": "空间变换与回写",
+      "when": "确实改了坐标、视角或空间位置",
+      "draw": "并排保持固定参照，用网格、几何对齐和输出显示变化",
+      "avoid": "纯通道重标定不要画成形变",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "sample-contrast",
+      "cat": "算子",
+      "name": "采样与正负对照",
+      "when": "方法需要解释抽样对象或对比学习正负集合",
+      "draw": "区分中心、采样点、正负、排除，并让其进入对应损失",
+      "avoid": "虚点不是独立观测",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "train-reconstruction",
+      "cat": "算子",
+      "name": "训练监督／重建旁路",
+      "when": "重建、蒸馏或辅助比较本身是方法关键",
+      "draw": "在它只在训练时使用的地方分出回路，清楚标目标来源",
+      "avoid": "不把训练分支画成推理输入",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "causal-graph",
+      "cat": "表达",
+      "name": "因果图／干预并排",
+      "when": "需要分清因果假设、观测与干预",
+      "draw": "固定节点布局，用删边或干预标记表达变化",
+      "avoid": "相关关系或注意力连线不叫因果",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "reasoning-states",
+      "cat": "表达",
+      "name": "逐步推理状态",
+      "when": "同一个 token 或推理状态会反复刷新",
+      "draw": "对齐初始、掩码、更新、锁定等状态",
+      "avoid": "不是实际解码过程则只标示意",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "agents-tools",
+      "cat": "表达",
+      "name": "Agent／工具交互",
+      "when": "系统角色、工具返回和人工校正是主要交互",
+      "draw": "角色按输入输出映射到包或文档，不堆角色头像",
+      "avoid": "普通算子链不包装成多 Agent",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "result-ablation",
+      "cat": "表达",
+      "name": "结果对照与消融小窗",
+      "when": "要证明关键机制影响结果或给出观察例证",
+      "draw": "对齐同输入各列，保留实测口径和轴",
+      "avoid": "如果用户要纯架构图则移出",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "metric-trend",
+      "cat": "表达",
+      "name": "指标热图／曲线／数据表",
+      "when": "特定结论确实需要定量证据",
+      "draw": "有单位、图例、轴或表头，避免夸大差别",
+      "avoid": "不把效果图当架构组件冒充方法",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "embedding-clusters",
+      "cat": "表达",
+      "name": "表征投影与簇",
+      "when": "有实际降维或需要讲清概念性的局部关系",
+      "draw": "保持投影设定，真实分析与示意用不同标识",
+      "avoid": "没有科学依据不画漂亮聚类作为结果",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "comparison-callout",
+      "cat": "表达",
+      "name": "对照片段／放大框",
+      "when": "差异只有看局部才容易辨认",
+      "draw": "同位置裁切并注明标注或缩放，让读者从原图追到对照",
+      "avoid": "不是架构算子展开；不得放大一张、缩小另一张来强化效果",
+      "aliases": "",
+      "asset": null
+    },
+    {
+      "id": "identity-center",
+      "cat": "数据",
+      "name": "身份中心",
+      "when": "需明确区分簇的代表位置和实际样本",
+      "draw": "同一身份用同一中心标记，不改变含义",
+      "avoid": "不是采样点或显著性标记",
+      "aliases": "",
+      "asset": {
+        "file": "distribution.svg",
+        "box": "0 0 24 24"
+      }
+    },
+    {
+      "id": "distribution-boundary",
+      "cat": "数据",
+      "name": "分布边界",
+      "when": "读者必须看见范围、方向或重叠而不仅是中心",
+      "draw": "浅填色加细虚线，重叠处能辨认",
+      "avoid": "没有统计定义不叫置信椭圆",
+      "aliases": "",
+      "asset": {
+        "file": "distribution.svg",
+        "box": "0 0 104 60"
+      }
+    },
+    {
+      "id": "domain-gap-band",
+      "cat": "数据",
+      "name": "域间隔带",
+      "when": "对照要直观看出两域分开与部分交叠",
+      "draw": "只在有示意间隔的面板画窄带，统一参考系",
+      "avoid": "不暗示可量化距离或对齐成功",
+      "aliases": "",
+      "asset": {
+        "file": "distribution.svg",
+        "box": "0 0 120 68"
+      }
+    },
+    {
+      "id": "database-store",
+      "cat": "数据",
+      "name": "数据库／持久存储",
+      "when": "输入或中间状态来自明确的可持久存储数据源",
+      "draw": "用圆柱叠层及数据名称；注明读写方向",
+      "avoid": "普通张量、缓存或训练批次别默认画成数据库",
+      "aliases": "数据集 持久存储 database 圆柱",
+      "asset": {
+        "file": "storage.svg",
+        "box": "0 0 150 78"
+      }
+    },
+    {
+      "id": "database-lookup",
+      "cat": "数据",
+      "name": "数据库检索",
+      "when": "步骤对某存储执行筛选、查找或查询",
+      "draw": "数据库圆柱加放大镜，另标 query、filter 或 lookup 及返回的数据",
+      "avoid": "仅载入整库时用无放大镜版；不暗示向量检索",
+      "aliases": "查库 database 检索 查询 放大镜",
+      "asset": {
+        "file": "storage.svg",
+        "box": "0 0 150 78"
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "C01",
+      "note": "多源证据、路由、验证三栏",
+      "rules": [
+        "parallel-modalities",
+        "conditional-gate",
+        "agents-tools",
+        "overview-detail"
+      ]
+    },
+    {
+      "id": "C02",
+      "note": "四段标题带和逐轮拓扑",
+      "rules": [
+        "stage-rail",
+        "state-handoff",
+        "rooted-neighborhood"
+      ]
+    },
+    {
+      "id": "C03",
+      "note": "总流程下的多个机制和比较小图",
+      "rules": [
+        "overview-detail",
+        "contrast-lanes",
+        "embedding-clusters"
+      ]
+    },
+    {
+      "id": "C04",
+      "note": "准则与评分支路回到策略",
+      "rules": [
+        "contrast-lanes",
+        "feedback-loop",
+        "weighting"
+      ]
+    },
+    {
+      "id": "C05",
+      "note": "原图分块、被选小块和表征簇",
+      "rules": [
+        "patch-grid",
+        "weighting",
+        "embedding-clusters",
+        "overview-detail"
+      ]
+    },
+    {
+      "id": "C07",
+      "note": "多张架构图的层级排布合集",
+      "rules": [
+        "overview-detail",
+        "nested-operator-group",
+        "local-legend"
+      ]
+    },
+    {
+      "id": "C08",
+      "note": "顶层任务条与分层机制图区",
+      "rules": [
+        "stage-rail",
+        "reasoning-states",
+        "overview-detail"
+      ]
+    },
+    {
+      "id": "C09",
+      "note": "图像小图、并行流和色卡",
+      "rules": [
+        "real-image-strips",
+        "parallel-modalities",
+        "local-legend"
+      ]
+    },
+    {
+      "id": "C10",
+      "note": "分区总图、细节框和色卡",
+      "rules": [
+        "overview-detail",
+        "nested-operator-group",
+        "local-legend"
+      ]
+    },
+    {
+      "id": "C11",
+      "note": "长链主图和下方算子、对齐输入输出",
+      "rules": [
+        "overview-detail",
+        "real-image-strips",
+        "feature-slab"
+      ]
+    },
+    {
+      "id": "C12",
+      "note": "两路输入与条件、层间连接",
+      "rules": [
+        "parallel-modalities",
+        "conditional-gate",
+        "multi-stage-alignment"
+      ]
+    },
+    {
+      "id": "C13",
+      "note": "双色输入分支及融合后对比",
+      "rules": [
+        "parallel-modalities",
+        "converge",
+        "real-image-strips"
+      ]
+    },
+    {
+      "id": "C14",
+      "note": "多输入图、内部放大、统一色卡",
+      "rules": [
+        "real-image-strips",
+        "overview-detail",
+        "local-legend"
+      ]
+    },
+    {
+      "id": "C15",
+      "note": "上方阶段带、主图与多个机制小窗",
+      "rules": [
+        "stage-rail",
+        "overview-detail",
+        "heatmap-axis"
+      ]
+    },
+    {
+      "id": "C17",
+      "note": "叠片多尺度流程与局部机制",
+      "rules": [
+        "feature-slab",
+        "multi-stage-alignment",
+        "overview-detail"
+      ]
+    },
+    {
+      "id": "C18",
+      "note": "多尺度流程、机制与输出小图",
+      "rules": [
+        "multi-stage-alignment",
+        "feature-slab",
+        "real-image-strips"
+      ]
+    },
+    {
+      "id": "C19",
+      "note": "输入输出照片、卷积叠片及分层抽取",
+      "rules": [
+        "real-image-strips",
+        "feature-slab",
+        "encoder-decoder"
+      ]
+    },
+    {
+      "id": "C20",
+      "note": "统一主干和下面紧凑算子细化",
+      "rules": [
+        "overview-detail",
+        "nested-operator-group",
+        "real-image-strips"
+      ]
+    },
+    {
+      "id": "C21",
+      "note": "对齐节点下的因果假设与干预示意",
+      "rules": [
+        "causal-graph",
+        "contrast-lanes",
+        "overview-detail"
+      ]
+    },
+    {
+      "id": "C22",
+      "note": "并排定量图、指标矩阵与投影对照",
+      "rules": [
+        "metric-trend",
+        "heatmap-axis",
+        "embedding-clusters"
+      ]
+    },
+    {
+      "id": "C23",
+      "note": "时间序列、时间窗与分层框",
+      "rules": [
+        "waveform-window",
+        "overview-detail",
+        "nested-operator-group"
+      ]
+    },
+    {
+      "id": "C24",
+      "note": "按颜色分区、实际图像和算子对照",
+      "rules": [
+        "real-image-strips",
+        "parallel-modalities",
+        "local-legend"
+      ]
+    },
+    {
+      "id": "C25",
+      "note": "并排两组多模态数据与特征",
+      "rules": [
+        "parallel-modalities",
+        "feature-slab",
+        "local-legend"
+      ]
+    },
+    {
+      "id": "C26",
+      "note": "多输入与输出面板、内部条件关系",
+      "rules": [
+        "parallel-modalities",
+        "conditional-gate",
+        "contrast-lanes"
+      ]
+    },
+    {
+      "id": "C27",
+      "note": "多个阶段和扩展算子模块",
+      "rules": [
+        "overview-detail",
+        "stage-rail",
+        "nested-operator-group"
+      ]
+    },
+    {
+      "id": "C28",
+      "note": "图拓扑、邻域结构、特征矩阵的递进",
+      "rules": [
+        "rooted-neighborhood",
+        "token-matrix",
+        "overview-detail"
+      ]
+    },
+    {
+      "id": "C29",
+      "note": "工具、人工反馈、证据和分栏",
+      "rules": [
+        "agents-tools",
+        "feedback-loop",
+        "overview-detail"
+      ]
+    },
+    {
+      "id": "C30",
+      "note": "检索策略并排与带状总流程",
+      "rules": [
+        "contrast-lanes",
+        "stage-rail",
+        "agents-tools"
+      ]
+    },
+    {
+      "id": "C31",
+      "note": "主任务和竞争模型细节到验证回路",
+      "rules": [
+        "feedback-loop",
+        "overview-detail",
+        "conditional-gate"
+      ]
+    },
+    {
+      "id": "C32",
+      "note": "数据切片、时间窗口、聚类和排序",
+      "rules": [
+        "waveform-window",
+        "embedding-clusters",
+        "metric-trend"
+      ]
+    },
+    {
+      "id": "C33",
+      "note": "前后模块对照、流程与结果并列",
+      "rules": [
+        "contrast-lanes",
+        "result-ablation",
+        "real-image-strips"
+      ]
+    },
+    {
+      "id": "C34",
+      "note": "多路语义输入后分支、内部细化与对照",
+      "rules": [
+        "parallel-modalities",
+        "shared-fork",
+        "overview-detail"
+      ]
+    },
+    {
+      "id": "C35",
+      "note": "图像对照、冻结图标与特征体",
+      "rules": [
+        "real-image-strips",
+        "feature-slab",
+        "train-reconstruction"
+      ]
+    },
+    {
+      "id": "C36",
+      "note": "遮罩示意、视频帧列与时序细化",
+      "rules": [
+        "attention-mask",
+        "real-image-strips",
+        "overview-detail"
+      ]
+    },
+    {
+      "id": "C37",
+      "note": "多组注意力示意及视觉例子",
+      "rules": [
+        "cross-attention",
+        "nested-operator-group",
+        "real-image-strips"
+      ]
+    },
+    {
+      "id": "C38",
+      "note": "真实图像／激活、坐标变化和空间引导",
+      "rules": [
+        "real-image-strips",
+        "spatial-warp",
+        "heatmap-axis"
+      ]
+    },
+    {
+      "id": "C39",
+      "note": "生物序列、拓扑节点、计数与表征聚类",
+      "rules": [
+        "waveform-window",
+        "rooted-neighborhood",
+        "embedding-clusters",
+        "heatmap-axis"
+      ]
+    },
+    {
+      "id": "C40",
+      "note": "输入到共享多层结构、同排变体与得分",
+      "rules": [
+        "nested-operator-group",
+        "contrast-lanes",
+        "token-matrix"
+      ]
+    },
+    {
+      "id": "C41",
+      "note": "多帧图格、右栏结构细化与几何对照",
+      "rules": [
+        "real-image-strips",
+        "spatial-warp",
+        "overview-detail"
+      ]
+    },
+    {
+      "id": "C42",
+      "note": "跨模态特征、内部引线、图像样例与对照",
+      "rules": [
+        "cross-attention",
+        "real-image-strips",
+        "overview-detail"
+      ]
+    },
+    {
+      "id": "C43",
+      "note": "主模型、阶段分组与算子内部详图",
+      "rules": [
+        "encoder-decoder",
+        "overview-detail",
+        "nested-operator-group"
+      ]
+    },
+    {
+      "id": "C45",
+      "note": "长主干与贴近的局部算子视图、跳接",
+      "rules": [
+        "overview-detail",
+        "residual-add",
+        "local-legend"
+      ]
+    },
+    {
+      "id": "C46",
+      "note": "多图数据、表征聚类和小图定量对照",
+      "rules": [
+        "real-image-strips",
+        "embedding-clusters",
+        "metric-trend"
+      ]
+    },
+    {
+      "id": "C47",
+      "note": "异质输入分组、特征叠片和多输出",
+      "rules": [
+        "parallel-modalities",
+        "feature-slab",
+        "overview-detail"
+      ]
+    },
+    {
+      "id": "C48",
+      "note": "局部图群、层内计数格、分组关系",
+      "rules": [
+        "rooted-neighborhood",
+        "heatmap-axis",
+        "parallel-modalities"
+      ]
+    },
+    {
+      "id": "C49",
+      "note": "总图与适配器局部、特征栈和状态读出",
+      "rules": [
+        "overview-detail",
+        "nested-operator-group",
+        "token-matrix"
+      ]
+    },
+    {
+      "id": "C50",
+      "note": "门控或阈值前后位置，与小矩阵配合",
+      "rules": [
+        "conditional-gate",
+        "heatmap-axis",
+        "contrast-lanes"
+      ]
+    },
+    {
+      "id": "C51",
+      "note": "同一病理输入的两条路径、下方对照",
+      "rules": [
+        "real-image-strips",
+        "contrast-lanes",
+        "weighting"
+      ]
+    },
+    {
+      "id": "C52",
+      "note": "图形化对象、图关系和共享分支",
+      "rules": [
+        "rooted-neighborhood",
+        "shared-fork",
+        "overview-detail"
+      ]
+    },
+    {
+      "id": "C54",
+      "note": "总体网络、特征条、放大机制与图像出处",
+      "rules": [
+        "overview-detail",
+        "token-matrix",
+        "real-image-strips"
+      ]
+    },
+    {
+      "id": "C55",
+      "note": "不同角色/对象、候选路由和局部图",
+      "rules": [
+        "agents-tools",
+        "conditional-gate",
+        "rooted-neighborhood"
+      ]
+    },
+    {
+      "id": "C56",
+      "note": "顶部跨轮带，局部模块及矩阵对照",
+      "rules": [
+        "stage-rail",
+        "state-handoff",
+        "overview-detail",
+        "heatmap-axis"
+      ]
+    },
+    {
+      "id": "C57",
+      "note": "任务页眉、动作/反事实并排、更新回路",
+      "rules": [
+        "feedback-loop",
+        "contrast-lanes",
+        "agents-tools"
+      ]
+    },
+    {
+      "id": "C58",
+      "note": "模态图像主图、特征流程与结果小窗",
+      "rules": [
+        "parallel-modalities",
+        "real-image-strips",
+        "result-ablation"
+      ]
+    },
+    {
+      "id": "C59",
+      "note": "带通道标记的卷积核和特征空间",
+      "rules": [
+        "feature-slab",
+        "multi-stage-alignment",
+        "heatmap-axis"
+      ]
+    },
+    {
+      "id": "C60",
+      "note": "实验表和同输入的结果序列",
+      "rules": [
+        "metric-trend",
+        "result-ablation",
+        "comparison-callout"
+      ]
+    },
+    {
+      "id": "C61",
+      "note": "模态通道变化、算子细化和真实图对照",
+      "rules": [
+        "weighting",
+        "overview-detail",
+        "result-ablation"
+      ]
+    },
+    {
+      "id": "C62",
+      "note": "全局编码、局部机制及右侧分布对照",
+      "rules": [
+        "overview-detail",
+        "feature-slab",
+        "embedding-clusters"
+      ]
+    },
+    {
+      "id": "C63",
+      "note": "掩码、并行更新与锁定状态",
+      "rules": [
+        "reasoning-states",
+        "attention-mask",
+        "stage-rail"
+      ]
+    },
+    {
+      "id": "C64",
+      "note": "持久记忆、读写路径与局部分析",
+      "rules": [
+        "state-handoff",
+        "feedback-loop",
+        "overview-detail"
+      ]
+    },
+    {
+      "id": "C65",
+      "note": "交叉尺度时间窗、波形及异常对照",
+      "rules": [
+        "waveform-window",
+        "multi-stage-alignment",
+        "metric-trend"
+      ]
+    },
+    {
+      "id": "C66",
+      "note": "全局轮次带、分布采样及同一身份聚合",
+      "rules": [
+        "stage-rail",
+        "distribution-glyph",
+        "sample-contrast",
+        "prototype-merge"
+      ]
+    }
+  ]
+}
