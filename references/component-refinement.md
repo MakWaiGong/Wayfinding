@@ -9,17 +9,17 @@
 | `stage-rail` | [SVG](../assets/architecture/layout-variants.svg) | 已精修 | 单个主阶段贴着证据小图，关闭其余展开 |
 | `freeze-swap` | [SVG](../assets/architecture/layout-variants.svg) | 已精修 | 两阶段状态和参数指纹对齐 |
 | `zoom-fan` | [SVG](../assets/architecture/layout-variants.svg) | 已精修 | 原轨迹和点按同一空间变换放大，边接边 |
-| `residual-add` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
-| `rooted-neighborhood` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
-| `edge-type-counts` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
-| `attribute-presence` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
-| `missing-slot` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
-| `token-matrix` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
-| `nested-operator-group` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
+| `residual-add` | [SVG](../assets/architecture/graph-tensors.svg) | 已精修 | 以三维特征示例逐元素校验 x＋F(x) |
+| `rooted-neighborhood` | [SVG](../assets/architecture/graph-tensors.svg) | 已精修 | 同一邻接图的根、一跳诱导邻域与外侧边界 |
+| `edge-type-counts` | [SVG](../assets/architecture/graph-tensors.svg) | 已精修 | 真实着色关联边逐类计数，不将非关联边算入 |
+| `attribute-presence` | [SVG](../assets/architecture/graph-tensors.svg) | 已精修 | 固定模式中 null 是值、不是缺键 |
+| `missing-slot` | [SVG](../assets/architecture/graph-tensors.svg) | 已精修 | 只补 `∅` 位，实测模态特征按位保持 |
+| `token-matrix` | [SVG](../assets/architecture/graph-tensors.svg) | 已精修 | 显式 token 与通道轴，紧贴矩阵定位查询行 |
+| `nested-operator-group` | [SVG](../assets/architecture/graph-tensors.svg) | 已精修 | 展开实际 QKᵀ 权重和 V 的关系，并保持边界 |
 | `transformer-pre-ln` | [SVG](../assets/architecture/layout-variants.svg) | 已精修 | LN仅进入变换支路，直通 x 的 + 端口 |
 | `transformer-post-ln` | [SVG](../assets/architecture/layout-variants.svg) | 已精修 | 先加直通 x，再对合并后的对象归一化 |
 | `cross-attention` | [SVG](../assets/architecture/layout-variants.svg) | 已精修 | 用两个查询和三个源项计算权重，显示对应的值混合 |
-| `attention-query-row` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
+| `attention-query-row` | [SVG](../assets/architecture/graph-tensors.svg) | 已精修 | 同一查询行按原有 key 顺序展开数值 |
 | `identity-center` | [SVG](../assets/architecture/distribution.svg) | 已精修 | 样本坐标与实际样本均值同图 |
 | `distribution-boundary` | [SVG](../assets/architecture/distribution.svg) | 已精修 | 点样本、均值与轮廓共坐标 |
 | `domain-gap-band` | [SVG](../assets/architecture/distribution.svg) | 已精修 | 同轴双组与带内跨度 |
