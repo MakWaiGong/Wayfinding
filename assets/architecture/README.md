@@ -103,3 +103,7 @@
 ![WorldMirror：分视图 token 包和多头输出墙](icml26-worldmirror.svg)
 
 [WorldMirror 可编辑组件](icml26-worldmirror.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![Perception in Reflection：双角色跨轮交接](icml25-reper.svg)
+
+[Perception in Reflection 可编辑组件](icml25-reper.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
