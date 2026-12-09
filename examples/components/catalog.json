@@ -953,6 +953,19 @@
         "file": "icml26-hatch.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "关系",
+      "id": "joint-topk-original-indices",
+      "name": "跨模态共排 Top‑K，原位置保留",
+      "when": "同一个预算同时筛选不同模态的 token，模型仍用被选 token 的原始位置。",
+      "draw": "颜色固定区分模态，把候选放进同一打分带。用空心虚线画已剔除的位置只为解释索引，不送进后续模块；绕过筛选的 token 另标。",
+      "avoid": "不画成各模态各选 K 个，不在压缩后重新编号，不让虚线占位误读为实际 token。",
+      "aliases": "joint top-k; shared quota; kept positional index; audio video compression",
+      "asset": {
+        "file": "icml26-echoingpixels.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
