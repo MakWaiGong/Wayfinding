@@ -87,3 +87,7 @@
 ![GraphGPT：同一个图节点如何在序列里重复出现](icml25-graphgpt.svg)
 
 [GraphGPT 可编辑组件](icml25-graphgpt.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![scBIG：主干贴合详图和旁列训练约束](icml26-scbig.svg)
+
+[scBIG 可编辑组件](icml26-scbig.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
