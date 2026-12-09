@@ -131,3 +131,7 @@
 ![HATCH：同一物体在两张图上的补丁对应](icml26-hatch.svg)
 
 [HATCH 可编辑组件](icml26-hatch.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![EchoingPixels：跨模态共用筛选预算并保留位置](icml26-echoingpixels.svg)
+
+[EchoingPixels 可编辑组件](icml26-echoingpixels.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
