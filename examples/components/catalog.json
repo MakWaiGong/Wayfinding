@@ -1148,6 +1148,22 @@
         "file": "icml25-peaks.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "布局",
+      "id": "same-token-bank-alternating-scope",
+      "name": "同一批 token 交替看全局和单帧",
+      "when": "同一输入交替在不同轴或范围做自注意力，且对象顺序不变。",
+      "draw": "三列保留相同顺序和帧颜色；全局用一个容器包所有帧，帧内用三个独立窄边界。同位置特殊 token 用异色；循环标记跨两个范围。",
+      "avoid": "不复制成两套 token 或把全局注意力画成时序上的一次汇聚；不要把相机 token 当图像补丁。",
+      "aliases": "alternating attention; frame-wise global; scope; camera token",
+      "asset": {
+        "file": "cvpr25-vggt.svg",
+        "box": "0 0 206 104"
+      },
+      "venue": "CVPR",
+      "paper": "VGGT",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_VGGT_Visual_Geometry_Grounded_Transformer_CVPR_2025_paper.pdf#page=3"
     }
   ],
   "cases": [

@@ -191,3 +191,7 @@
 ![PEAKS：固定样本坐标说明录入候选后边界的变化](icml25-peaks.svg)
 
 [PEAKS 可编辑组件](icml25-peaks.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![VGGT：同一批 token 交替看全局和单帧](cvpr25-vggt.svg)
+
+[VGGT 可编辑组件](cvpr25-vggt.svg) · [CVPR 逐篇拆解](../../references/conference-architecture-studies.md)。
