@@ -32,13 +32,13 @@
 | `shared-anchor-prefix-update` | [SVG](../assets/architecture/icml25-ttt.svg) | 已精修 | 区分共享梯度锚点、逐项累计权重与各位置读出 |
 | `grid-to-memory-order` | [SVG](../assets/architecture/icml26-hilberta.svg) | 已精修 | 同编号二维 Hilbert 走线与连续存储保持一一映射 |
 | `fixed-order-sliding-window` | [SVG](../assets/architecture/icml26-hilberta.svg) | 已精修 | 固定索引展示逐层平移和末尾折回 |
-| `shared-projection-raster-compare` | [SVG](../assets/architecture/icml26-turbogs.svg) | 待精修 | — |
-| `operation-gradient-legend` | [SVG](../assets/architecture/icml26-turbogs.svg) | 待精修 | — |
-| `table-axis-transition` | [SVG](../assets/architecture/icml25-tabicl.svg) | 待精修 | — |
-| `visible-context-query-pair` | [SVG](../assets/architecture/icml25-tabicl.svg) | 待精修 | — |
-| `part-label-before-generation` | [SVG](../assets/architecture/icml25-dd3d.svg) | 待精修 | — |
-| `distribution-code-color-continuity` | [SVG](../assets/architecture/icml26-perturbdiff.svg) | 待精修 | — |
-| `target-only-noise-control-bypass` | [SVG](../assets/architecture/icml26-perturbdiff.svg) | 待精修 | — |
+| `shared-projection-raster-compare` | [SVG](../assets/architecture/icml26-turbogs.svg) | 已精修 | 同一示例全图栅格复用像素值，采样路径只显示对应坐标的子集 |
+| `operation-gradient-legend` | [SVG](../assets/architecture/icml26-turbogs.svg) | 已精修 | 高斯投影和采样像素具象化；正向栅格化与像素损失的参数梯度分向标注 |
+| `table-axis-transition` | [SVG](../assets/architecture/icml25-tabicl.svg) | 已精修 | 连续追踪同行，分开列向跨样本、行向跨特征与行向量的处理轴 |
+| `visible-context-query-pair` | [SVG](../assets/architecture/icml25-tabicl.svg) | 已精修 | 上下对应展示特征向量及标签槽；查询显式缺标签并指向示例上下文 |
+| `part-label-before-generation` | [SVG](../assets/architecture/icml25-dd3d.svg) | 已精修 | 用区间给噪声样本预分部件标签，颜色和标签语义延续到 SIREN 生成点 |
+| `distribution-code-color-continuity` | [SVG](../assets/architecture/icml26-perturbdiff.svg) | 已精修 | 用两份示例点集和按核函数计算的有限评估值可视化均值嵌入 |
+| `target-only-noise-control-bypass` | [SVG](../assets/architecture/icml26-perturbdiff.svg) | 已精修 | 目标编码格片发生变化，控制编码走不加噪的支路，分端口进入联合注意力 |
 | `graph-walk-identity-to-token` | [SVG](../assets/architecture/icml25-graphgpt.svg) | 待精修 | — |
 | `aligned-operator-above-backbone` | [SVG](../assets/architecture/icml26-scbig.svg) | 待精修 | — |
 | `aligned-mixed-vs-separate-channels` | [SVG](../assets/architecture/icml25-pde-transformer.svg) | 待精修 | — |
