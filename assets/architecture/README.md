@@ -251,3 +251,7 @@
 ![GauUpdate：局部原语提取与基底保留两支路](iccv25-gauupdate.svg)
 
 [GauUpdate 可编辑组件](iccv25-gauupdate.svg) · [ICCV 逐篇拆解](../../references/conference-architecture-studies.md)。
+
+![TimeOmni：输入越长，所用补丁也可越宽](iclr26-timeomni.svg)
+
+[TimeOmni (SciTS) · ICLR 2026 可编辑组件](iclr26-timeomni.svg) · [ICLR 逐篇拆解](../../references/conference-architecture-studies.md)。

@@ -79,3 +79,9 @@
 - [CVF 官方论文](https://openaccess.thecvf.com/content/ICCV2025/papers/Ren_GauUpdate_New_Object_Insertion_in_3D_Gaussian_Fields_with_Consistent_ICCV_2025_paper.pdf#page=3) · Fig. 3，PDF 第 3 页（会议页 28655）。
 - **设计与布局**：左边以不同的高斯场和相机标记源/目标；配准、分割、内禀分解和融合分区。被分割的新物体在分割和合入结果之间沿用身份，场景的照明与阴影在最后一块另行处理，不能把合入画成将源场整体覆盖目标场。
 - **提取的组件**：`local-primitive-set-composition`。程序绘制的通用椭球集合与原位底图只说明组合拓扑，不包含原图、实际形态或光照优化结果。
+
+## TimeOmni (SciTS) · ICLR 2026
+
+- [ICLR 正式版](https://proceedings.iclr.cc/paper_files/paper/2026/file/ba1d33849b963efc6b5d3082ad68f480-Paper-Conference.pdf#page=5) · Fig. 3，第 5 页；§4.1。
+- **设计与布局**：全图固定输入序列和文本提示两条路；路由器旁边放不同尺寸的 patch experts，并将多通道展平细节移到左上小窗。正文说明路由依整条展平长度选择 patch size，而不是逐 token 选专家。图元用实际波形和宽度差画出该选择，右端用同数 token 作简化示意，原文目标是一个数量区间。
+- **提取的组件**：`sample-length-adaptive-patch-width`，原创示意，可替换示例配色和对象。

@@ -1382,6 +1382,22 @@
       "venue": "ICCV",
       "paper": "GauUpdate",
       "source": "https://openaccess.thecvf.com/content/ICCV2025/papers/Ren_GauUpdate_New_Object_Insertion_in_3D_Gaussian_Fields_with_Consistent_ICCV_2025_paper.pdf#page=3"
+    },
+    {
+      "cat": "数据",
+      "id": "sample-length-adaptive-patch-width",
+      "name": "按序列长度改变补丁宽度，收束 token 数",
+      "when": "不同记录长短差异大，路由的是整条序列的补丁宽度，目标是把 token 数约束在近似相同范围。",
+      "draw": "上短下长各画实际波形，并用同一时间单位对齐起点；选择窄、宽不同的补丁分别覆盖信号。右端输出对齐为长度相近的 token 条，批注原时间长度不变。",
+      "avoid": "不要画成逐 token 走专家，也不要把长记录压扁成同等时间跨度来掩盖输入时长差异。",
+      "aliases": "length router; adaptive patch sizes; fixed token budget; 整序列 patch expert",
+      "asset": {
+        "file": "iclr26-timeomni.svg",
+        "box": "0 0 188 94"
+      },
+      "venue": "ICLR",
+      "paper": "TimeOmni (SciTS) · ICLR 2026",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ba1d33849b963efc6b5d3082ad68f480-Paper-Conference.pdf#page=5"
     }
   ],
   "cases": [
