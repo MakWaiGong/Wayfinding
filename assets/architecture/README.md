@@ -95,3 +95,7 @@
 ![PDE-Transformer：同源通道分组与等尺度旁路](icml25-pde-transformer.svg)
 
 [PDE-Transformer 可编辑组件](icml25-pde-transformer.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![Segment Anyword：同词掩膜与局部可优化状态](icml25-segment-anyword.svg)
+
+[Segment Anyword 可编辑组件](icml25-segment-anyword.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
