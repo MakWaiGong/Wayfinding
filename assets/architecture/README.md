@@ -67,3 +67,7 @@
 ![HilbertA：固定网格、顺序条和滑动窗口原创示意](icml26-hilberta.svg)
 
 [HilbertA 可编辑组件](icml26-hilberta.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![TurboGS：共享投影和梯度流原创示意](icml26-turbogs.svg)
+
+[TurboGS 可编辑组件](icml26-turbogs.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
