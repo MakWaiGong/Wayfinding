@@ -927,6 +927,19 @@
         "file": "icml26-baguan-ts.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "数据",
+      "id": "mixture-target-residual-same-time",
+      "name": "原信号、目标与残差共时间轴",
+      "when": "信号分离或去除模块既返回选择出的成分，也返回剩余信号。",
+      "draw": "三条波形上下共时间轴，目标时段设成贯通三行的淡色带；混合、目标、残差各固定一种线色。看目标前后时保留原来的时刻，不裁掉静音。",
+      "avoid": "不要让读者以为目标/残差发生在重排后的时间段；除非实证或算法保证，不应宣称分解严格守恒。",
+      "aliases": "waveform source separation; target versus residual; common timeline",
+      "asset": {
+        "file": "icml26-sam-audio.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
