@@ -220,3 +220,9 @@
 - [PMLR 论文](https://proceedings.mlr.press/v267/shen25j.html) · Fig. 2，PDF 第 3 页。
 - **设计与布局**：用真实胶片做入口；第一组变化沿时间轴删整帧，第二组变化只发生在仍存在的帧内部。示意的上下对齐比给一条抽象“Compression”箭头更清楚：可以直接指出何时缺了整帧、何时只是少几个 token。
 - **提取的组件**：`frame-then-patch-compression`，可替换胶片与 token 组，不含论文图片。
+
+## 36｜DiSCO / Table-GLS · ICML 2026
+
+- [PMLR 论文](https://proceedings.mlr.press/v306/zhu26a.html) · Fig. 2，PDF 第 3 页。
+- **设计与布局**：左栏做结构／内容两路对齐，右栏的全局→局部→推理不是三个等价框：模块每次交接都有实体，先输出目标行列索引，再得到可阅读的紧凑子表，最后才进行证据问答。
+- **提取的组件**：`table-index-to-evidence-crop`，可复用在检索或证据布局图，选择区域始终保留原格身份。

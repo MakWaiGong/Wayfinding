@@ -231,3 +231,7 @@
 ![LongVU：先整帧去重，再在保留帧内压缩补丁](icml25-longvu.svg)
 
 [LongVU 可编辑组件](icml25-longvu.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![DiSCO：保留原索引的可追溯证据子表](icml26-disco.svg)
+
+[DiSCO / Table-GLS 可编辑组件](icml26-disco.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。

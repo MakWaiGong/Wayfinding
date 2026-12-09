@@ -1305,6 +1305,19 @@
         "file": "icml25-longvu.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "数据",
+      "id": "table-index-to-evidence-crop",
+      "name": "行列索引收成可追溯证据子表",
+      "when": "问答或分析先在全表确定相关行列，再用重排的子表作为证据。",
+      "draw": "全表保留表头与标号，先用两侧色带各标目标行/列，交叉格用更深色；右侧紧凑证据子表保留原表头和值，不用浮在外面的截图代替。",
+      "avoid": "不要把行筛选与列筛选混成同一个模糊框；子表重排后必须能找到原始格。",
+      "aliases": "table crop; row-column indices; evidence subtable; structure guided QA",
+      "asset": {
+        "file": "icml26-disco.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
