@@ -255,3 +255,7 @@
 ![TimeOmni：输入越长，所用补丁也可越宽](iclr26-timeomni.svg)
 
 [TimeOmni (SciTS) · ICLR 2026 可编辑组件](iclr26-timeomni.svg) · [ICLR 逐篇拆解](../../references/conference-architecture-studies.md)。
+
+![MUFASA：槽位配掩膜先按对象重排再融合](cvpr26-mufasa.svg)
+
+[MUFASA 可编辑组件](cvpr26-mufasa.svg) · [CVPR 逐篇拆解](../../references/conference-architecture-studies.md)。
