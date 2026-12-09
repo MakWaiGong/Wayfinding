@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>架构图组件库 | 问渡</title><meta name="description" content="按绘图问题查找问渡的组件、技法和参考案例。">
+<style>
+:root{color-scheme:light;--bg:#f5f3ed;--paper:#fffef9;--ink:#202a28;--muted:#52625c;--line:#cbd1c8;--accent:#28564c;--wash:#e7efe7}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Arial,"Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-underline-offset:.18em}button,input{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1210px,calc(100% - 48px));margin:auto}.bar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:17px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;letter-spacing:.08em;text-decoration:none;color:var(--ink)}.site-nav{display:flex;gap:16px;flex-wrap:wrap;font-size:13px}
+header{display:grid;grid-template-columns:1fr auto;align-items:end;gap:18px;padding:25px 0 20px}
+h1{font-size:clamp(34px,5vw,56px);letter-spacing:-.04em;line-height:1.08;margin:0 0 8px}
+.hint,.muted{color:var(--muted);margin:0}.stats{display:flex;gap:13px;font-size:13px;color:var(--muted);flex-wrap:wrap}
+.stats strong{display:block;font-size:26px;line-height:1.1;color:var(--accent)}
+.search{display:flex;align-items:center;gap:8px}.search input{width:100%;padding:11px 13px;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:7px}
+.light,.tabs button,.filters button{border:1px solid var(--line);border-radius:6px;background:var(--paper);padding:6px 10px;color:var(--accent);white-space:nowrap}
+.tabs,.filters{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.tabs [aria-pressed=true],.filters [aria-pressed=true]{background:var(--accent);color:white;border-color:var(--accent)}
+.rail{margin:9px 0 12px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:10px}
+.item{border:1px solid var(--line);border-radius:8px;background:var(--paper);padding:11px;min-width:0;display:flex;flex-direction:column}
+.item .picture{height:90px;display:grid;place-items:center;background:#f5f7f3;border:1px solid #dce4dc;border-radius:4px;margin:-1px -1px 8px}
+.picture svg{width:145px;height:72px;overflow:visible;color:var(--accent)}
+.item h2{margin:0 0 2px;font-size:17px;line-height:1.25}.item .category{font-size:11px;color:var(--muted);margin-bottom:4px}.item p{margin:4px 0;font-size:13px}.item .foot{margin-top:auto;padding-top:7px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12px}
+.item button{font-size:12px;padding:3px 7px}.tag{border:1px solid var(--line);padding:2px 5px;border-radius:4px;font-size:11px}
+.case{padding:9px 4px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:54px 1fr;gap:5px 10px}.case strong{color:var(--accent)}.case .tags{grid-column:2;display:flex;gap:5px;flex-wrap:wrap}
+footer{padding:20px 0 28px;color:var(--muted);font-size:12px}
+@media(max-width:680px){.wrap{width:calc(100% - 24px)}.bar{align-items:flex-start}.site-nav{gap:8px}header{grid-template-columns:1fr;align-items:start;gap:13px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.item{padding:8px}.item .picture{height:68px}.picture svg{width:100px;height:56px}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}.bar{flex-direction:column;gap:5px}.stats strong{font-size:20px}}
+</style></head><body><div class="wrap">
+<nav class="bar" aria-label="站点导航"><a class="brand" href="https://github.com/MakWaiGong/Wayfinding">问渡 / WAYFINDING</a><div class="site-nav"><a href="https://github.com/MakWaiGong/Wayfinding/blob/main/references/architecture-figures.md">绘图 Skill</a><a href="https://github.com/MakWaiGong/Wayfinding/tree/main/assets/architecture">源文件</a></div></nav>
+<header><div><h1>架构图组件库</h1><p class="hint">先找要表达的关系，再选组件。</p></div><div class="stats" id="stats" aria-label="库内数量"></div></header>
+<main>
+<div class="search"><input id="q" type="search" placeholder="搜索：阶段带、放大展开、Transformer、数据库…" aria-label="搜索组件或触发条件"><button class="light" id="clear" type="button">清空</button></div>
+<div class="tabs" id="tabs" aria-label="浏览方式"></div><div class="rail"><div id="filters" class="filters" aria-label="技法类别"></div><span class="muted" id="result" role="status">正在载入目录…</span></div>
+<div id="content"></div>
+<noscript><p>本页筛选需要 JavaScript。可直接查看<a href="https://github.com/MakWaiGong/Wayfinding/blob/main/references/architecture-techniques.md">技法与触发表</a>。</p></noscript>
+</main><footer>所有预览都是可复用的示意，不是论文原图或实测数据。图源、许可和适用边界请按项目核对。</footer>
+</div>
+<script>
+(function(){
+let data,mode='组件',cat='全部';
+const $=id=>document.getElementById(id);
+const make=(tag,s,cls)=>{const e=document.createElement(tag);if(s!=null)e.textContent=s;if(cls)e.className=cls;return e};
+const buttons=(box,items,selected,call)=>{box.replaceChildren();items.forEach(x=>{let b=make('button',x);b.type='button';b.setAttribute('aria-pressed',String(x===selected));b.onclick=()=>{call(x);render()};box.append(b)})};
+const has=(obj,q)=>{const hay=JSON.stringify(obj).toLocaleLowerCase();return q.every(k=>hay.includes(k));};
+const btns=['组件','全部技法','参考案例'];
+const svgNS='http://www.w3.org/2000/svg';
+function card(o){
+ const e=make('article',null,'item');
+ if(o.asset){
+  const p=make('div',null,'picture'),svg=document.createElementNS(svgNS,'svg'),u=document.createElementNS(svgNS,'use');
+  svg.setAttribute('viewBox',o.asset.box);svg.setAttribute('aria-hidden','true');u.setAttribute('href','../../assets/architecture/'+o.asset.file+'#'+o.id);svg.append(u);p.append(svg);e.append(p);
+ }
+ e.append(make('div',o.cat+' · '+(o.asset?'可编辑 SVG':'画法'), 'category'),make('h2',o.name));
+ [['触发',o.when],['画法',o.draw],['不用',o.avoid]].forEach(([k,v])=>{const p=make('p');p.append(make('strong',k+'：'),document.createTextNode(v));e.append(p)});
+ const foot=make('div',null,'foot'), b=make('button','复制提示','light');b.type='button';b.onclick=async()=>{const val='遇到：'+o.when+'。用法：'+o.draw+'。不要：'+o.avoid+'。';try{await navigator.clipboard.writeText(val);b.textContent='已复制'}catch{window.prompt('复制提示词',val)}};
+ foot.append(b);
+ if(o.asset){const l=make('a','查看 SVG 源文件');l.href='../../assets/architecture/'+o.asset.file;foot.append(l)}
+ e.append(foot);return e;
+}
+function render(){
+ if(!data)return;
+ buttons($('tabs'),btns,mode,v=>{mode=v;cat='全部'});
+ buttons($('filters'),mode==='参考案例'?[]:['全部',...new Set(data.rules.map(x=>x.cat))],cat,v=>{cat=v});
+ const q=$('q').value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
+ $('content').className=mode==='参考案例'?'cases':'grid';
+ $('content').replaceChildren();
+ const rs=mode==='参考案例'?data.cases.filter(c=>has({...c,names:c.rules.map(id=>data.byId[id].name)},q)):data.rules.filter(x=>(mode!=='组件'||x.asset)&&(cat==='全部'||x.cat===cat)&&has(x,q));
+ $('result').textContent=rs.length+' 项';
+ if(!rs.length){$('content').append(make('p','没有找到匹配项。可切换到「全部技法」，或试试更短的关键词。','muted'));return;}
+ if(mode!=='参考案例'){rs.forEach(o=>$('content').append(card(o)));return;}
+ rs.forEach(o=>{
+  const e=make('div',null,'case');e.append(make('strong',o.id),make('span',o.note));const tags=make('div',null,'tags');
+  o.rules.forEach(id=>{const b=make('button',data.byId[id].name,'light tag');b.type='button';b.onclick=()=>{mode='全部技法';cat='全部';$('q').value=id;render()};tags.append(b)});
+  e.append(tags);$('content').append(e);
+ });
+}
+$('q').addEventListener('input',render);
+$('clear').onclick=()=>{$('q').value='';$('q').focus();render()};
+fetch('catalog.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(x=>{
+ data=x;data.byId=Object.fromEntries(data.rules.map(r=>[r.id,r]));
+ [[data.rules.filter(r=>r.asset).length,'可编辑组件'],[data.rules.length,'触发规则'],[data.cases.length,'参考案例']].forEach(([n,k])=>{const e=make('span');e.append(make('strong',n),document.createTextNode(k));$('stats').append(e)});
+ render();
+}).catch(()=>{$('result').textContent='目录暂时未载入';const a=make('a','改在 GitHub 阅读技法与触发条件');a.href='https://github.com/MakWaiGong/Wayfinding/blob/main/references/architecture-techniques.md';$('content').append(a)});
+})();
+</script></body></html>
