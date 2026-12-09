@@ -111,3 +111,8 @@
 - [PMLR 论文](https://proceedings.mlr.press/v306/oi26a.html) · Fig. 2 上部 PaStA，PDF 第 3 页。
 - **设计与布局**：先用真实室内视角带出画面中的同一个区域；用 patch 网格指出“像素格位置不同但物体相同”。相似度对照紧挨例子，深度图和相机参数贴在对应关系旁。阶段条与局部放大是两层，不能把所有监督细节都当成架构主线。
 - **提取的组件**：`cross-view-patch-pair`，通用线稿示例，可换成实验原图。
+### 20. EchoingPixels · ICML 2026
+
+- [PMLR 论文](https://proceedings.mlr.press/v306/gong26g.html) · Fig. 3，PDF 第 4 页。
+- **设计与布局**：底排用帧、波形、文本区分模态，进入共同编码后沿原列向上流动。音频和视频加入同一 Top‑K 打分池；文本原样通过。最后用虚线槽提醒被裁掉的位置，实际序列只保留选中的 token 和原位置索引。
+- **提取的组件**：`joint-topk-original-indices`，用于区分“移除 token”与“改变剩余 token 的时间坐标”；与 SEER 的同槽替换不同。
