@@ -1044,6 +1044,19 @@
         "file": "icml26-hint.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "数据",
+      "id": "tree-leaf-probability-strip",
+      "name": "同一检索树上的粗粒度概率与叶向量",
+      "when": "树上不同深度都可作表示，且需在相同叶索引上比较查询和候选项。",
+      "draw": "树放上方，叶端对齐一根编号条；查询和文档的软分配画成两条共享叶轴的小热图。粗层概率贴在将其分开的父边，允许读者直接选粒度。",
+      "avoid": "不要省略共享的叶顺序，也不要把软分配图画成只走一条硬路径。",
+      "aliases": "retrieval tree; leaf assignment; aligned probability strip; 多粒度查找",
+      "asset": {
+        "file": "icml26-retreever.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [

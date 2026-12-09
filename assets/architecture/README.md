@@ -159,3 +159,7 @@
 ![HInT：表格的行、列和层级表头超边](icml26-hint.svg)
 
 [HInT 可编辑组件](icml26-hint.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![Retreever：检索树和对齐的软分配叶向量](icml26-retreever.svg)
+
+[Retreever 可编辑组件](icml26-retreever.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。

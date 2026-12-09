@@ -166,3 +166,9 @@
 - [PMLR 论文](https://proceedings.mlr.press/v306/lee26p.html) · Fig. 3–4，PDF 第 4 页。
 - **设计与布局**：总图先比较信息是输在入口还是送进结构层，再只展开注入和 hyperedge→node 的关系。Fig. 4 另取一张带层级表头的小表，对象与单元格位置不动，行、列、跨列表头用可重叠边界多对多表达，而非画拥挤的完全图。
 - **提取的组件**：`table-hyperedges-overlap`。通用数值和表头，不复用论文示例。
+
+## 27｜Retreever · ICML 2026
+
+- [PMLR 论文](https://proceedings.mlr.press/v306/gupta26c.html) · Fig. 1，PDF 第 1 页。
+- **设计与布局**：上方给出一对可阅读的问答材料，编码后汇入同一树，边上的分配概率与叶子上的向量分开。下方两排概率共用叶节点坐标，让比较不依赖读者记住整棵树；终端成条也紧凑。
+- **提取的组件**：`tree-leaf-probability-strip`。所有概率为通用例子。
