@@ -39,3 +39,10 @@
 - 作者的取舍：Fig. 1 用表格、单元格向量体和行向量分别承担三个尺度的语义，三次 Transformer 的区别主要是**在哪个轴交互**，不靠反复写一个相同框。到 ICL 时才让标签片接到已有标签的样本；测试样本从同一前向取预测。Fig. 2 单独拆一列的诱导点注意力和权重/偏置从哪里来，不把矩阵推导塞进 Fig. 1。
 - 设计经验：表输入不等于 token 格。先把表的两轴和每次变换后保留的维度画实；无标签查询和带标签上下文应通过具体缺口说明可见性，不通过模糊的训练／测试框暗示另跑一次训练。
 - 新件：[原创 SVG](../assets/architecture/icml25-tabicl.svg)：`table-axis-transition`（同一批表格分层沿不同轴交互）与 `visible-context-query-pair`（一次前向，标签只进上下文）。示例连线只是少数可读依赖，不是完整注意力掩码。
+
+## 06｜Point Cloud Dataset Distillation (DD3D)
+
+- 来源：[ICML 2025 / PMLR PDF](https://raw.githubusercontent.com/mlresearch/v267/main/assets/bo25a/bo25a.pdf#page=4)，**Fig. 2（第 4 页）**，原图和图注已核对。
+- 作者的取舍：先展示噪声按值域分段并着上部件色，再通过生成器得到各部件点集；比对的真实部件和完整形状放在另一侧。同一套颜色贯穿分段、局部和整体，清楚区别于先造形状再分割。图中没有逐层展开生成器，因为关键是标签的时序与部件对照。
+- 设计经验：标签要放在它实际进入因果链的地方；部件到整物靠保留标记，而不是文字链。此画法可以用于部件条件生成，不可迁移为一般的事后分割。
+- 新件：[原创 SVG](../assets/architecture/icml25-dd3d.svg) 的 `part-label-before-generation`，用简化树形演示“标签先到 → 分件生成 → 合看”，不复用原论文形状或数值。
