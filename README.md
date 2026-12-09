@@ -46,13 +46,13 @@
 
 | 案例 | 展示什么 | 继续阅读 |
 | --- | --- | --- |
-| **RNALoc 公开版** | 三页交互：定义课题、比较 0°/60° 投影、展开指标研讨 | [HTML 文件](examples/rnaloc/index.html) · [逐页口播稿](examples/rnaloc/speaker-notes.md) |
+| **RNALoc 公开版** | 三页交互：定义课题、比较 0°/60° 投影、展开指标研讨 | [打开交互演示](https://makwaigong.github.io/Wayfinding/examples/rnaloc/) · [逐页口播稿](examples/rnaloc/speaker-notes.md) |
 
 ![公开演示的 0° 与 60° 画面对照：上面投影重合，下面投影分离](examples/rnaloc/projection-preview.svg)
 
 上：0°，二维投影重合。下：60°，深度差异进入二维投影。依据原组会汇报改编，点云为合成示意，不含研究原始素材或未发表结果。
 
-[下载交互版 HTML](https://raw.githubusercontent.com/MakWaiGong/Wayfinding/main/examples/rnaloc/index.html)，用浏览器打开后可离线切换角度。
+[打开交互演示](https://makwaigong.github.io/Wayfinding/examples/rnaloc/) 可直接在浏览器运行；[HTML 源文件](examples/rnaloc/index.html)也可下载离线使用。
 
 ## 3. 如何使用
 
