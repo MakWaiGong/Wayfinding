@@ -59,3 +59,7 @@
 ![ICML CoreMatching 提炼的三种原创示意组件](icml25-corematching.svg)
 
 [论文出处、设计取舍和触发条件](../../references/icml-architecture-studies.md) · [可编辑组件](icml25-corematching.svg)。
+
+![TTT：状态接口与固定参考态原创示意](icml25-ttt.svg)
+
+[TTT 可编辑组件](icml25-ttt.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
