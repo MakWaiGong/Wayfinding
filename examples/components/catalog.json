@@ -1057,6 +1057,19 @@
         "file": "icml26-retreever.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "数据",
+      "id": "surface-node-curve-edge-lift",
+      "name": "面特征送节点，交线特征送边",
+      "when": "从几何边界表示建图，不同几何对象编码后分别成为节点与边的属性。",
+      "draw": "原实体至少露出一个确实可识别的面及两面交线；面用片状图元，线单独用细曲线。建图后把同色片放在节点旁、同色线沿实际边，不用一张混合特征矩阵抹平语义。",
+      "avoid": "面和边只在关系正确时连接；别把面上的采样点冒充图节点，更不能把边信息放到同一个节点输出。",
+      "aliases": "B-rep; face adjacency; edge attributes; surface curve encoders",
+      "asset": {
+        "file": "icml26-equicad.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [

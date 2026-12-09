@@ -172,3 +172,9 @@
 - [PMLR 论文](https://proceedings.mlr.press/v306/gupta26c.html) · Fig. 1，PDF 第 1 页。
 - **设计与布局**：上方给出一对可阅读的问答材料，编码后汇入同一树，边上的分配概率与叶子上的向量分开。下方两排概率共用叶节点坐标，让比较不依赖读者记住整棵树；终端成条也紧凑。
 - **提取的组件**：`tree-leaf-probability-strip`。所有概率为通用例子。
+
+## 28｜EquiCAD · ICML 2026
+
+- [PMLR 论文](https://proceedings.mlr.press/v306/su26g.html) · Fig. 1，PDF 第 3 页。
+- **设计与布局**：实体分解时把真实面片和两面交线画出来；上下两条编码流保留不同对象，连接结构由中间的邻接矩阵决定。汇到图编码器之前仍能分辨面特征与曲线特征，图的节点和边因此不是装饰。
+- **提取的组件**：`surface-node-curve-edge-lift`。原创小几何示例，不使用数据集样本。

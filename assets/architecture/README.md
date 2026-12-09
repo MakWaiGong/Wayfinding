@@ -163,3 +163,7 @@
 ![Retreever：检索树和对齐的软分配叶向量](icml26-retreever.svg)
 
 [Retreever 可编辑组件](icml26-retreever.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![EquiCAD：面片和交线分别映射到节点与边](icml26-equicad.svg)
+
+[EquiCAD 可编辑组件](icml26-equicad.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
