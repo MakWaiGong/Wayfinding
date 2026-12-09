@@ -966,6 +966,19 @@
         "file": "icml26-echoingpixels.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "算子",
+      "id": "hierarchical-representation-taps",
+      "name": "多等级表征分别注入、分别读出",
+      "when": "一个共享序列模型对粗细不同的表示分别做条件注入、同类型读出，且层次结构是创新本身。",
+      "draw": "主干用窄层堆叠；各表示用不同形状和一一对应颜色，间隔画在对应注入端口。相同颜色在读出端再次出现，侧边绕开主干接线。",
+      "avoid": "不把多级表示画成同一个 conditioning 框，不把多个读出画成三个完整模型，不在主图展开训练目标推导。",
+      "aliases": "hierarchical prompts; layerwise readout; prompt and output same level",
+      "asset": {
+        "file": "icml26-regen.svg",
+        "box": "0 0 196 124"
+      }
     }
   ],
   "cases": [
