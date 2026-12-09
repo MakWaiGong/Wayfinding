@@ -103,3 +103,9 @@
 - [ICLR 正式版](https://proceedings.iclr.cc/paper_files/paper/2026/file/716a5d5f4a0c411cf9a1d39118a674d1-Paper-Conference.pdf#page=6) · Fig. 4，第 6 页；参见 Fig. 1，第 3 页。
 - **设计与布局**：Fig. 4 把输入图放在顶端中轴，左右展开各自的扫描、拓扑序列和编码，再在下方中轴汇合。Fig. 1 具体说明节点筛选与边筛选如何从同一图切出序列。图元精简内部 Transformer 层，留下这个“中间起、两边下、回中间”的关系。
 - **提取的组件**：`same-source-mirrored-views-rejoin`，原创示意，可替换示例配色和对象。
+
+## Domain Generalizable Portrait Style Transfer · ICCV 2025
+
+- [CVF 官方论文](https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_Domain_Generalizable_Portrait_Style_Transfer_ICCV_2025_paper.pdf#page=3) · Fig. 2 右下部分，PDF 第 3 页（会议页 15804）。
+- **设计与布局**：摘出下方的初始 latent 细图：两张已对应的图保持来源身份，各自反演，子图清楚区分进入逆小波变换的分量和末端的加法。正文描述组合的是变形后参考 latent 的低频，以及 AdaIN 后输入 latent 的高频。放回总图时，仅把这段处理当作初始化，而非把频率分支和风格 adapter 混成一步。
+- **提取的组件**：`source-coded-wavelet-band-recombine`。合成短信号只表示两源频带进入逆变换，不复刻 AdaIN、末尾残差或作者的照片结果。

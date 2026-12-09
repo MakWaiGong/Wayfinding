@@ -267,3 +267,7 @@
 ![TopoFormer：同一图的双向展开与中轴融合](iclr26-topoformer.svg)
 
 [TopoFormer · ICLR 2026 可编辑组件](iclr26-topoformer.svg) · [ICLR 逐篇拆解](../../references/conference-architecture-studies.md)。
+
+![肖像风格迁移：低频与高频保留各自来源再重组](iccv25-portrait-wavelet.svg)
+
+[Domain Generalizable Portrait Style Transfer 可编辑组件](iccv25-portrait-wavelet.svg) · [ICCV 逐篇拆解](../../references/conference-architecture-studies.md)。
