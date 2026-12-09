@@ -836,6 +836,32 @@
         "file": "icml25-segment-anyword.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "数据",
+      "id": "per-view-modality-token-packet",
+      "name": "先保留视图身份，再合并模态 token",
+      "when": "多张输入每张可能附有多个模态，而且融合后仍需按视图追溯。",
+      "draw": "一张视图对应一包输入，多种先验用固定色或纹理。横向靠齐同视图的照片与可选先验，再把它们收束到一根带混色区块的 token 条；视图编号贯穿。",
+      "avoid": "不能把所有先验当作必填；不能为了合并画成所有视图混成一包或缺项是全零。",
+      "aliases": "any-prior; per-view fusion; input token packet; 多模态同视图",
+      "asset": {
+        "file": "icml26-worldmirror.svg",
+        "box": "0 0 180 88"
+      }
+    },
+    {
+      "cat": "布局",
+      "id": "same-scene-multi-head-gallery",
+      "name": "共享主干与同场景多头输出矩阵",
+      "when": "同一个场景经多个任务头输出不同物理量，而主架构图要同时展示它们的可解读性。",
+      "draw": "共享编码居左，每个有意义的输出头各一短接口；旁边放同一场景不同表达，固定可辨认的几何或机位。用输出类而非算子数决定行列。",
+      "avoid": "每个头不需要重画整套主干；不能使用视点完全无关的素材假装配对。",
+      "aliases": "multi-head gallery; multi-task output; depth normal pointmap",
+      "asset": {
+        "file": "icml26-worldmirror.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
