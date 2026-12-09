@@ -54,6 +54,20 @@
 
 [打开交互演示](https://makwaigong.github.io/Wayfinding/examples/rnaloc/) 可直接在浏览器运行；[HTML 源文件](examples/rnaloc/index.html)也可下载离线使用。
 
+## 架构图组件库
+
+![目前收录的三个分布示意组件：身份中心、分布边界、域间隔带](assets/architecture/distribution.svg)
+
+| 当前组件 | 用来画什么 |
+| --- | --- |
+| **身份中心** | 用小三角标出某个身份或簇的中心 |
+| **分布边界** | 用浅填色虚线椭圆表达一簇的范围 |
+| **域间隔带** | 用被面板裁切的浅色斜带表示两组分布的示意间隔 |
+
+[查看组件目录和复用方式](assets/architecture/README.md) · [下载可编辑 SVG](assets/architecture/distribution.svg) · [架构图绘制与验收](references/architecture-figures.md)
+
+组件会随绘图实践积累。公开库只收原创或获准复用的组件；其他好图只记来源和可借鉴的画法。
+
 ## 3. 如何使用
 
 - **只讨论框架：** 把课题、受众和已有材料交给 AI，请它按问渡整理章节和主证据，不必先做正式幻灯片。
