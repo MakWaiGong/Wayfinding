@@ -47,12 +47,12 @@
 | `same-parameter-frozen-vs-optimized` | [SVG](../assets/architecture/icml25-segment-anyword.svg) | 已精修 | 在前后相同槽位仅改变概念向量，去噪器置于冻结支路 |
 | `per-view-modality-token-packet` | [SVG](../assets/architecture/icml26-worldmirror.svg) | 已精修 | 逐视图展开图像、内参、位姿和深度，对照缺少先验的 token 槽 |
 | `same-scene-multi-head-gallery` | [SVG](../assets/architecture/icml26-worldmirror.svg) | 已精修 | 同一场景的共享 token 分接深度栅格、法向和渲染，不以同形占位图代替输出 |
-| `alternating-role-round-swimlanes` | [SVG](../assets/architecture/icml25-reper.svg) | 待精修 | — |
-| `typed-condition-bus-injection` | [SVG](../assets/architecture/icml25-unisolver.svg) | 待精修 | — |
-| `score-replace-same-slots` | [SVG](../assets/architecture/icml26-seer.svg) | 待精修 | — |
-| `typed-interleaving-roundtrip` | [SVG](../assets/architecture/icml26-tsllm.svg) | 待精修 | — |
-| `fixed-tensor-three-axis-attention` | [SVG](../assets/architecture/icml26-baguan-ts.svg) | 待精修 | — |
-| `mixture-target-residual-same-time` | [SVG](../assets/architecture/icml26-sam-audio.svg) | 待精修 | — |
+| `alternating-role-round-swimlanes` | [SVG](../assets/architecture/icml25-reper.svg) | 已精修 | 将回复和反馈标为 y₀、f₀、y₁、f₁，依序从同泳道转交给另一角色 |
+| `typed-condition-bus-injection` | [SVG](../assets/architecture/icml25-unisolver.svg) | 已精修 | 把全域条件画成向量、逐点条件画成局部栅格，分端口进入调制层 |
+| `score-replace-same-slots` | [SVG](../assets/architecture/icml26-seer.svg) | 已精修 | 波形和分数对齐，只有低分槽被统一的全局原型路径替换；其余波形完全复用 |
+| `typed-interleaving-roundtrip` | [SVG](../assets/architecture/icml26-tsllm.svg) | 已精修 | 将文本词元和时间序列片段分别编码并保留类型，输出仍为词与波形 |
+| `fixed-tensor-three-axis-attention` | [SVG](../assets/architecture/icml26-baguan-ts.svg) | 已精修 | 在完全同构的格点上每次只标出一条轴，另外两轴同位置固定 |
+| `mixture-target-residual-same-time` | [SVG](../assets/architecture/icml26-sam-audio.svg) | 已精修 | 按逐时刻相加生成混合轨道，三轨共用时间窗口与对齐线 |
 | `cross-view-patch-pair` | [SVG](../assets/architecture/icml26-hatch.svg) | 待精修 | — |
 | `joint-topk-original-indices` | [SVG](../assets/architecture/icml26-echoingpixels.svg) | 待精修 | — |
 | `hierarchical-representation-taps` | [SVG](../assets/architecture/icml26-regen.svg) | 待精修 | — |
