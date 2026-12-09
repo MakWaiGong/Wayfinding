@@ -85,3 +85,9 @@
 - [ICLR 正式版](https://proceedings.iclr.cc/paper_files/paper/2026/file/ba1d33849b963efc6b5d3082ad68f480-Paper-Conference.pdf#page=5) · Fig. 3，第 5 页；§4.1。
 - **设计与布局**：全图固定输入序列和文本提示两条路；路由器旁边放不同尺寸的 patch experts，并将多通道展平细节移到左上小窗。正文说明路由依整条展平长度选择 patch size，而不是逐 token 选专家。图元用实际波形和宽度差画出该选择，右端用同数 token 作简化示意，原文目标是一个数量区间。
 - **提取的组件**：`sample-length-adaptive-patch-width`，原创示意，可替换示例配色和对象。
+
+## MUFASA · CVPR 2026
+
+- 来源：[CVF 正式论文](https://openaccess.thecvf.com/content/CVPR2026/papers/Bock_MUFASA_A_Multi-Layer_Framework_for_Slot_Attention_CVPR_2026_paper.pdf#page=4)，Fig. 3(a–c)，PDF 第 4 页。
+- **设计与布局**：原图用同一张图像的彩色 attention mask 随每套 slots 前后出现，让重排可以被核对；把重排 (b) 和融合 (c) 分框，避免认为直接对同索引求和。融合后 slots 和 masks 仍分别读出。此图元只演示重排语义，不复刻论文中相邻层配对求和。
+- **提取的组件**：`slot-permutation-align-mask-pairs-before-fusion`。原创可编辑示意，不包含原图或实测数据。
