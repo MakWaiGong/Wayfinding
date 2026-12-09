@@ -275,3 +275,7 @@
 ![scDataset：磁盘读块与打散小批次分开](icml26-scdataset.svg)
 
 [scDataset 可编辑组件](icml26-scdataset.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![Score-Fusion：两组正交切片回到同一体坐标](icml25-score-fusion.svg)
+
+[Score-Fusion 可编辑组件](icml25-score-fusion.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。

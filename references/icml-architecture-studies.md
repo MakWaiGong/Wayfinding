@@ -232,3 +232,9 @@
 - [PMLR 论文](https://proceedings.mlr.press/v306/d-ascenzo26a.html) · Fig. 1，PDF 第 4 页。
 - **设计与布局**：两端分别是存储后端与 DataLoader；中间只展开如何读，不把后端细节塞进模型。顺序块采样与批次获取原图用不同的小方格结构；可延伸为固定编号的可追踪示例，说明加载粒度和训练粒度不能混同。
 - **提取的组件**：`disk-blocks-vs-shuffled-minibatches`，通用 I/O 示意，未包含任何组学数据。
+
+## 38｜Score-Fusion · ICML 2025
+
+- [PMLR 论文](https://proceedings.mlr.press/v267/zhu25j.html) · Fig. 2，PDF 第 4 页。
+- **设计与布局**：输入体只画一次，两组互相垂直的切片以不同朝向堆叠，经二维模型得到估计后再进三维融合。层间特征如何对齐用右侧局部详图解释，不把整个多尺度结构重画两遍。原图的冻结/微调标在对应模型旁。
+- **提取的组件**：`orthogonal-slice-stacks-into-volume`。明确这里是切片，不是把同一物体整体投影到单一平面。

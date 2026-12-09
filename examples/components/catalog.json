@@ -1475,6 +1475,19 @@
         "file": "icml26-scdataset.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "表达",
+      "id": "orthogonal-slice-stacks-into-volume",
+      "name": "两组正交切片回到同一体坐标",
+      "when": "立体数据分成不同方向的二维切片处理，再聚合回 3D 表示。",
+      "draw": "同一个透明体中画两组垂直切面，借交线确定共用锚点；各自拆成同色切片栈，融合端还原相同取向的体块。切片编号或轴向要从入口贯穿到融合。",
+      "avoid": "切片不是正交投影：切片只含一个层位，不要画成全部深度叠到二维；不是立体输入数据时不能暗示有层真值。",
+      "aliases": "volume-to-volume; orthogonal slices; plane stacks; slice vs projection",
+      "asset": {
+        "file": "icml25-score-fusion.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
