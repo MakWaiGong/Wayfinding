@@ -54,19 +54,21 @@
 
 [打开交互演示](https://makwaigong.github.io/Wayfinding/examples/rnaloc/) 可直接在浏览器运行；[HTML 源文件](examples/rnaloc/index.html)也可下载离线使用。
 
-## 架构图组件库
+## 架构图组件库 · 11 个可编辑组件
 
-![目前收录的三个分布示意组件：身份中心、分布边界、域间隔带](assets/architecture/distribution.svg)
-
-| 当前组件 | 用来画什么 |
+| 分类 | 目前收录 |
 | --- | --- |
-| **身份中心** | 用小三角标出某个身份或簇的中心 |
-| **分布边界** | 用浅填色虚线椭圆表达一簇的范围 |
-| **域间隔带** | 用被面板裁切的浅色斜带表示两组分布的示意间隔 |
+| **分布示意 · 3** | 身份中心、分布边界、域间隔带 |
+| **知识图与多模态输入 · 4** | 根节点邻域、关系边计数、属性二值槽、只补缺失槽 |
+| **张量与运算 · 4** | token 矩阵、残差相加、嵌套窄算子组、注意力 query 行 |
 
-[查看组件目录和复用方式](assets/architecture/README.md) · [下载可编辑 SVG](assets/architecture/distribution.svg) · [架构图绘制与验收](references/architecture-figures.md)
+![分布示意组件](assets/architecture/distribution.svg)
 
-组件会随绘图实践积累。公开库只收原创或获准复用的组件；其他好图只记来源和可借鉴的画法。
+![知识图数据与算子组件](assets/architecture/graph-tensors.svg)
+
+[组件目录与用法](assets/architecture/README.md) · [分布 SVG](assets/architecture/distribution.svg) · [图数据和算子 SVG](assets/architecture/graph-tensors.svg) · [架构图绘制与验收](references/architecture-figures.md)
+
+组件来自绘图练习中的可复用局部。公开库只放原创或获准素材；其他好图只记来源与画法。
 
 ## 3. 如何使用
 
