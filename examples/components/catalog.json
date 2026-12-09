@@ -1334,6 +1334,22 @@
       "venue": "ICCV",
       "paper": "HPCM",
       "source": "https://openaccess.thecvf.com/content/ICCV2025/papers/Li_Learned_Image_Compression_with_Hierarchical_Progressive_Context_Modeling_ICCV_2025_paper.pdf#page=3"
+    },
+    {
+      "cat": "数据",
+      "id": "coindexed-geometry-texture-to-mesh",
+      "name": "同坐标的几何图与纹理图汇成网格",
+      "when": "两种图像形态的数据共享像素或 UV 索引，但分别描述坐标与外观，最终要映回同一表面。",
+      "draw": "把两张地图对齐，同一格用同形边框标注；通过三角网格显出像素邻接转为面片的过程。纹理从同一个 UV 位置附到对应面上，不重复画两套表面。",
+      "avoid": "不要给两张图不同坐标却暗示逐像素对应；几何图不是深度图时不得只画单一轴。",
+      "aliases": "UV coordinates; geometry image; albedo texture; triangulation; texture alignment",
+      "asset": {
+        "file": "iclr25-gimdiffusion.svg",
+        "box": "0 0 188 94"
+      },
+      "venue": "ICLR",
+      "paper": "Geometry Image Diffusion · ICLR 2025",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/fa76985f05e0a25c66528308dda33de0-Paper-Conference.pdf#page=4"
     }
   ],
   "cases": [

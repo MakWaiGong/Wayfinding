@@ -239,3 +239,7 @@
 ![HPCM：粗尺度格回填到细尺度对应格](iccv25-hpcm.svg)
 
 [HPCM 可编辑组件](iccv25-hpcm.svg) · [ICCV 逐篇拆解](../../references/conference-architecture-studies.md)。
+
+![GIMDiffusion：共同 UV 对应下的几何与纹理](iclr25-gimdiffusion.svg)
+
+[Geometry Image Diffusion · ICLR 2025 可编辑组件](iclr25-gimdiffusion.svg) · [ICLR 逐篇拆解](../../references/conference-architecture-studies.md)。

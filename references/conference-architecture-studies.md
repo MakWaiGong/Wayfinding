@@ -61,3 +61,9 @@
 - [CVF 官方论文](https://openaccess.thecvf.com/content/ICCV2025/papers/Li_Learned_Image_Compression_with_Hierarchical_Progressive_Context_Modeling_ICCV_2025_paper.pdf#page=3) · Fig. 2，PDF 第 3 页（会议页 18836）。
 - **设计与布局**：从不同通道组抽出空间格，把上一尺度已编码格放回下一尺度的对应位置；网格颜色表示尺度，格内号码另表示步骤。累计上下文用底部的一条通道连接所有阶段，不为每一步重画整个编码器。
 - **提取的组件**：`coarse-coded-cells-refill-finer-grid`。原创规律网格仅示意回填关系，不复现论文的通道分组和 11 步日程。
+
+## Geometry Image Diffusion · ICLR 2025
+
+- [ICLR 正式版](https://proceedings.iclr.cc/paper_files/paper/2025/file/fa76985f05e0a25c66528308dda33de0-Paper-Conference.pdf#page=4) · Fig. 2–3，第 4–5 页。
+- **设计与布局**：两支生成槽分别展示 UV 上的外观和几何，仅几何栅格进三角化；外观贴到同一输出对象而非另一个网格。Fig. 3 把两张地图与同一个输入/输出对象并置。提炼出同索引格在两张图与表面之间的关联；示例用程序生成的抽象面片，不使用作者物体图。
+- **提取的组件**：`coindexed-geometry-texture-to-mesh`，原创示意，可替换示例配色和对象。
