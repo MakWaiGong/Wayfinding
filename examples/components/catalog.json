@@ -1083,6 +1083,19 @@
         "file": "icml26-scgfm.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "数据",
+      "id": "compressed-history-append-and-refit",
+      "name": "旧轨迹压缩，新样本续接，再回归",
+      "when": "滚动记忆不是丢掉过去，而是将旧连续表征压进前一段，并把新片段追加后再拟合。",
+      "draw": "上排并置旧连续曲线和新离散样本，中排把两者落在同一条时间轴，以竖线分别标出旧段和新段，颜色保留来源；下一行才画更新后的连续轨迹。",
+      "avoid": "不要误画为只截短窗口、直接延长旧曲线或把新旧采样互相覆盖。",
+      "aliases": "continuous-time memory; resample append regression; rolling history; 视频记忆更新",
+      "asset": {
+        "file": "icml25-infinity-video.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [

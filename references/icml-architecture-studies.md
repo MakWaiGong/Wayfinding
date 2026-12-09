@@ -178,8 +178,15 @@
 - [PMLR 论文](https://proceedings.mlr.press/v306/su26g.html) · Fig. 1，PDF 第 3 页。
 - **设计与布局**：实体分解时把真实面片和两面交线画出来；上下两条编码流保留不同对象，连接结构由中间的邻接矩阵决定。汇到图编码器之前仍能分辨面特征与曲线特征，图的节点和边因此不是装饰。
 - **提取的组件**：`surface-node-curve-edge-lift`。原创小几何示例，不使用数据集样本。
-### 29. SCGFM · ICML 2026
+
+## 29｜SCGFM · ICML 2026
 
 - [PMLR 论文](https://proceedings.mlr.press/v306/he26l.html) · Fig. 2，PDF 第 3 页。
 - **设计与布局**：上、下分别说明预学习与下游投影，几何基底放在两段都读得到的位置；两个阶段的冻结/更新状态就地注明。下半图保留邻接 A 和特征 X 两路，传输计划由结构得到，画成小矩阵后才下拉投影属性。
 - **提取的组件**：`transport-plan-projects-separate-features`。着重让矩阵分工可见；冻结交接可直接复用已有图元。
+
+## 30｜∞-Video · ICML 2025
+
+- [PMLR 论文](https://proceedings.mlr.press/v267/santos25a.html) · Fig. 2，PDF 第 4 页。
+- **设计与布局**：先用“连续曲线／离散点”对比旧记忆和新片段；蓝与红贯穿采样与拼接，截点明确哪一段被压缩、哪一段新加入。更新后的连续表征才用一条新曲线，避免把整个记忆更新只画成方框和回线。
+- **提取的组件**：`compressed-history-append-and-refit`，用于需要区分事件新旧与表示转换的位置。

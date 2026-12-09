@@ -171,3 +171,7 @@
 ![SCGFM：结构寻配与属性投影分开](icml26-scgfm.svg)
 
 [SCGFM 可编辑组件](icml26-scgfm.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![∞-Video：压缩旧轨迹、追加新片段并回归](icml25-infinity-video.svg)
+
+[∞-Video 可编辑组件](icml25-infinity-video.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
