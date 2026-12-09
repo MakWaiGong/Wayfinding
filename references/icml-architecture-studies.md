@@ -91,3 +91,8 @@
 - [PMLR 论文](https://proceedings.mlr.press/v306/qiu26n.html) · Fig. 3(c–d)，PDF 第 4 页。
 - **设计与布局**：分数、保留／筛除状态和 token 排成同列；进入替换注意力后，系列级 token 用另一种颜色，跟被替换位置对上。主图与右侧算子详图分工明确，不把全部步骤挤成同类方框。
 - **提取的组件**：`score-replace-same-slots`。数值为通用示例，不是论文测量。
+### 16. TsLLM · ICML 2026
+
+- [PMLR 论文](https://proceedings.mlr.press/v306/parker26a.html) · Fig. 1，PDF 第 4 页。
+- **设计与布局**：把交错的蓝／绿片段直接排到序列里，保留原位置；编码、混合主干、解码上下相接。颜色说明类型而非阶段。输出也是交错类型，但片段数与宽度不绑定输入。
+- **提取的组件**：`typed-interleaving-roundtrip`，短句和波形均为通用占位。
