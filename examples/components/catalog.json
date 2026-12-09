@@ -1135,6 +1135,19 @@
         "file": "icml26-cameranoise.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "表达",
+      "id": "candidate-selection-boundary-update",
+      "name": "选择一个候选后，边界怎么变",
+      "when": "算法要说明为何录入某个候选样本，以及这个样本对模型表征、决策边界或原型有什么影响。",
+      "draw": "同一坐标并排画选前选后，保留原训练点的符号和位置。选前画几个可辨认的候选和各自的关键评分；选后只保留实被选中的候选，再突出真正更新的边界或中心。",
+      "avoid": "不把训练轮数塞入机制图；不要重排原样本，让人以为变化来自坐标缩放。",
+      "aliases": "active selection; decision boundary; sample inclusion; same-coordinate comparison",
+      "asset": {
+        "file": "icml25-peaks.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
