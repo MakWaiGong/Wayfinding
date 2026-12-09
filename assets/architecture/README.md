@@ -219,3 +219,7 @@
 ![MoGe：监督用同来源区域匹配全局、局部、表面与掩膜](cvpr25-moge.svg)
 
 [MoGe 可编辑组件](cvpr25-moge.svg) · [CVPR 逐篇拆解](../../references/conference-architecture-studies.md)。
+
+![BuNN：局部坐标系与特征方向对齐](iclr25-bunn.svg)
+
+[Bundle Neural Networks · ICLR 2025 可编辑组件](iclr25-bunn.svg) · [ICLR 逐篇拆解](../../references/conference-architecture-studies.md)。
