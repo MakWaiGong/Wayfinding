@@ -56,17 +56,17 @@
 | `cross-view-patch-pair` | [SVG](../assets/architecture/icml26-hatch.svg) | 已精修 | 跨视图复用同一表面，标记位置随视角改变，连线落在被圈局部 |
 | `joint-topk-original-indices` | [SVG](../assets/architecture/icml26-echoingpixels.svg) | 已精修 | 按统一分数预算保留原位索引，把未进预算的旁路位独立标出 |
 | `hierarchical-representation-taps` | [SVG](../assets/architecture/icml26-regen.svg) | 待精修 | — |
-| `asymmetric-bidirectional-token-align` | [SVG](../assets/architecture/icml25-open-det.svg) | 待精修 | — |
+| `asymmetric-bidirectional-token-align` | [SVG](../assets/architecture/icml25-open-det.svg) | 已精修 | 用两组不同长度的 token 及 4×6 图文分数阵，分开标出两种对齐方向 |
 | `mask-alpha-foreground-triptych` | [SVG](../assets/architecture/icml26-ghost.svg) | 已精修 | 用同一组像素计算二值轮廓、连续透明度与前景 RGB 乘透明度 |
 | `prune-branch-time-bands` | [SVG](../assets/architecture/icml26-prism-search.svg) | 已精修 | 分叉和剪枝直接作用于示例 token 串，保留对象身份与共享前缀 |
 | `matched-block-stacks-different-tokens` | [SVG](../assets/architecture/icml26-prism-model-inference.svg) | 已精修 | 对齐共同算子与上下文接入位置，分辨注意力类型与结构、参数输出 |
 | `table-hyperedges-overlap` | [SVG](../assets/architecture/icml26-hint.svg) | 已精修 | 同一表的单元格逐一映射到节点，用重叠的行、列和分层表头轮廓区分超边 |
 | `tree-leaf-probability-strip` | [SVG](../assets/architecture/icml26-retreever.svg) | 已精修 | 用相乘的条件分支概率算查询叶权重，两条分布共用叶索引 |
 | `surface-node-curve-edge-lift` | [SVG](../assets/architecture/icml26-equicad.svg) | 已精修 | 三张曲面各自变成节点，三条彩色共享边逐一映射成连接 |
-| `transport-plan-projects-separate-features` | [SVG](../assets/architecture/icml26-scgfm.svg) | 待精修 | — |
+| `transport-plan-projects-separate-features` | [SVG](../assets/architecture/icml26-scgfm.svg) | 已精修 | 从图结构进入匹配计划，用独立的特征矩阵实际验证 TᵀX |
 | `compressed-history-append-and-refit` | [SVG](../assets/architecture/icml25-infinity-video.svg) | 已精修 | 旧曲线取样值重用在压缩时间区间，追加新样本后对合并示例实际拟合 |
 | `routing-budget-row-column-joint` | [SVG](../assets/architecture/icml26-usmoe.svg) | 已精修 | 同一分数矩阵与 8 对预算下直接计算按行、按列、全局三种选择 |
-| `query-point-to-trajectory-with-occlusion` | [SVG](../assets/architecture/icml25-trajan.svg) | 待精修 | — |
+| `query-point-to-trajectory-with-occlusion` | [SVG](../assets/architecture/icml25-trajan.svg) | 已精修 | 同一查询目标的遮挡帧仍保留对应预测位置，另标可见性 |
 | `adjacent-camera-poses-to-flow-field` | [SVG](../assets/architecture/icml26-cameranoise.svg) | 已精修 | 用两帧平移相机和静态两层深度算出示例重投影，近点位移大于远点 |
 | `candidate-selection-boundary-update` | [SVG](../assets/architecture/icml25-peaks.svg) | 已精修 | 固定示意嵌入中的样本、质心和候选位置，展示被选对象及更新前后边界 |
 | `same-token-bank-alternating-scope` | [SVG](../assets/architecture/cvpr25-vggt.svg) | 已精修 | 固定帧与 token 的位置和编号，以总框与逐帧边界表达两种交替注意力范围 |
@@ -82,12 +82,12 @@
 | `table-index-to-evidence-crop` | [SVG](../assets/architecture/icml26-disco.svg) | 已精修 | 按选中表行连接证据裁片，保留定位索引、列名与格内原值 |
 | `coarse-coded-cells-refill-finer-grid` | [SVG](../assets/architecture/iccv25-hpcm.svg) | 已精修 | 按两级网格实际嵌套复用位置，编号和着色追踪先编码与后填入的单元 |
 | `coindexed-geometry-texture-to-mesh` | [SVG](../assets/architecture/iclr25-gimdiffusion.svg) | 已精修 | 几何和颜色图用同一格索引，合成网格保留对应面与高亮 |
-| `motion-candidates-vote-in-offset-space` | [SVG](../assets/architecture/cvpr25-voteflow.svg) | 待精修 | — |
+| `motion-candidates-vote-in-offset-space` | [SVG](../assets/architecture/cvpr25-voteflow.svg) | 已精修 | 颜色追踪邻居的候选位移，按相似度示意加权聚集到同一坐标格 |
 | `local-primitive-set-composition` | [SVG](../assets/architecture/iccv25-gauupdate.svg) | 已精修 | 同色同编号追踪被分割的高斯子集，目标基础图元在合成后保持位置 |
-| `sample-length-adaptive-patch-width` | [SVG](../assets/architecture/iclr26-timeomni.svg) | 待精修 | — |
+| `sample-length-adaptive-patch-width` | [SVG](../assets/architecture/iclr26-timeomni.svg) | 已精修 | 同一时间轴准确呈现两种补丁边界，并把输入色块对应到编码 token |
 | `slot-permutation-align-mask-pairs-before-fusion` | [SVG](../assets/architecture/cvpr26-mufasa.svg) | 已精修 | 保持槽和同图遮罩配对随层重排，从对齐的同一列进入融合 |
-| `contact-fit-and-barrier-same-interface` | [SVG](../assets/architecture/iccv25-vitam-d.svg) | 待精修 | — |
-| `same-source-mirrored-views-rejoin` | [SVG](../assets/architecture/iclr26-topoformer.svg) | 待精修 | — |
+| `contact-fit-and-barrier-same-interface` | [SVG](../assets/architecture/iccv25-vitam-d.svg) | 已精修 | 同一接触面分别标出正间隙和负穿透及改正方向 |
+| `same-source-mirrored-views-rejoin` | [SVG](../assets/architecture/iclr26-topoformer.svg) | 已精修 | 同一节点身份贯穿节点窗口和边窗口，切片内连接对应源图再汇合 |
 | `source-coded-wavelet-band-recombine` | [SVG](../assets/architecture/iccv25-portrait-wavelet.svg) | 已精修 | 分开参考低频与输入高频，所得初始信号由两组示例系数逆变换算出 |
 | `disk-blocks-vs-shuffled-minibatches` | [SVG](../assets/architecture/icml26-scdataset.svg) | 已精修 | 同一组 9 条记录按磁盘块读取，经缓冲后按新顺序组 batch |
 | `orthogonal-slice-stacks-into-volume` | [SVG](../assets/architecture/icml25-score-fusion.svg) | 已精修 | 追踪同一体素经两种正交切片堆栈与三维分数融合 |
