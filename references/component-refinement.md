@@ -6,9 +6,9 @@
 
 | 组件 ID | 组件文件 | 进度 | 精修内容 |
 |---|---|---|---|
-| `stage-rail` | [SVG](../assets/architecture/layout-variants.svg) | 待精修 | — |
-| `freeze-swap` | [SVG](../assets/architecture/layout-variants.svg) | 待精修 | — |
-| `zoom-fan` | [SVG](../assets/architecture/layout-variants.svg) | 待精修 | — |
+| `stage-rail` | [SVG](../assets/architecture/layout-variants.svg) | 已精修 | 单个主阶段贴着证据小图，关闭其余展开 |
+| `freeze-swap` | [SVG](../assets/architecture/layout-variants.svg) | 已精修 | 两阶段状态和参数指纹对齐 |
+| `zoom-fan` | [SVG](../assets/architecture/layout-variants.svg) | 已精修 | 原轨迹和点按同一空间变换放大，边接边 |
 | `residual-add` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
 | `rooted-neighborhood` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
 | `edge-type-counts` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
@@ -16,9 +16,9 @@
 | `missing-slot` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
 | `token-matrix` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
 | `nested-operator-group` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
-| `transformer-pre-ln` | [SVG](../assets/architecture/layout-variants.svg) | 待精修 | — |
-| `transformer-post-ln` | [SVG](../assets/architecture/layout-variants.svg) | 待精修 | — |
-| `cross-attention` | [SVG](../assets/architecture/layout-variants.svg) | 待精修 | — |
+| `transformer-pre-ln` | [SVG](../assets/architecture/layout-variants.svg) | 已精修 | LN仅进入变换支路，直通 x 的 + 端口 |
+| `transformer-post-ln` | [SVG](../assets/architecture/layout-variants.svg) | 已精修 | 先加直通 x，再对合并后的对象归一化 |
+| `cross-attention` | [SVG](../assets/architecture/layout-variants.svg) | 已精修 | 用两个查询和三个源项计算权重，显示对应的值混合 |
 | `attention-query-row` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
 | `identity-center` | [SVG](../assets/architecture/distribution.svg) | 已精修 | 样本坐标与实际样本均值同图 |
 | `distribution-boundary` | [SVG](../assets/architecture/distribution.svg) | 已精修 | 点样本、均值与轮廓共坐标 |
