@@ -91,3 +91,7 @@
 ![scBIG：主干贴合详图和旁列训练约束](icml26-scbig.svg)
 
 [scBIG 可编辑组件](icml26-scbig.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![PDE-Transformer：同源通道分组与等尺度旁路](icml25-pde-transformer.svg)
+
+[PDE-Transformer 可编辑组件](icml25-pde-transformer.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
