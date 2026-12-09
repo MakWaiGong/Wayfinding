@@ -67,20 +67,20 @@
 | `compressed-history-append-and-refit` | [SVG](../assets/architecture/icml25-infinity-video.svg) | 已精修 | 旧曲线取样值重用在压缩时间区间，追加新样本后对合并示例实际拟合 |
 | `routing-budget-row-column-joint` | [SVG](../assets/architecture/icml26-usmoe.svg) | 待精修 | — |
 | `query-point-to-trajectory-with-occlusion` | [SVG](../assets/architecture/icml25-trajan.svg) | 待精修 | — |
-| `adjacent-camera-poses-to-flow-field` | [SVG](../assets/architecture/icml26-cameranoise.svg) | 待精修 | — |
+| `adjacent-camera-poses-to-flow-field` | [SVG](../assets/architecture/icml26-cameranoise.svg) | 已精修 | 用两帧平移相机和静态两层深度算出示例重投影，近点位移大于远点 |
 | `candidate-selection-boundary-update` | [SVG](../assets/architecture/icml25-peaks.svg) | 已精修 | 固定示意嵌入中的样本、质心和候选位置，展示被选对象及更新前后边界 |
-| `same-token-bank-alternating-scope` | [SVG](../assets/architecture/cvpr25-vggt.svg) | 待精修 | — |
+| `same-token-bank-alternating-scope` | [SVG](../assets/architecture/cvpr25-vggt.svg) | 已精修 | 固定帧与 token 的位置和编号，以总框与逐帧边界表达两种交替注意力范围 |
 | `typed-tracker-state-residual-loop` | [SVG](../assets/architecture/iccv25-cotracker3.svg) | 待精修 | — |
 | `nested-granularity-budget-selector` | [SVG](../assets/architecture/iclr25-matryoshka.svg) | 待精修 | — |
 | `fixed-anchor-event-and-time-buffers` | [SVG](../assets/architecture/cvpr25-damsam.svg) | 待精修 | — |
 | `multirate-quantization-residual-steps` | [SVG](../assets/architecture/iclr25-halle.svg) | 待精修 | — |
-| `fixed-cubemap-net-four-encodings` | [SVG](../assets/architecture/iccv25-dreamcube.svg) | 待精修 | — |
+| `fixed-cubemap-net-four-encodings` | [SVG](../assets/architecture/iccv25-dreamcube.svg) | 已精修 | 四个立方体展开图锁定同一面顺序，贯穿高亮正面，分别画外观、Z 深度、位置和已知掩码 |
 | `same-regions-paired-supervision-lanes` | [SVG](../assets/architecture/cvpr25-moge.svg) | 待精修 | — |
 | `local-frame-vector-alignment` | [SVG](../assets/architecture/iclr25-bunn.svg) | 待精修 | — |
 | `render-residual-backproject-to-primitive` | [SVG](../assets/architecture/cvpr26-anchorsplat.svg) | 待精修 | — |
-| `frame-then-patch-compression` | [SVG](../assets/architecture/icml25-longvu.svg) | 待精修 | — |
+| `frame-then-patch-compression` | [SVG](../assets/architecture/icml25-longvu.svg) | 已精修 | 逐帧画出连续相似区域，整帧移除和保留帧上的局部 token 裁剪各自保留原槽 |
 | `table-index-to-evidence-crop` | [SVG](../assets/architecture/icml26-disco.svg) | 待精修 | — |
-| `coarse-coded-cells-refill-finer-grid` | [SVG](../assets/architecture/iccv25-hpcm.svg) | 待精修 | — |
+| `coarse-coded-cells-refill-finer-grid` | [SVG](../assets/architecture/iccv25-hpcm.svg) | 已精修 | 按两级网格实际嵌套复用位置，编号和着色追踪先编码与后填入的单元 |
 | `coindexed-geometry-texture-to-mesh` | [SVG](../assets/architecture/iclr25-gimdiffusion.svg) | 待精修 | — |
 | `motion-candidates-vote-in-offset-space` | [SVG](../assets/architecture/cvpr25-voteflow.svg) | 待精修 | — |
 | `local-primitive-set-composition` | [SVG](../assets/architecture/iccv25-gauupdate.svg) | 待精修 | — |
