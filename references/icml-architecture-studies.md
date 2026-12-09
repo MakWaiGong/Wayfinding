@@ -81,3 +81,8 @@
 - [PMLR 论文](https://proceedings.mlr.press/v267/wei25r.html) · Fig. 3，PDF 第 4 页。
 - **设计与布局**：把两种角色固定为贯穿全图的窄泳道，横向留给轮次；蓝、紫小消息块让读者看见“这轮的回答”和“给下一轮的反馈”不是同一个对象。箭头只画在真正交接的局部。
 - **提取的组件**：`alternating-role-round-swimlanes`。适用于跨轮迭代，也可把消息换成真实中间对象。
+### 14. Unisolver · ICML 2025
+
+- [PMLR 论文](https://proceedings.mlr.press/v267/zhou25r.html) · Fig. 3，PDF 第 4 页。
+- **设计与布局**：单独划出语义明确的下层，先区分位置相关与域范围共同条件，再用双色接入 Scale & Shift / Select；正常算子主线在上方不断。可复用的是“输入的作用范围决定布局”，而非论文中的具体变量和走线交叉。
+- **提取的组件**：`typed-condition-bus-injection`。新图元将同色支线正交对齐，端口才代表注入。
