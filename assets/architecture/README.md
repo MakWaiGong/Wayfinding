@@ -29,6 +29,18 @@
 | `nested-operator-group` | 外层分组、内层算子和端口 | 画具体关系，不照抄四块串联 |
 | `attention-query-row` | 展开某个 query 对各 key 的权重 | 保留行列含义，区分权重与训练结果 |
 
+## 布局、Transformer 变体与存储 · 第三批
+
+![阶段带、局部展开与 Transformer 变体](layout-variants.svg)
+
+![数据库与数据库检索符号](storage.svg)
+
+- [阶段带、冻结／更新交接、侧边放大、Pre-LN、Post-LN、交叉注意力 SVG](layout-variants.svg)
+- [数据库／数据库检索 SVG](storage.svg)
+- [打开组件库网页](https://makwaigong.github.io/Wayfinding/examples/components/) · [按问题触发的技法](../../references/architecture-techniques.md) · [62 张案例的反向索引](../../references/architecture-case-index.md)
+
+维护网页时，同步更新 `examples/components/catalog.json` 中对应条目（ID、触发、画法、不用场景和 SVG）。HTML 读取这份目录，不需要为每个新增组件另写 HTML；若新增可复用件，在对应 SVG 中提供同名 `symbol`，并同步技法表。
+
 ## 好图索引
 
 绘图、读论文或搜组件时，遇到一个**值得以后再借鉴的画法**，就存一个条目，不等本次做完。字段：原始出处、具体图号或位置、值得学的组件/关系、可迁移用途、公开使用条件。小红书可以做发现入口，能找到论文或原作者时优先保存原出处。公开库默认存链接和笔记；原图、裁片、下载件只有明确可公开复用时才放上来，否则私存。
