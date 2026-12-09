@@ -127,3 +127,7 @@
 ![SAM Audio：原信号、目标与残差三行同轴](icml26-sam-audio.svg)
 
 [SAM Audio 可编辑组件](icml26-sam-audio.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![HATCH：同一物体在两张图上的补丁对应](icml26-hatch.svg)
+
+[HATCH 可编辑组件](icml26-hatch.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
