@@ -810,6 +810,32 @@
         "file": "icml25-pde-transformer.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "关系",
+      "id": "phrase-token-to-mask-strip",
+      "name": "短语对应的掩膜条带",
+      "when": "同一张图要解释文本中哪些词对应哪些空间响应，随后再组合成分割或提示时。",
+      "draw": "一句短文本保留词序；在字下紧贴同尺寸的空间响应缩略图。同一个词把颜色传给词标、响应边框和最终标记；功能词保留灰格，语义词才连到组合端。",
+      "avoid": "不画成每个高亮词各输入一张不同原图，也不把软响应热图说成二值最终掩膜。",
+      "aliases": "word-to-mask; cross attention; 词语定位; shared spatial coordinates",
+      "asset": {
+        "file": "icml25-segment-anyword.svg",
+        "box": "0 0 180 88"
+      }
+    },
+    {
+      "cat": "表达",
+      "id": "same-parameter-frozen-vs-optimized",
+      "name": "局部可调，冻结条件明确贴边",
+      "when": "模型主体不更新、只优化输入嵌入或某个参数子集，而算法图还要继续展示正常推理。",
+      "draw": "冻结标志贴在真正不动的模块或张量上；将可优化的 token 画成带色的一小部分，其他格保持原样；复用同一块的形状展示优化前后。",
+      "avoid": "不把冻结和可训练只画在图例，不能让全模型看起来都在训练；避免用一整块同色洗掉局部信息。",
+      "aliases": "frozen backbone; prompt optimization; freeze trainable; 状态贴边",
+      "asset": {
+        "file": "icml25-segment-anyword.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
