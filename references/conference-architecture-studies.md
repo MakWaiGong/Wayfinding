@@ -37,3 +37,9 @@
 - [CVF 官方论文](https://openaccess.thecvf.com/content/ICCV2025/papers/Huang_DreamCube_RGB-D_Panorama_Generation_via_Multi-plane_Synchronization_ICCV_2025_paper.pdf#page=5) · Fig. 4，PDF 第 5 页（会议页 24926）。
 - **设计与布局**：作者不是把 RGB、深度、位置和掩膜放成四个文字框，而是重复同一六面展开形状，读者可逐面看见不同模态对应同一坐标；训练与推理两行同向排列，重用网络形状，只替换条件覆盖与收尾箭头。
 - **提取的组件**：`fixed-cubemap-net-four-encodings`。原创配色和小线条，不含作者的场景图；掩膜用点标已知面，不规定模型里的黑白数值。
+
+## MoGe · CVPR 2025
+
+- 来源：[CVF 正式论文](https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_MoGe_Unlocking_Accurate_Monocular_Geometry_Estimation_for_Open-Domain_Images_with_CVPR_2025_paper.pdf#page=4)，Fig. 3，PDF 第 4 页。
+- **设计与布局**：上栏分开直接输出与推导得到的结果；下栏单独展示监督。下栏不列四个抽象容器：每一列都画 prediction 与 ground truth 的实际对照，桥上的损失符号说明比较发生在哪里。局部组按多个尺度展开。
+- **提取的组件**：`same-regions-paired-supervision-lanes`。原创可编辑示意，不包含原图或实测数据。
