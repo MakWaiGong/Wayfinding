@@ -155,3 +155,7 @@
 ![仿真推断 PRISM：共骨架的双列 Transformer](icml26-prism-model-inference.svg)
 
 [PRISM simulation-based inference 可编辑组件](icml26-prism-model-inference.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![HInT：表格的行、列和层级表头超边](icml26-hint.svg)
+
+[HInT 可编辑组件](icml26-hint.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。

@@ -160,3 +160,9 @@
 - [PMLR 论文](https://proceedings.mlr.press/v306/gloeckler26a.html) · Fig. 3，PDF 第 3 页。与另一篇层级搜索 PRISM 不同。
 - **设计与布局**：结构选择和参数推断使用并列的两个窄 Transformer，配色和行高让相同算子自动对齐。真正的变化只露出在输入 token、因果/掩码注意力和最终读出；共享观测从侧边接入。作者注明省略残差，没让局部展开吞没主旨。
 - **提取的组件**：`matched-block-stacks-different-tokens`，用作同骨架双列对照，不意味着共享权重。
+
+## 26｜HInT · ICML 2026
+
+- [PMLR 论文](https://proceedings.mlr.press/v306/lee26p.html) · Fig. 3–4，PDF 第 4 页。
+- **设计与布局**：总图先比较信息是输在入口还是送进结构层，再只展开注入和 hyperedge→node 的关系。Fig. 4 另取一张带层级表头的小表，对象与单元格位置不动，行、列、跨列表头用可重叠边界多对多表达，而非画拥挤的完全图。
+- **提取的组件**：`table-hyperedges-overlap`。通用数值和表头，不复用论文示例。

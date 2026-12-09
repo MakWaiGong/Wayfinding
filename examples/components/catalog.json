@@ -1031,6 +1031,19 @@
         "file": "icml26-prism-model-inference.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "数据",
+      "id": "table-hyperedges-overlap",
+      "name": "同一格可同时落入行、列与跨列表头集合",
+      "when": "表格被转为超图，格子可以属于多个范围不同的关系集合。",
+      "draw": "保留原表布局和同一格编号，横向橙线围行、竖向蓝线围列、绿色边界只包到跨列表头覆盖区域；边界浅色，不改变文字可读性。",
+      "avoid": "超边不是格子两两连线，不把多层表头扁平化为一行，也不要把缺值填成一个实值节点。",
+      "aliases": "tabular hypergraph; row column hyperedge; hierarchical headers; overlapping membership",
+      "asset": {
+        "file": "icml26-hint.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
