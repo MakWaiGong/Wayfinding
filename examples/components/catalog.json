@@ -784,6 +784,32 @@
         "file": "icml26-scbig.svg",
         "box": "0 0 240 96"
       }
+    },
+    {
+      "cat": "数据",
+      "id": "aligned-mixed-vs-separate-channels",
+      "name": "混合通道与独立通道的同源对照",
+      "when": "两种模型只在通道是否混合编码上不同，读者需要对齐输入与 token 时。",
+      "draw": "把双色输入放在两栏共同上方；混合栏每格保留两色，拆分栏画两张单色同尺寸网格。每个位置保持坐标对应，后面的注意力方向画在格子上。",
+      "avoid": "不要把拆通道画成把空间图像左右裁半；同一个输入不要画成两种不同输入。",
+      "aliases": "mixed vs separate channels; 通道编码; token layout",
+      "asset": {
+        "file": "icml25-pde-transformer.svg",
+        "box": "0 0 180 88"
+      }
+    },
+    {
+      "cat": "关系",
+      "id": "same-resolution-skip-ladder",
+      "name": "等分辨率跳连梯形",
+      "when": "存在多尺度上/下采样，旁路只连接相同分辨率的编码和解码端点。",
+      "draw": "用宽窄不同的小格子画三层分辨率，对称排两臂；每条水平细线只接等宽层，主干沿两侧和底部通过。",
+      "avoid": "不把 skip 画成取邻接层的捷径，尺度变化须发生在下采样或上采样处。",
+      "aliases": "encoder decoder; U-Net; skip connection; 同尺度旁路",
+      "asset": {
+        "file": "icml25-pde-transformer.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
