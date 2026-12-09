@@ -123,3 +123,7 @@
 ![Baguan-TS：固定投影下的三轴注意力](icml26-baguan-ts.svg)
 
 [Baguan-TS 可编辑组件](icml26-baguan-ts.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![SAM Audio：原信号、目标与残差三行同轴](icml26-sam-audio.svg)
+
+[SAM Audio 可编辑组件](icml26-sam-audio.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
