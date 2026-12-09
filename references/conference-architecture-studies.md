@@ -13,3 +13,9 @@
 - [CVF 官方论文](https://openaccess.thecvf.com/content/ICCV2025/papers/Karaev_CoTracker3_Simpler_and_Better_Point_Tracking_by_Pseudo-Labelling_Real_Videos_ICCV_2025_paper.pdf#page=4) · Fig. 2，PDF 第 4 页（会议页 6016）。
 - **设计与布局**：图上排固定查询帧的高亮窗口，再把同一窗口与每帧当前估计处的特征窗口相对照；下排让位置、置信度和可见性形成同一个迭代状态，沿一条回线传回去。输出的置信度、可见性才过 sigmoid，不能用同一个“质量”框抹平。
 - **提取的组件**：`typed-tracker-state-residual-loop`。原创短路径和状态示意，不含论文视频帧，主表达是三元组迭代状态而非单次跨帧点轨迹。
+
+## Matryoshka Multimodal Models · ICLR 2025
+
+- [ICLR 正式版](https://proceedings.iclr.cc/paper_files/paper/2025/file/722fcbc1a6667f2075d75ea79a1b3552-Paper-Conference.pdf#page=4) · Fig. 3，第 4 页。
+- **设计与布局**：图像只入一次，视觉编码后才出现粗细可选的 token 组。套娃隐喻放在序列边上，控制器指向组，不指向下游 LLM；右侧文本提示保持独立。图元把层级改画为对齐的嵌套条，不重用原图素材。
+- **提取的组件**：`nested-granularity-budget-selector`，原创示意，可替换示例配色和对象。

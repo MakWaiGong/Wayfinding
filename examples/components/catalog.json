@@ -1180,6 +1180,22 @@
       "venue": "ICCV",
       "paper": "CoTracker3",
       "source": "https://openaccess.thecvf.com/content/ICCV2025/papers/Karaev_CoTracker3_Simpler_and_Better_Point_Tracking_by_Pseudo-Labelling_Real_Videos_ICCV_2025_paper.pdf#page=4"
+    },
+    {
+      "cat": "布局",
+      "id": "nested-granularity-budget-selector",
+      "name": "嵌套表征与粒度选择器",
+      "when": "同一对象能用同一套编码表征的嵌套子集表示，推理时允许改变粒度。",
+      "draw": "共用左边界，自上到下展示同一基组如何逐层变细；相同成分始终同色同位置。选择器只指向表征组，所有粒度共用后续模型。",
+      "avoid": "不要画成各级互不相关的裁剪掩码，也不要将选择粒度误画成另外训练一套权重。",
+      "aliases": "Matryoshka; nested token sets; coarse-to-fine; selectable budget",
+      "asset": {
+        "file": "iclr25-matryoshka.svg",
+        "box": "0 0 188 94"
+      },
+      "venue": "ICLR",
+      "paper": "Matryoshka Multimodal Models · ICLR 2025",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/722fcbc1a6667f2075d75ea79a1b3552-Paper-Conference.pdf#page=4"
     }
   ],
   "cases": [

@@ -199,3 +199,7 @@
 ![CoTracker3：三种跟踪状态分别更新再共同反馈](iccv25-cotracker3.svg)
 
 [CoTracker3 可编辑组件](iccv25-cotracker3.svg) · [ICCV 逐篇拆解](../../references/conference-architecture-studies.md)。
+
+![M³：可选粒度与嵌套表征组](iclr25-matryoshka.svg)
+
+[Matryoshka Multimodal Models · ICLR 2025 可编辑组件](iclr25-matryoshka.svg) · [ICLR 逐篇拆解](../../references/conference-architecture-studies.md)。
