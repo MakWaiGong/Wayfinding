@@ -641,6 +641,32 @@
         "file": "icml25-ttt.svg",
         "box": "0 0 170 88"
       }
+    },
+    {
+      "cat": "数据",
+      "id": "grid-to-memory-order",
+      "name": "二维网格到一维内存顺序",
+      "when": "方法重排同一批空间 token，物理位置不变而序列/内存顺序改变。",
+      "draw": "用固定格坐标标每个 token；画穿过格心的排序路径，再把相同色标和编号搬进一维条。按尺度可画实际顺序或注明玩具示意。",
+      "avoid": "不要把内存重排画成图像几何变形，也不要把 Hilbert 排序硬套给别的重排方法。",
+      "aliases": "Hilbert 排序 重排 内存 token 序列 曲线 二维",
+      "asset": {
+        "file": "icml26-hilberta.svg",
+        "box": "0 0 180 88"
+      }
+    },
+    {
+      "cat": "布局",
+      "id": "fixed-order-sliding-window",
+      "name": "固定顺序上的滑动窗口",
+      "when": "多个层或时点共享同一个内存顺序，变化的是访问窗口或局部掩码。",
+      "draw": "每行复用同一个标号顺序并对齐；只变窗口边界。确实循环访问时，用始末相同色和回卷符号注明取模；偏移按对应层标注。",
+      "avoid": "每回合重新排列数据时不能画成窗口平移。只有边界确实回卷时才能加循环连接。",
+      "aliases": "HilbertA shift tile layer 滑窗 偏移 稀疏 注意力",
+      "asset": {
+        "file": "icml26-hilberta.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
