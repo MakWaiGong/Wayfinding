@@ -243,3 +243,7 @@
 ![GIMDiffusion：共同 UV 对应下的几何与纹理](iclr25-gimdiffusion.svg)
 
 [Geometry Image Diffusion · ICLR 2025 可编辑组件](iclr25-gimdiffusion.svg) · [ICLR 逐篇拆解](../../references/conference-architecture-studies.md)。
+
+![VoteFlow：局部对应按位移投票，而不是按点位置投票](cvpr25-voteflow.svg)
+
+[VoteFlow 可编辑组件](cvpr25-voteflow.svg) · [CVPR 逐篇拆解](../../references/conference-architecture-studies.md)。

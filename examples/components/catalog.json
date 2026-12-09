@@ -1350,6 +1350,22 @@
       "venue": "ICLR",
       "paper": "Geometry Image Diffusion · ICLR 2025",
       "source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/fa76985f05e0a25c66528308dda33de0-Paper-Conference.pdf#page=4"
+    },
+    {
+      "cat": "算子",
+      "id": "motion-candidates-vote-in-offset-space",
+      "name": "局部对应按位移投票，而不是按点位置投票",
+      "when": "邻居各提供多个可能对应，需要把相似度按相对位移合并来提取共同变化。",
+      "draw": "同图显示两个时刻的异形标记与少量候选连线；中间改用相对位移方向/幅度作为投票槽。相同位移从不同起点都指向同一槽，再把获支持的位移用同方向箭头返回原对象。",
+      "avoid": "不把空间坐标当位移，别画成每个点独自硬投票；若实际用学习读出而非取最大值，明确最长柱只作机制示意。",
+      "aliases": "offset voting; local rigidity; candidate correspondence; histogram in displacement space",
+      "asset": {
+        "file": "cvpr25-voteflow.svg",
+        "box": "0 0 206 104"
+      },
+      "venue": "CVPR",
+      "paper": "VoteFlow",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/papers/Lin_VoteFlow_Enforcing_Local_Rigidity_in_Self-Supervised_Scene_Flow_CVPR_2025_paper.pdf#page=1"
     }
   ],
   "cases": [
