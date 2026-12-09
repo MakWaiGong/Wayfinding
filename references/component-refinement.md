@@ -53,8 +53,8 @@
 | `typed-interleaving-roundtrip` | [SVG](../assets/architecture/icml26-tsllm.svg) | 已精修 | 将文本词元和时间序列片段分别编码并保留类型，输出仍为词与波形 |
 | `fixed-tensor-three-axis-attention` | [SVG](../assets/architecture/icml26-baguan-ts.svg) | 已精修 | 在完全同构的格点上每次只标出一条轴，另外两轴同位置固定 |
 | `mixture-target-residual-same-time` | [SVG](../assets/architecture/icml26-sam-audio.svg) | 已精修 | 按逐时刻相加生成混合轨道，三轨共用时间窗口与对齐线 |
-| `cross-view-patch-pair` | [SVG](../assets/architecture/icml26-hatch.svg) | 待精修 | — |
-| `joint-topk-original-indices` | [SVG](../assets/architecture/icml26-echoingpixels.svg) | 待精修 | — |
+| `cross-view-patch-pair` | [SVG](../assets/architecture/icml26-hatch.svg) | 已精修 | 跨视图复用同一表面，标记位置随视角改变，连线落在被圈局部 |
+| `joint-topk-original-indices` | [SVG](../assets/architecture/icml26-echoingpixels.svg) | 已精修 | 按统一分数预算保留原位索引，把未进预算的旁路位独立标出 |
 | `hierarchical-representation-taps` | [SVG](../assets/architecture/icml26-regen.svg) | 待精修 | — |
 | `asymmetric-bidirectional-token-align` | [SVG](../assets/architecture/icml25-open-det.svg) | 待精修 | — |
 | `mask-alpha-foreground-triptych` | [SVG](../assets/architecture/icml26-ghost.svg) | 待精修 | — |
