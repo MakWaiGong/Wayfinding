@@ -226,3 +226,9 @@
 - [PMLR 论文](https://proceedings.mlr.press/v306/zhu26a.html) · Fig. 2，PDF 第 3 页。
 - **设计与布局**：左栏做结构／内容两路对齐，右栏的全局→局部→推理不是三个等价框：模块每次交接都有实体，先输出目标行列索引，再得到可阅读的紧凑子表，最后才进行证据问答。
 - **提取的组件**：`table-index-to-evidence-crop`，可复用在检索或证据布局图，选择区域始终保留原格身份。
+
+## 37｜scDataset · ICML 2026
+
+- [PMLR 论文](https://proceedings.mlr.press/v306/d-ascenzo26a.html) · Fig. 1，PDF 第 4 页。
+- **设计与布局**：两端分别是存储后端与 DataLoader；中间只展开如何读，不把后端细节塞进模型。顺序块采样与批次获取原图用不同的小方格结构；可延伸为固定编号的可追踪示例，说明加载粒度和训练粒度不能混同。
+- **提取的组件**：`disk-blocks-vs-shuffled-minibatches`，通用 I/O 示意，未包含任何组学数据。

@@ -271,3 +271,7 @@
 ![肖像风格迁移：低频与高频保留各自来源再重组](iccv25-portrait-wavelet.svg)
 
 [Domain Generalizable Portrait Style Transfer 可编辑组件](iccv25-portrait-wavelet.svg) · [ICCV 逐篇拆解](../../references/conference-architecture-studies.md)。
+
+![scDataset：磁盘读块与打散小批次分开](icml26-scdataset.svg)
+
+[scDataset 可编辑组件](icml26-scdataset.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。

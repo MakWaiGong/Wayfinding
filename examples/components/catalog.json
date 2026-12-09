@@ -1462,6 +1462,19 @@
       "venue": "ICCV",
       "paper": "Domain Generalizable Portrait Style Transfer",
       "source": "https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_Domain_Generalizable_Portrait_Style_Transfer_ICCV_2025_paper.pdf#page=3"
+    },
+    {
+      "cat": "数据",
+      "id": "disk-blocks-vs-shuffled-minibatches",
+      "name": "按相邻磁盘块读取，按打散小批次产出",
+      "when": "存储读取需要连续性，而训练样本应重新混合；一次读取和一个训练 batch 不等价。",
+      "draw": "左边按磁盘顺序连续框选几个读块，原编号与块色保留；中间标缓冲区；右边将不同块颜色打散成小批次，保留同一编号。",
+      "avoid": "不要用同样长条同时指磁盘读块和训练批次；不要把缓存后打乱画成更改原始存储顺序。",
+      "aliases": "block sampling; batched fetching; shuffle buffer; data loader",
+      "asset": {
+        "file": "icml26-scdataset.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
