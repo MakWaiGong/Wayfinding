@@ -43,3 +43,9 @@
 - 来源：[CVF 正式论文](https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_MoGe_Unlocking_Accurate_Monocular_Geometry_Estimation_for_Open-Domain_Images_with_CVPR_2025_paper.pdf#page=4)，Fig. 3，PDF 第 4 页。
 - **设计与布局**：上栏分开直接输出与推导得到的结果；下栏单独展示监督。下栏不列四个抽象容器：每一列都画 prediction 与 ground truth 的实际对照，桥上的损失符号说明比较发生在哪里。局部组按多个尺度展开。
 - **提取的组件**：`same-regions-paired-supervision-lanes`。原创可编辑示意，不包含原图或实测数据。
+
+## Bundle Neural Networks · ICLR 2025
+
+- [ICLR 正式版](https://proceedings.iclr.cc/paper_files/paper/2025/file/2ac879d1865475a7abc8dfc7a9c15c27-Paper-Conference.pdf#page=4) · Fig. 3，第 4 页。
+- **设计与布局**：四步共享同一小图与节点配色，在节点所在的局部坐标中分别看嵌入、更新和传播。作者以环面辅助理解，并未把它当真实输入。图元不用环面装饰，固定两个节点，突出传播后特征相对局部轴变得一致。
+- **提取的组件**：`local-frame-vector-alignment`，原创示意，可替换示例配色和对象。
