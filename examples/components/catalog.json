@@ -1430,6 +1430,22 @@
       "venue": "ICCV",
       "paper": "ViTaM-D",
       "source": "https://openaccess.thecvf.com/content/ICCV2025/papers/Yu_Dynamic_Reconstruction_of_Hand-Object_Interaction_with_Distributed_Force-aware_Contact_Representation_ICCV_2025_paper.pdf#page=5"
+    },
+    {
+      "cat": "布局",
+      "id": "same-source-mirrored-views-rejoin",
+      "name": "同一输入向双侧展开，不同切法从中轴汇回",
+      "when": "同一实体要按两种规则提取有序的结构视图，各自产生完整表征，然后在并列分支末端融合。",
+      "draw": "源对象只画一次，放中轴顶端。两侧各放连续的视图小图，用不同颜色区分切法；同一节点或区域在小图保持位置和身份。路径在侧边下行，缩成序列后才返回中轴汇合。",
+      "avoid": "不同切法不要画成已经交换信息的两路 attention，也不要将子图误画为随时间移动的不同物体。若分支层级本就不等价，不强做镜像。",
+      "aliases": "mirrored branches; single-source views; topological filtration; fork outside fuse inside; 同源双切法",
+      "asset": {
+        "file": "iclr26-topoformer.svg",
+        "box": "0 0 188 94"
+      },
+      "venue": "ICLR",
+      "paper": "TopoFormer · ICLR 2026",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/716a5d5f4a0c411cf9a1d39118a674d1-Paper-Conference.pdf#page=6"
     }
   ],
   "cases": [
