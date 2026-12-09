@@ -39,14 +39,14 @@
 | `part-label-before-generation` | [SVG](../assets/architecture/icml25-dd3d.svg) | 已精修 | 用区间给噪声样本预分部件标签，颜色和标签语义延续到 SIREN 生成点 |
 | `distribution-code-color-continuity` | [SVG](../assets/architecture/icml26-perturbdiff.svg) | 已精修 | 用两份示例点集和按核函数计算的有限评估值可视化均值嵌入 |
 | `target-only-noise-control-bypass` | [SVG](../assets/architecture/icml26-perturbdiff.svg) | 已精修 | 目标编码格片发生变化，控制编码走不加噪的支路，分端口进入联合注意力 |
-| `graph-walk-identity-to-token` | [SVG](../assets/architecture/icml25-graphgpt.svg) | 待精修 | — |
-| `aligned-operator-above-backbone` | [SVG](../assets/architecture/icml26-scbig.svg) | 待精修 | — |
-| `aligned-mixed-vs-separate-channels` | [SVG](../assets/architecture/icml25-pde-transformer.svg) | 待精修 | — |
-| `same-resolution-skip-ladder` | [SVG](../assets/architecture/icml25-pde-transformer.svg) | 待精修 | — |
-| `phrase-token-to-mask-strip` | [SVG](../assets/architecture/icml25-segment-anyword.svg) | 待精修 | — |
-| `same-parameter-frozen-vs-optimized` | [SVG](../assets/architecture/icml25-segment-anyword.svg) | 待精修 | — |
-| `per-view-modality-token-packet` | [SVG](../assets/architecture/icml26-worldmirror.svg) | 待精修 | — |
-| `same-scene-multi-head-gallery` | [SVG](../assets/architecture/icml26-worldmirror.svg) | 待精修 | — |
+| `graph-walk-identity-to-token` | [SVG](../assets/architecture/icml25-graphgpt.svg) | 已精修 | 每条边可追踪到同一欧拉遍历序列，重复访问保留节点标识与颜色 |
+| `aligned-operator-above-backbone` | [SVG](../assets/architecture/icml26-scbig.svg) | 已精修 | 在 GCAE 上方按端口展开模块 token、诱导点和输出，省去通用占位框 |
+| `aligned-mixed-vs-separate-channels` | [SVG](../assets/architecture/icml25-pde-transformer.svg) | 已精修 | 同一 patch 的物理通道用不变的颜色区分打包与独立 token |
+| `same-resolution-skip-ladder` | [SVG](../assets/architecture/icml25-pde-transformer.svg) | 已精修 | 用变化的栅格大小表达下采样和上采样，跳连只连接相同尺度 |
+| `phrase-token-to-mask-strip` | [SVG](../assets/architecture/icml25-segment-anyword.svg) | 已精修 | 固定场景和物体位置，单独显示每个视觉概念对应的遮罩 |
+| `same-parameter-frozen-vs-optimized` | [SVG](../assets/architecture/icml25-segment-anyword.svg) | 已精修 | 在前后相同槽位仅改变概念向量，去噪器置于冻结支路 |
+| `per-view-modality-token-packet` | [SVG](../assets/architecture/icml26-worldmirror.svg) | 已精修 | 逐视图展开图像、内参、位姿和深度，对照缺少先验的 token 槽 |
+| `same-scene-multi-head-gallery` | [SVG](../assets/architecture/icml26-worldmirror.svg) | 已精修 | 同一场景的共享 token 分接深度栅格、法向和渲染，不以同形占位图代替输出 |
 | `alternating-role-round-swimlanes` | [SVG](../assets/architecture/icml25-reper.svg) | 待精修 | — |
 | `typed-condition-bus-injection` | [SVG](../assets/architecture/icml25-unisolver.svg) | 待精修 | — |
 | `score-replace-same-slots` | [SVG](../assets/architecture/icml26-seer.svg) | 待精修 | — |
