@@ -76,10 +76,10 @@
 | `multirate-quantization-residual-steps` | [SVG](../assets/architecture/iclr25-halle.svg) | 待精修 | — |
 | `fixed-cubemap-net-four-encodings` | [SVG](../assets/architecture/iccv25-dreamcube.svg) | 已精修 | 四个立方体展开图锁定同一面顺序，贯穿高亮正面，分别画外观、Z 深度、位置和已知掩码 |
 | `same-regions-paired-supervision-lanes` | [SVG](../assets/architecture/cvpr25-moge.svg) | 已精修 | 全图与局部均复用相同的对应点，在预测及参照之间对齐比较 |
-| `local-frame-vector-alignment` | [SVG](../assets/architecture/iclr25-bunn.svg) | 待精修 | — |
+| `local-frame-vector-alignment` | [SVG](../assets/architecture/iclr25-bunn.svg) | 已精修 | 固定四节点的局部轴，扩散后局部相对方向一致但全局朝向仍不同 |
 | `render-residual-backproject-to-primitive` | [SVG](../assets/architecture/cvpr26-anchorsplat.svg) | 待精修 | — |
 | `frame-then-patch-compression` | [SVG](../assets/architecture/icml25-longvu.svg) | 已精修 | 逐帧画出连续相似区域，整帧移除和保留帧上的局部 token 裁剪各自保留原槽 |
-| `table-index-to-evidence-crop` | [SVG](../assets/architecture/icml26-disco.svg) | 待精修 | — |
+| `table-index-to-evidence-crop` | [SVG](../assets/architecture/icml26-disco.svg) | 已精修 | 按选中表行连接证据裁片，保留定位索引、列名与格内原值 |
 | `coarse-coded-cells-refill-finer-grid` | [SVG](../assets/architecture/iccv25-hpcm.svg) | 已精修 | 按两级网格实际嵌套复用位置，编号和着色追踪先编码与后填入的单元 |
 | `coindexed-geometry-texture-to-mesh` | [SVG](../assets/architecture/iclr25-gimdiffusion.svg) | 待精修 | — |
 | `motion-candidates-vote-in-offset-space` | [SVG](../assets/architecture/cvpr25-voteflow.svg) | 待精修 | — |
@@ -89,7 +89,7 @@
 | `contact-fit-and-barrier-same-interface` | [SVG](../assets/architecture/iccv25-vitam-d.svg) | 待精修 | — |
 | `same-source-mirrored-views-rejoin` | [SVG](../assets/architecture/iclr26-topoformer.svg) | 待精修 | — |
 | `source-coded-wavelet-band-recombine` | [SVG](../assets/architecture/iccv25-portrait-wavelet.svg) | 待精修 | — |
-| `disk-blocks-vs-shuffled-minibatches` | [SVG](../assets/architecture/icml26-scdataset.svg) | 待精修 | — |
-| `orthogonal-slice-stacks-into-volume` | [SVG](../assets/architecture/icml25-score-fusion.svg) | 待精修 | — |
+| `disk-blocks-vs-shuffled-minibatches` | [SVG](../assets/architecture/icml26-scdataset.svg) | 已精修 | 同一组 9 条记录按磁盘块读取，经缓冲后按新顺序组 batch |
+| `orthogonal-slice-stacks-into-volume` | [SVG](../assets/architecture/icml25-score-fusion.svg) | 已精修 | 追踪同一体素经两种正交切片堆栈与三维分数融合 |
 | `two-resolution-offset-forecast-windows` | [SVG](../assets/architecture/icml26-nest.svg) | 已精修 | 区域与节点的轨迹对齐时间轴，凸显下一窗口的引导和后续区域预测 |
-| `axial-depthwise-kernels-gated-mix` | [SVG](../assets/architecture/icml26-pnp-corrector.svg) | 待精修 | — |
+| `axial-depthwise-kernels-gated-mix` | [SVG](../assets/architecture/icml26-pnp-corrector.svg) | 已精修 | 同一格点显示横纵卷积邻域，先相加再通道混合与门控 |
