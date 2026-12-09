@@ -1,0 +1,95 @@
+# 组件逐件精修
+
+范围：本轮启动时组件目录中的 87 个可编辑图元；普通文字触发规则不计入。逐项保留组件 ID、viewBox 和来源信息。“已精修”表示新画法已单独渲染核对且提交到主分支，不表示替代原论文科学图。
+
+核对实际源图的组织约束；让同一对象在操作前后可辨，去掉装饰性框和无内容的隔断，连接贴端，做小图和原尺寸两次检查。示例数据守恒/匹配关系要成立，示意与实测分开。不能只换字体、换色或批量套模板；保存实质视觉改动。
+
+| 组件 ID | 组件文件 | 进度 | 精修内容 |
+|---|---|---|---|
+| `stage-rail` | [SVG](../assets/architecture/layout-variants.svg) | 待精修 | — |
+| `freeze-swap` | [SVG](../assets/architecture/layout-variants.svg) | 待精修 | — |
+| `zoom-fan` | [SVG](../assets/architecture/layout-variants.svg) | 待精修 | — |
+| `residual-add` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
+| `rooted-neighborhood` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
+| `edge-type-counts` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
+| `attribute-presence` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
+| `missing-slot` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
+| `token-matrix` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
+| `nested-operator-group` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
+| `transformer-pre-ln` | [SVG](../assets/architecture/layout-variants.svg) | 待精修 | — |
+| `transformer-post-ln` | [SVG](../assets/architecture/layout-variants.svg) | 待精修 | — |
+| `cross-attention` | [SVG](../assets/architecture/layout-variants.svg) | 待精修 | — |
+| `attention-query-row` | [SVG](../assets/architecture/graph-tensors.svg) | 待精修 | — |
+| `identity-center` | [SVG](../assets/architecture/distribution.svg) | 已精修 | 样本坐标与实际样本均值同图 |
+| `distribution-boundary` | [SVG](../assets/architecture/distribution.svg) | 已精修 | 点样本、均值与轮廓共坐标 |
+| `domain-gap-band` | [SVG](../assets/architecture/distribution.svg) | 已精修 | 同轴双组与带内跨度 |
+| `database-store` | [SVG](../assets/architecture/storage.svg) | 已精修 | 层次和存储索引同实体 |
+| `database-lookup` | [SVG](../assets/architecture/storage.svg) | 已精修 | 源内命中与目的记录保留同一键 |
+| `token-neuron-two-axis` | [SVG](../assets/architecture/icml25-corematching.svg) | 待精修 | — |
+| `prefill-decode-carry` | [SVG](../assets/architecture/icml25-corematching.svg) | 待精修 | — |
+| `same-image-question-mask` | [SVG](../assets/architecture/icml25-corematching.svg) | 待精修 | — |
+| `state-update-readout-grid` | [SVG](../assets/architecture/icml25-ttt.svg) | 待精修 | — |
+| `shared-anchor-prefix-update` | [SVG](../assets/architecture/icml25-ttt.svg) | 待精修 | — |
+| `grid-to-memory-order` | [SVG](../assets/architecture/icml26-hilberta.svg) | 待精修 | — |
+| `fixed-order-sliding-window` | [SVG](../assets/architecture/icml26-hilberta.svg) | 待精修 | — |
+| `shared-projection-raster-compare` | [SVG](../assets/architecture/icml26-turbogs.svg) | 待精修 | — |
+| `operation-gradient-legend` | [SVG](../assets/architecture/icml26-turbogs.svg) | 待精修 | — |
+| `table-axis-transition` | [SVG](../assets/architecture/icml25-tabicl.svg) | 待精修 | — |
+| `visible-context-query-pair` | [SVG](../assets/architecture/icml25-tabicl.svg) | 待精修 | — |
+| `part-label-before-generation` | [SVG](../assets/architecture/icml25-dd3d.svg) | 待精修 | — |
+| `distribution-code-color-continuity` | [SVG](../assets/architecture/icml26-perturbdiff.svg) | 待精修 | — |
+| `target-only-noise-control-bypass` | [SVG](../assets/architecture/icml26-perturbdiff.svg) | 待精修 | — |
+| `graph-walk-identity-to-token` | [SVG](../assets/architecture/icml25-graphgpt.svg) | 待精修 | — |
+| `aligned-operator-above-backbone` | [SVG](../assets/architecture/icml26-scbig.svg) | 待精修 | — |
+| `aligned-mixed-vs-separate-channels` | [SVG](../assets/architecture/icml25-pde-transformer.svg) | 待精修 | — |
+| `same-resolution-skip-ladder` | [SVG](../assets/architecture/icml25-pde-transformer.svg) | 待精修 | — |
+| `phrase-token-to-mask-strip` | [SVG](../assets/architecture/icml25-segment-anyword.svg) | 待精修 | — |
+| `same-parameter-frozen-vs-optimized` | [SVG](../assets/architecture/icml25-segment-anyword.svg) | 待精修 | — |
+| `per-view-modality-token-packet` | [SVG](../assets/architecture/icml26-worldmirror.svg) | 待精修 | — |
+| `same-scene-multi-head-gallery` | [SVG](../assets/architecture/icml26-worldmirror.svg) | 待精修 | — |
+| `alternating-role-round-swimlanes` | [SVG](../assets/architecture/icml25-reper.svg) | 待精修 | — |
+| `typed-condition-bus-injection` | [SVG](../assets/architecture/icml25-unisolver.svg) | 待精修 | — |
+| `score-replace-same-slots` | [SVG](../assets/architecture/icml26-seer.svg) | 待精修 | — |
+| `typed-interleaving-roundtrip` | [SVG](../assets/architecture/icml26-tsllm.svg) | 待精修 | — |
+| `fixed-tensor-three-axis-attention` | [SVG](../assets/architecture/icml26-baguan-ts.svg) | 待精修 | — |
+| `mixture-target-residual-same-time` | [SVG](../assets/architecture/icml26-sam-audio.svg) | 待精修 | — |
+| `cross-view-patch-pair` | [SVG](../assets/architecture/icml26-hatch.svg) | 待精修 | — |
+| `joint-topk-original-indices` | [SVG](../assets/architecture/icml26-echoingpixels.svg) | 待精修 | — |
+| `hierarchical-representation-taps` | [SVG](../assets/architecture/icml26-regen.svg) | 待精修 | — |
+| `asymmetric-bidirectional-token-align` | [SVG](../assets/architecture/icml25-open-det.svg) | 待精修 | — |
+| `mask-alpha-foreground-triptych` | [SVG](../assets/architecture/icml26-ghost.svg) | 待精修 | — |
+| `prune-branch-time-bands` | [SVG](../assets/architecture/icml26-prism-search.svg) | 待精修 | — |
+| `matched-block-stacks-different-tokens` | [SVG](../assets/architecture/icml26-prism-model-inference.svg) | 待精修 | — |
+| `table-hyperedges-overlap` | [SVG](../assets/architecture/icml26-hint.svg) | 待精修 | — |
+| `tree-leaf-probability-strip` | [SVG](../assets/architecture/icml26-retreever.svg) | 待精修 | — |
+| `surface-node-curve-edge-lift` | [SVG](../assets/architecture/icml26-equicad.svg) | 待精修 | — |
+| `transport-plan-projects-separate-features` | [SVG](../assets/architecture/icml26-scgfm.svg) | 待精修 | — |
+| `compressed-history-append-and-refit` | [SVG](../assets/architecture/icml25-infinity-video.svg) | 待精修 | — |
+| `routing-budget-row-column-joint` | [SVG](../assets/architecture/icml26-usmoe.svg) | 待精修 | — |
+| `query-point-to-trajectory-with-occlusion` | [SVG](../assets/architecture/icml25-trajan.svg) | 待精修 | — |
+| `adjacent-camera-poses-to-flow-field` | [SVG](../assets/architecture/icml26-cameranoise.svg) | 待精修 | — |
+| `candidate-selection-boundary-update` | [SVG](../assets/architecture/icml25-peaks.svg) | 待精修 | — |
+| `same-token-bank-alternating-scope` | [SVG](../assets/architecture/cvpr25-vggt.svg) | 待精修 | — |
+| `typed-tracker-state-residual-loop` | [SVG](../assets/architecture/iccv25-cotracker3.svg) | 待精修 | — |
+| `nested-granularity-budget-selector` | [SVG](../assets/architecture/iclr25-matryoshka.svg) | 待精修 | — |
+| `fixed-anchor-event-and-time-buffers` | [SVG](../assets/architecture/cvpr25-damsam.svg) | 待精修 | — |
+| `multirate-quantization-residual-steps` | [SVG](../assets/architecture/iclr25-halle.svg) | 待精修 | — |
+| `fixed-cubemap-net-four-encodings` | [SVG](../assets/architecture/iccv25-dreamcube.svg) | 待精修 | — |
+| `same-regions-paired-supervision-lanes` | [SVG](../assets/architecture/cvpr25-moge.svg) | 待精修 | — |
+| `local-frame-vector-alignment` | [SVG](../assets/architecture/iclr25-bunn.svg) | 待精修 | — |
+| `render-residual-backproject-to-primitive` | [SVG](../assets/architecture/cvpr26-anchorsplat.svg) | 待精修 | — |
+| `frame-then-patch-compression` | [SVG](../assets/architecture/icml25-longvu.svg) | 待精修 | — |
+| `table-index-to-evidence-crop` | [SVG](../assets/architecture/icml26-disco.svg) | 待精修 | — |
+| `coarse-coded-cells-refill-finer-grid` | [SVG](../assets/architecture/iccv25-hpcm.svg) | 待精修 | — |
+| `coindexed-geometry-texture-to-mesh` | [SVG](../assets/architecture/iclr25-gimdiffusion.svg) | 待精修 | — |
+| `motion-candidates-vote-in-offset-space` | [SVG](../assets/architecture/cvpr25-voteflow.svg) | 待精修 | — |
+| `local-primitive-set-composition` | [SVG](../assets/architecture/iccv25-gauupdate.svg) | 待精修 | — |
+| `sample-length-adaptive-patch-width` | [SVG](../assets/architecture/iclr26-timeomni.svg) | 待精修 | — |
+| `slot-permutation-align-mask-pairs-before-fusion` | [SVG](../assets/architecture/cvpr26-mufasa.svg) | 待精修 | — |
+| `contact-fit-and-barrier-same-interface` | [SVG](../assets/architecture/iccv25-vitam-d.svg) | 待精修 | — |
+| `same-source-mirrored-views-rejoin` | [SVG](../assets/architecture/iclr26-topoformer.svg) | 待精修 | — |
+| `source-coded-wavelet-band-recombine` | [SVG](../assets/architecture/iccv25-portrait-wavelet.svg) | 待精修 | — |
+| `disk-blocks-vs-shuffled-minibatches` | [SVG](../assets/architecture/icml26-scdataset.svg) | 待精修 | — |
+| `orthogonal-slice-stacks-into-volume` | [SVG](../assets/architecture/icml25-score-fusion.svg) | 待精修 | — |
+| `two-resolution-offset-forecast-windows` | [SVG](../assets/architecture/icml26-nest.svg) | 待精修 | — |
+| `axial-depthwise-kernels-gated-mix` | [SVG](../assets/architecture/icml26-pnp-corrector.svg) | 待精修 | — |
