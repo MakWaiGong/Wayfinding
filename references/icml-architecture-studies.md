@@ -76,3 +76,8 @@
 - [PMLR 论文](https://proceedings.mlr.press/v306/liu26cw.html) · Fig. 2，PDF 第 3 页。
 - **设计与布局**：左端按视图上下排列具体场景图，先验紧挨成小叠片；合并后保留每个视图的 token 包。聚合主干只画一次，右端按任务头展示同一个场景的点图、深度、法向和渲染等多种输出。图例贴到 token 发生的局部。
 - **提取的组件**：`per-view-modality-token-packet`、`same-scene-multi-head-gallery`。示例场景用几何线稿，实际应用优先替换为同场景的真实可公开输出。
+### 13. Perception in Reflection · ICML 2025
+
+- [PMLR 论文](https://proceedings.mlr.press/v267/wei25r.html) · Fig. 3，PDF 第 4 页。
+- **设计与布局**：把两种角色固定为贯穿全图的窄泳道，横向留给轮次；蓝、紫小消息块让读者看见“这轮的回答”和“给下一轮的反馈”不是同一个对象。箭头只画在真正交接的局部。
+- **提取的组件**：`alternating-role-round-swimlanes`。适用于跨轮迭代，也可把消息换成真实中间对象。
