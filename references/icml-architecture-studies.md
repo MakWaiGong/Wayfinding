@@ -46,83 +46,105 @@
 - 作者的取舍：先展示噪声按值域分段并着上部件色，再通过生成器得到各部件点集；比对的真实部件和完整形状放在另一侧。同一套颜色贯穿分段、局部和整体，清楚区别于先造形状再分割。图中没有逐层展开生成器，因为关键是标签的时序与部件对照。
 - 设计经验：标签要放在它实际进入因果链的地方；部件到整物靠保留标记，而不是文字链。此画法可以用于部件条件生成，不可迁移为一般的事后分割。
 - 新件：[原创 SVG](../assets/architecture/icml25-dd3d.svg) 的 `part-label-before-generation`，用简化树形演示“标签先到 → 分件生成 → 合看”，不复用原论文形状或数值。
-### 07. PerturbDiff · ICML 2026
+
+## 07｜PerturbDiff · ICML 2026
 
 - [PMLR 论文](https://proceedings.mlr.press/v306/yuan26d.html) · Fig. 2(a–c)，PDF 第 4 页。
 - **设计与布局**：先用两条同色映射说明“分布 → 空间中的一个对象”，再把目标加噪的路径放在去噪器上方，未加噪参考从右侧进入；最后只展开两路在算子里的联合计算，不把三种层级平铺成同一种步骤。代码字段不必进总图。
 - **提取的组件**：`distribution-code-color-continuity`、`target-only-noise-control-bypass`。均是新画的通用图元，不包含论文原图或实测数据。
-### 08. GraphGPT · ICML 2025
+
+## 08｜GraphGPT · ICML 2025
 
 - [PMLR 论文](https://proceedings.mlr.press/v267/zhao25r.html) · Fig. 1，PDF 第 3 页。
 - **设计与布局**：最左边留给可辨认的小图，从一次具体走访读出序列。三种属性排法都从同一个编号序列分叉，右边用紧凑的矩阵、长条对比容量与位置；不画三个独立的输入图。
 - **提取的组件**：`graph-walk-identity-to-token`。原创示意改用小型通用拓扑，并用颜色强化重复访问不等于新身份。
-### 09. scBIG · ICML 2026
+
+## 09｜scBIG · ICML 2026
 
 - [PMLR 论文](https://proceedings.mlr.press/v306/ruan26b.html) · Fig. 2，PDF 第 3 页。
 - **设计与布局**：左栏交代输入组织如何变化，中下留作首尾连贯的生成主干，中上用同一色系展开瓶颈编码器；右边窄栏收束结构约束。位置本身说明“这是主干、这是内部、这是训练比较”，无需让读者按下拉编号找。
 - **提取的组件**：`aligned-operator-above-backbone`，通用机器学习布局示意，不带生物数据或实验操作。
-### 10. PDE-Transformer · ICML 2025
+
+## 10｜PDE-Transformer · ICML 2025
 
 - [PMLR 论文](https://proceedings.mlr.press/v267/holzschuh25a.html) · Fig. 2，PDF 第 3 页。
 - **设计与布局**：同一输入居中跨两栏，左右才展开混合与独立通道的区别；左侧层宽与等尺度跳连交代多尺度拓扑，详细的注意力与归一化只在局部拆开。不需要重复画两幅输入场。
 - **提取的组件**：`aligned-mixed-vs-separate-channels`、`same-resolution-skip-ladder`。各为通用矢量实例，未复制论文里的物理图。
-### 11. Segment Anyword · ICML 2025
+
+## 11｜Segment Anyword · ICML 2025
 
 - [PMLR 论文](https://proceedings.mlr.press/v267/liu25bj.html) · Fig. 4，PDF 第 4 页。
 - **设计与布局**：用同一句话及同一图像贯穿前段嵌入、局部注意力、后段掩膜。词色延伸为掩膜边框和提示点；普通词也保留自己的位置。雪花贴在真正冻结的模型，火焰贴在唯一优化的嵌入，避免整页的训练状态变模糊。
 - **提取的组件**：`phrase-token-to-mask-strip`、`same-parameter-frozen-vs-optimized`。通用 SVG，无论文图像。
-### 12. WorldMirror · ICML 2026
+
+## 12｜WorldMirror · ICML 2026
 
 - [PMLR 论文](https://proceedings.mlr.press/v306/liu26cw.html) · Fig. 2，PDF 第 3 页。
 - **设计与布局**：左端按视图上下排列具体场景图，先验紧挨成小叠片；合并后保留每个视图的 token 包。聚合主干只画一次，右端按任务头展示同一个场景的点图、深度、法向和渲染等多种输出。图例贴到 token 发生的局部。
 - **提取的组件**：`per-view-modality-token-packet`、`same-scene-multi-head-gallery`。示例场景用几何线稿，实际应用优先替换为同场景的真实可公开输出。
-### 13. Perception in Reflection · ICML 2025
+
+## 13｜Perception in Reflection · ICML 2025
 
 - [PMLR 论文](https://proceedings.mlr.press/v267/wei25r.html) · Fig. 3，PDF 第 4 页。
 - **设计与布局**：把两种角色固定为贯穿全图的窄泳道，横向留给轮次；蓝、紫小消息块让读者看见“这轮的回答”和“给下一轮的反馈”不是同一个对象。箭头只画在真正交接的局部。
 - **提取的组件**：`alternating-role-round-swimlanes`。适用于跨轮迭代，也可把消息换成真实中间对象。
-### 14. Unisolver · ICML 2025
+
+## 14｜Unisolver · ICML 2025
 
 - [PMLR 论文](https://proceedings.mlr.press/v267/zhou25r.html) · Fig. 3，PDF 第 4 页。
 - **设计与布局**：单独划出语义明确的下层，先区分位置相关与域范围共同条件，再用双色接入 Scale & Shift / Select；正常算子主线在上方不断。可复用的是“输入的作用范围决定布局”，而非论文中的具体变量和走线交叉。
 - **提取的组件**：`typed-condition-bus-injection`。新图元将同色支线正交对齐，端口才代表注入。
-### 15. SEER · ICML 2026
+
+## 15｜SEER · ICML 2026
 
 - [PMLR 论文](https://proceedings.mlr.press/v306/qiu26n.html) · Fig. 3(c–d)，PDF 第 4 页。
 - **设计与布局**：分数、保留／筛除状态和 token 排成同列；进入替换注意力后，系列级 token 用另一种颜色，跟被替换位置对上。主图与右侧算子详图分工明确，不把全部步骤挤成同类方框。
 - **提取的组件**：`score-replace-same-slots`。数值为通用示例，不是论文测量。
-### 16. TsLLM · ICML 2026
+
+## 16｜TsLLM · ICML 2026
 
 - [PMLR 论文](https://proceedings.mlr.press/v306/parker26a.html) · Fig. 1，PDF 第 4 页。
 - **设计与布局**：把交错的蓝／绿片段直接排到序列里，保留原位置；编码、混合主干、解码上下相接。颜色说明类型而非阶段。输出也是交错类型，但片段数与宽度不绑定输入。
 - **提取的组件**：`typed-interleaving-roundtrip`，短句和波形均为通用占位。
-### 17. Baguan-TS · ICML 2026
+
+## 17｜Baguan-TS · ICML 2026
 
 - [PMLR 论文](https://proceedings.mlr.press/v306/yang26ac.html) · Fig. 3，PDF 第 4 页。
 - **设计与布局**：总图只展开三维 Transformer 块，把每一层的注意力操作在右侧对到一个张量切片。三个小立方体不是三种输入，而是同一个张量沿变量、时间、上下文三个轴分别计算。可重用的原则是**固定投影，让变化只发生在被操作的轴**。
 - **提取的组件**：`fixed-tensor-three-axis-attention`。图元按变量→时间→上下文排列，其他任务可按实际顺序调整。
-### 18. SAM Audio · ICML 2026
+
+## 18｜SAM Audio · ICML 2026
 
 - [PMLR 论文](https://proceedings.mlr.press/v306/shi26u.html) · Fig. 1，PDF 第 3 页。
 - **设计与布局**：主图输入里同时看见影像和波形；不同提示有各自形状，通过短支线收进共享模型。解码器上下分别放目标和残余波形，把“输出不是单一路径”直接画出来。
 - **提取的组件**：`mixture-target-residual-same-time`，通用合成波形；可迁移到频谱分离、去噪余项诊断等，不假装实测。
-### 19. HATCH · ICML 2026
+
+## 19｜HATCH · ICML 2026
 
 - [PMLR 论文](https://proceedings.mlr.press/v306/oi26a.html) · Fig. 2 上部 PaStA，PDF 第 3 页。
 - **设计与布局**：先用真实室内视角带出画面中的同一个区域；用 patch 网格指出“像素格位置不同但物体相同”。相似度对照紧挨例子，深度图和相机参数贴在对应关系旁。阶段条与局部放大是两层，不能把所有监督细节都当成架构主线。
 - **提取的组件**：`cross-view-patch-pair`，通用线稿示例，可换成实验原图。
-### 20. EchoingPixels · ICML 2026
+
+## 20｜EchoingPixels · ICML 2026
 
 - [PMLR 论文](https://proceedings.mlr.press/v306/gong26g.html) · Fig. 3，PDF 第 4 页。
 - **设计与布局**：底排用帧、波形、文本区分模态，进入共同编码后沿原列向上流动。音频和视频加入同一 Top‑K 打分池；文本原样通过。最后用虚线槽提醒被裁掉的位置，实际序列只保留选中的 token 和原位置索引。
 - **提取的组件**：`joint-topk-original-indices`，用于区分“移除 token”与“改变剩余 token 的时间坐标”；与 SEER 的同槽替换不同。
-### 21. ReGen · ICML 2026
+
+## 21｜ReGen · ICML 2026
 
 - [PMLR 论文](https://proceedings.mlr.press/v306/lee26f.html) · Fig. 1(a–b)，PDF 第 3 页。
 - **设计与布局**：两种模型使用相同高度和方向的层叠，便于定位变化；提出的方法把语义、频谱、波形沿层级分开注入，从上方不同端口读出，且颜色从提示延续到读出。最右方独立机制小图不打断两列架构对照。
 - **提取的组件**：`hierarchical-representation-taps`，示例使用简化的三层注入/读出关系，而非复刻原图的精确层号。
-### 22. Open-Det · ICML 2025
+
+## 22｜Open-Det · ICML 2025
 
 - [PMLR 论文](https://proceedings.mlr.press/v267/cao25h.html) · Fig. 2 右下角，PDF 第 4 页。
 - **设计与布局**：主图左端用同一照片展示输入与带框输出，推理分支与右边灰色训练对齐区域分开。右下只展开最需要解释的两流对齐：查询和文本 token 规模不同，两个方向分成各自的窄线，不用一个泛泛的 Fusion 框。
 - **提取的组件**：`asymmetric-bidirectional-token-align`。默认只表达两方向，不默认添加论文训练分支。
+
+## 23｜GHOST · ICML 2026
+
+- [PMLR 论文](https://proceedings.mlr.press/v306/zhao26m.html) · Fig. 1–2，PDF 第 2–3 页。
+- **设计与布局**：上半图先输出二值 mask，下半图将这个结果和同一 RGB 一起送入下一模型；Alpha 与 Foreground 各有独立头。图像比较中保留同一相机与构图，读者看到的是表示变化，不是换了对象。
+- **提取的组件**：`mask-alpha-foreground-triptych`。原创杯形图元，来自任务关系，不含作者照片或生成结果。

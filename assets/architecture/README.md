@@ -143,3 +143,7 @@
 ![Open-Det：视觉和文字 token 的两向对齐](icml25-open-det.svg)
 
 [Open-Det 可编辑组件](icml25-open-det.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![GHOST：空间对齐的硬掩膜、透明度和前景](icml26-ghost.svg)
+
+[GHOST 可编辑组件](icml26-ghost.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。

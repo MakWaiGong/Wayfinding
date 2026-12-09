@@ -992,6 +992,19 @@
         "file": "icml25-open-det.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "数据",
+      "id": "mask-alpha-foreground-triptych",
+      "name": "硬掩膜、透明度、前景拆成三列",
+      "when": "图像处理依次提取二值区域和连续的透明度、前景外观，容易统称成‘mask’时。",
+      "draw": "同一对象同一裁切，在硬掩膜列画纯二值，在 Alpha 列画连续灰阶，在前景列保留纹理变化。三列位置与相机固定；透明度和前景分别连回对应输出头。",
+      "avoid": "不把 Alpha 当二值 mask，不把默认白底合成当原始前景或真实深度。",
+      "aliases": "alpha matte; foreground; same crop; 硬软掩膜",
+      "asset": {
+        "file": "icml26-ghost.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
