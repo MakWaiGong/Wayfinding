@@ -1398,6 +1398,22 @@
       "venue": "ICLR",
       "paper": "TimeOmni (SciTS) · ICLR 2026",
       "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ba1d33849b963efc6b5d3082ad68f480-Paper-Conference.pdf#page=5"
+    },
+    {
+      "cat": "算子",
+      "id": "slot-permutation-align-mask-pairs-before-fusion",
+      "name": "槽位配掩膜先按对象重排再融合",
+      "when": "独立分支或不同特征层产生无序集合，下游需要融合对应的对象，而同槽序号未必指同一实例。",
+      "draw": "用形状和色标画同一场景的可辨认对象；每张槽位小卡附自己的空间掩膜。重排前每层排列不同，重排后同对象形成一列，再提示只在相同实例列里融合。",
+      "avoid": "别把同序号当同一对象，也别把置换画成增删槽位；匹配是估计关系，不保证所有层都识别了真实同一实例。",
+      "aliases": "Hungarian matching; object-centric; slot permutation; slot attention mask fusion",
+      "asset": {
+        "file": "cvpr26-mufasa.svg",
+        "box": "0 0 206 114"
+      },
+      "venue": "CVPR",
+      "paper": "MUFASA",
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Bock_MUFASA_A_Multi-Layer_Framework_for_Slot_Attention_CVPR_2026_paper.pdf#page=4"
     }
   ],
   "cases": [
