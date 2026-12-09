@@ -771,6 +771,19 @@
         "file": "icml25-graphgpt.svg",
         "box": "0 0 200 90"
       }
+    },
+    {
+      "cat": "布局",
+      "id": "aligned-operator-above-backbone",
+      "name": "编码器详图贴在主干正上方",
+      "when": "主干必须连贯，而且某个关键复合算子值得单独展开、但并不是下一步时。",
+      "draw": "主干用紧凑的一行画输入、编码、变换、解码、输出；把编码器内部组排到它上方，同色、同边界，不占用主干的下一格。训练约束另放侧栏，用回线表示，不能成为推理输出后的必经模块。",
+      "avoid": "不把详图画成主流程的前置算子，不靠隔很远的编号寻找对应位置，不把左右所有栏画得同宽。",
+      "aliases": "backbone and detail; 主干与详情; training-side regularizer; 子图贴近",
+      "asset": {
+        "file": "icml26-scbig.svg",
+        "box": "0 0 240 96"
+      }
     }
   ],
   "cases": [
