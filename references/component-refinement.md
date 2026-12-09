@@ -70,10 +70,10 @@
 | `adjacent-camera-poses-to-flow-field` | [SVG](../assets/architecture/icml26-cameranoise.svg) | 已精修 | 用两帧平移相机和静态两层深度算出示例重投影，近点位移大于远点 |
 | `candidate-selection-boundary-update` | [SVG](../assets/architecture/icml25-peaks.svg) | 已精修 | 固定示意嵌入中的样本、质心和候选位置，展示被选对象及更新前后边界 |
 | `same-token-bank-alternating-scope` | [SVG](../assets/architecture/cvpr25-vggt.svg) | 已精修 | 固定帧与 token 的位置和编号，以总框与逐帧边界表达两种交替注意力范围 |
-| `typed-tracker-state-residual-loop` | [SVG](../assets/architecture/iccv25-cotracker3.svg) | 待精修 | — |
-| `nested-granularity-budget-selector` | [SVG](../assets/architecture/iclr25-matryoshka.svg) | 待精修 | — |
+| `typed-tracker-state-residual-loop` | [SVG](../assets/architecture/iccv25-cotracker3.svg) | 已精修 | 把同一帧的轨迹坐标、置信度与可见性按槽相加并保持反馈连线连续 |
+| `nested-granularity-budget-selector` | [SVG](../assets/architecture/iclr25-matryoshka.svg) | 已精修 | 以原编号和颜色追踪三种嵌套 token 前缀，明确复用同一模型 |
 | `fixed-anchor-event-and-time-buffers` | [SVG](../assets/architecture/cvpr25-damsam.svg) | 已精修 | 固定初始化帧，以同一帧编号对比时间 FIFO、事件缓冲和近期缓冲 |
-| `multirate-quantization-residual-steps` | [SVG](../assets/architecture/iclr25-halle.svg) | 待精修 | — |
+| `multirate-quantization-residual-steps` | [SVG](../assets/architecture/iclr25-halle.svg) | 已精修 | 按公共时间轴画低帧率码、对齐、逐项相减与下一次量化的实际示例 |
 | `fixed-cubemap-net-four-encodings` | [SVG](../assets/architecture/iccv25-dreamcube.svg) | 已精修 | 四个立方体展开图锁定同一面顺序，贯穿高亮正面，分别画外观、Z 深度、位置和已知掩码 |
 | `same-regions-paired-supervision-lanes` | [SVG](../assets/architecture/cvpr25-moge.svg) | 已精修 | 全图与局部均复用相同的对应点，在预测及参照之间对齐比较 |
 | `local-frame-vector-alignment` | [SVG](../assets/architecture/iclr25-bunn.svg) | 已精修 | 固定四节点的局部轴，扩散后局部相对方向一致但全局朝向仍不同 |
@@ -81,14 +81,14 @@
 | `frame-then-patch-compression` | [SVG](../assets/architecture/icml25-longvu.svg) | 已精修 | 逐帧画出连续相似区域，整帧移除和保留帧上的局部 token 裁剪各自保留原槽 |
 | `table-index-to-evidence-crop` | [SVG](../assets/architecture/icml26-disco.svg) | 已精修 | 按选中表行连接证据裁片，保留定位索引、列名与格内原值 |
 | `coarse-coded-cells-refill-finer-grid` | [SVG](../assets/architecture/iccv25-hpcm.svg) | 已精修 | 按两级网格实际嵌套复用位置，编号和着色追踪先编码与后填入的单元 |
-| `coindexed-geometry-texture-to-mesh` | [SVG](../assets/architecture/iclr25-gimdiffusion.svg) | 待精修 | — |
+| `coindexed-geometry-texture-to-mesh` | [SVG](../assets/architecture/iclr25-gimdiffusion.svg) | 已精修 | 几何和颜色图用同一格索引，合成网格保留对应面与高亮 |
 | `motion-candidates-vote-in-offset-space` | [SVG](../assets/architecture/cvpr25-voteflow.svg) | 待精修 | — |
 | `local-primitive-set-composition` | [SVG](../assets/architecture/iccv25-gauupdate.svg) | 待精修 | — |
 | `sample-length-adaptive-patch-width` | [SVG](../assets/architecture/iclr26-timeomni.svg) | 待精修 | — |
 | `slot-permutation-align-mask-pairs-before-fusion` | [SVG](../assets/architecture/cvpr26-mufasa.svg) | 待精修 | — |
 | `contact-fit-and-barrier-same-interface` | [SVG](../assets/architecture/iccv25-vitam-d.svg) | 待精修 | — |
 | `same-source-mirrored-views-rejoin` | [SVG](../assets/architecture/iclr26-topoformer.svg) | 待精修 | — |
-| `source-coded-wavelet-band-recombine` | [SVG](../assets/architecture/iccv25-portrait-wavelet.svg) | 待精修 | — |
+| `source-coded-wavelet-band-recombine` | [SVG](../assets/architecture/iccv25-portrait-wavelet.svg) | 已精修 | 分开参考低频与输入高频，所得初始信号由两组示例系数逆变换算出 |
 | `disk-blocks-vs-shuffled-minibatches` | [SVG](../assets/architecture/icml26-scdataset.svg) | 已精修 | 同一组 9 条记录按磁盘块读取，经缓冲后按新顺序组 batch |
 | `orthogonal-slice-stacks-into-volume` | [SVG](../assets/architecture/icml25-score-fusion.svg) | 已精修 | 追踪同一体素经两种正交切片堆栈与三维分数融合 |
 | `two-resolution-offset-forecast-windows` | [SVG](../assets/architecture/icml26-nest.svg) | 已精修 | 区域与节点的轨迹对齐时间轴，凸显下一窗口的引导和后续区域预测 |
