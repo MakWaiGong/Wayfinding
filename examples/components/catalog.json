@@ -2256,17 +2256,6 @@
       ]
     },
     {
-      "id": "biogdp-mouse-collection",
-      "name": "BioGDP 小鼠素材合集",
-      "cat": "实验动物",
-      "kind": "来源索引",
-      "provider": "BioGDP",
-      "when": "查侧位、正位、背位、站立及行为或特殊形态素材。小红书帖号：6b190285000000001203bf6d。",
-      "source": "https://biogdp.com/",
-      "license": "未核实原件再分发许可",
-      "aliases": "小鼠 动物 毛色 体位 裸鼠 生物图标 小红书"
-    },
-    {
       "id": "bioicons-cell-tissue",
       "name": "Bioicons · 细胞与组织",
       "cat": "细胞组织",
