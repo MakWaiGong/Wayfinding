@@ -1212,6 +1212,22 @@
       "venue": "CVPR",
       "paper": "DAM4SAM",
       "source": "https://openaccess.thecvf.com/content/CVPR2025/papers/Videnovic_A_Distractor-Aware_Memory_for_Visual_Object_Tracking_with_SAM2_CVPR_2025_paper.pdf#page=4"
+    },
+    {
+      "cat": "算子",
+      "id": "multirate-quantization-residual-steps",
+      "name": "不同帧率的残差量化级联",
+      "when": "每层用不同时间分辨率编码同一段信号，解码后要在共同时间轴上相减，余项再进入下一级。",
+      "draw": "用一条等跨度时间轴对齐各层；低速码格画得更宽，复原条回到与输入相同采样间距。扣除复原项后将剩余信号接入下一层，最终重构才汇合。",
+      "avoid": "不要把低帧率画成时长缩短；不要把下一层当成对原序列重新独立编码。",
+      "aliases": "MRVQ; time resolution; quantized residual; multirate audio tokens",
+      "asset": {
+        "file": "iclr25-halle.svg",
+        "box": "0 0 188 94"
+      },
+      "venue": "ICLR",
+      "paper": "HALL-E · ICLR 2025",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/e32aefe039c94b95505b243e4cff8aa2-Paper-Conference.pdf#page=4"
     }
   ],
   "cases": [

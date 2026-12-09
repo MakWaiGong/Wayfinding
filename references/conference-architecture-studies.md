@@ -25,3 +25,9 @@
 - 来源：[CVF 正式论文](https://openaccess.thecvf.com/content/CVPR2025/papers/Videnovic_A_Distractor-Aware_Memory_for_Visual_Object_Tracking_with_SAM2_CVPR_2025_paper.pdf#page=4)，Fig. 2，PDF 第 4 页。
 - **设计与布局**：改造点不是模型整体：左图让一排带时间戳的槽位直接面对当前帧；右图维持固定初始帧，把两条 FIFO 用边界和标签分开，并把旧的始终更新换成有条件的管理。逐帧更新和事件记忆的差异由结构可见。
 - **提取的组件**：`fixed-anchor-event-and-time-buffers`。原创可编辑示意，不包含原图或实测数据。
+
+## HALL-E · ICLR 2025
+
+- [ICLR 正式版](https://proceedings.iclr.cc/paper_files/paper/2025/file/e32aefe039c94b95505b243e4cff8aa2-Paper-Conference.pdf#page=4) · Fig. 2(b–c)，第 4 页。
+- **设计与布局**：在 (b) 用横向回路交代上一层重构量怎样从输入扣除，再把残差交给下一层；在 (c) 单独展开低帧率编码器、量化与上采样，不在主图重复五个子算子。图元固定时间跨度，以格宽表达帧率，抽象重画该因果关系。
+- **提取的组件**：`multirate-quantization-residual-steps`，原创示意，可替换示例配色和对象。

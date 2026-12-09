@@ -207,3 +207,7 @@
 ![DAM4SAM：固定锚点、事件队列与近期队列的对照](cvpr25-damsam.svg)
 
 [DAM4SAM 可编辑组件](cvpr25-damsam.svg) · [CVPR 逐篇拆解](../../references/conference-architecture-studies.md)。
+
+![HALL‑E：不同帧率上的残差量化](iclr25-halle.svg)
+
+[HALL-E · ICLR 2025 可编辑组件](iclr25-halle.svg) · [ICLR 逐篇拆解](../../references/conference-architecture-studies.md)。
