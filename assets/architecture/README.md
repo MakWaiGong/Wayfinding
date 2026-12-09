@@ -167,3 +167,7 @@
 ![EquiCAD：面片和交线分别映射到节点与边](icml26-equicad.svg)
 
 [EquiCAD 可编辑组件](icml26-equicad.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![SCGFM：结构寻配与属性投影分开](icml26-scgfm.svg)
+
+[SCGFM 可编辑组件](icml26-scgfm.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
