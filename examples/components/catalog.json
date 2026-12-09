@@ -263,11 +263,11 @@
     {
       "id": "token-matrix",
       "cat": "数据",
-      "name": "Token × Channel 矩阵",
-      "when": "有明确的序列与特征两个轴",
-      "draw": "标行列意义，同一 token 的高亮贯穿",
-      "avoid": "照片和图结构不要提前画成 token",
-      "aliases": "",
+      "name": "样本 × 特征数据矩阵",
+      "when": "数据或特征有明确的对象轴和特征轴，例如样本 × 指标，或序列 token × channel。",
+      "draw": "标清行列分别代表什么；同一个对象的高亮在相关图中保持一致。",
+      "avoid": "不要提前把照片或图结构画成矩阵；只有实际存在两个数据轴才用。",
+      "aliases": "Token × Channel；细胞 × 蛋白；细胞 × 基因；样本 × 指标；表达矩阵",
       "asset": {
         "file": "graph-tensors.svg",
         "box": "0 0 150 78"
