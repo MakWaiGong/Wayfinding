@@ -1,0 +1,7 @@
+# Private configuration and unpublished report files
+.wayfinding/
+config.local.json
+config.private.json
+config.local.yaml
+config.private.yaml
+private-output/
