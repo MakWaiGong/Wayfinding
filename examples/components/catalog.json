@@ -732,6 +732,32 @@
         "file": "icml25-dd3d.svg",
         "box": "0 0 190 88"
       }
+    },
+    {
+      "cat": "表达",
+      "id": "distribution-code-color-continuity",
+      "name": "分布曲线映射到空间中的点",
+      "when": "概率分布整体编码为向量、均值嵌入或潜在空间中的单个对象时。",
+      "draw": "左边用不同形状的分布曲线，右边用同色点标出其嵌入；边界或空间标签明确两边坐标意义不同。每条虚线只配对同色分布和嵌入，不逐点匹配。",
+      "avoid": "不把潜在点画成一个原始样本；不把未配对的两个样本群画成样本一一变换。",
+      "aliases": "distribution-valued; kernel mean embedding; 颜色贯穿",
+      "asset": {
+        "file": "icml26-perturbdiff.svg",
+        "box": "0 0 180 88"
+      }
+    },
+    {
+      "cat": "关系",
+      "id": "target-only-noise-control-bypass",
+      "name": "目标加噪，参考条件旁路",
+      "when": "目标分支经过加噪或破坏操作，而参考分支保持原样进入联合预测时。",
+      "draw": "同尺寸的目标和参考对象共用视觉语法，目标走上路经加噪前后两态；参考用第二色从侧路直接进入联合块，两条路用独立端口汇入。",
+      "avoid": "不把条件旁路画成同样被加噪；不把表示映射和去噪过程并成同一个框。",
+      "aliases": "condition bypass; noised target; joint attention; 双流条件",
+      "asset": {
+        "file": "icml26-perturbdiff.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
