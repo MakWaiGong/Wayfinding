@@ -83,3 +83,7 @@
 ![PerturbDiff：分布映射／条件旁路原创示意](icml26-perturbdiff.svg)
 
 [PerturbDiff 可编辑组件](icml26-perturbdiff.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![GraphGPT：同一个图节点如何在序列里重复出现](icml25-graphgpt.svg)
+
+[GraphGPT 可编辑组件](icml25-graphgpt.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
