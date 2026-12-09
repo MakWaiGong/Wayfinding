@@ -223,3 +223,7 @@
 ![BuNN：局部坐标系与特征方向对齐](iclr25-bunn.svg)
 
 [Bundle Neural Networks · ICLR 2025 可编辑组件](iclr25-bunn.svg) · [ICLR 逐篇拆解](../../references/conference-architecture-studies.md)。
+
+![AnchorSplat：二维渲染差值回投为三维基元更新](cvpr26-anchorsplat.svg)
+
+[AnchorSplat 可编辑组件](cvpr26-anchorsplat.svg) · [CVPR 逐篇拆解](../../references/conference-architecture-studies.md)。
