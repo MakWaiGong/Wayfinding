@@ -287,3 +287,5 @@
 ![PnP-Corrector：两组窄卷积核与门控混合](icml26-pnp-corrector.svg)
 
 [PnP-Corrector 可编辑组件](icml26-pnp-corrector.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+按来源查找不宜直接转存的图形，见 [外部图形素材索引](../../references/external-asset-index.md)。
