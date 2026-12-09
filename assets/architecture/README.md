@@ -111,3 +111,7 @@
 ![Unisolver：逐位置和全局条件的独立总线](icml25-unisolver.svg)
 
 [Unisolver 可编辑组件](icml25-unisolver.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![SEER：低质量补丁按原位置替换](icml26-seer.svg)
+
+[SEER 可编辑组件](icml26-seer.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
