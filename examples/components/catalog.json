@@ -576,6 +576,45 @@
         "file": "storage.svg",
         "box": "0 0 150 78"
       }
+    },
+    {
+      "cat": "数据",
+      "id": "token-neuron-two-axis",
+      "name": "Token 与神经元双轴裁剪",
+      "when": "同一激活格有两个有意义的轴，而且保留一轴会影响另一轴的选择。",
+      "draw": "先标行是 token、列是神经元，再用列带标核心神经元；按各行在这些列里的交集选 token。保留轴标、行列顺序及两种选择的区别。",
+      "avoid": "不要把激活格的 token→神经元关系画成注意力的 Query×Key，也别把先后依赖画成两件独立剪枝。",
+      "aliases": "剪枝 稀疏 激活 CoreMatching row column",
+      "asset": {
+        "file": "icml25-corematching.svg",
+        "box": "0 0 160 82"
+      }
+    },
+    {
+      "cat": "关系",
+      "id": "prefill-decode-carry",
+      "name": "Prefill 到 Decode 的双状态交接",
+      "when": "前段产出两类持久状态或索引，后段实际复用它们且用途不同。",
+      "draw": "在阶段边界对齐两个交付物：选中的 token 进入 KV 路径，选中的神经元索引进入计算路径。仅用短连接，复用对象不变形。",
+      "avoid": "只换运行阶段、没有状态交接时不画；别把 KV 张量和神经元集合标成同一缓存。",
+      "aliases": "KV cache 预填充 解码 carry 缓存 CoreMatching",
+      "asset": {
+        "file": "icml25-corematching.svg",
+        "box": "0 0 160 82"
+      }
+    },
+    {
+      "cat": "表达",
+      "id": "same-image-question-mask",
+      "name": "同图不同查询的补丁掩码对照",
+      "when": "输入图像固定，问题或条件改变所选空间位置。",
+      "draw": "只画一次输入参照；列与列保持图像、裁切和网格相同，每列只改查询和其保留掩码。得分热图与保留掩码分两行时逐列成对。",
+      "avoid": "不同图或不同尺度不要假装可空间对齐；无实测的掩码需标示意。",
+      "aliases": "问句 查询 patch 补丁 token 选择 输入相同",
+      "asset": {
+        "file": "icml25-corematching.svg",
+        "box": "0 0 160 82"
+      }
     }
   ],
   "cases": [
