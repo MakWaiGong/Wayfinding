@@ -23,3 +23,14 @@
 - **用同一个例子贯穿**：来自真实图像/数据的例子优先；需要可分发示意时，从明确的规则生成中间量，禁止把互不相干的几幅图拼成“前后变化”。合成示意保留简短标识，不冒充实测。
 - **按成品尺寸校样**：图例局部贴近；窄缝按可读性收紧；Arial 字体、箭头头身、边框线宽统一。检查接线端是否真正接触对象、穿越是否可读、遮挡及裁切是否跟语义一致。
 - **组件和精修版不是一回事**：未通过以上检查的画法仍可作参考，并可保留线稿，不标成可直接放映的成品。组件上库之后仍要在组合成整页时重新检视间距和阅读顺序。
+
+## 动画库与官方 Skill：按图的问题借用
+
+| 参考 | 可以学什么 | 什么时候用 |
+|---|---|---|
+| [GSAP Timeline 官方 Skill](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-timeline/SKILL.md) · [停点 API](https://gsap.com/docs/v3/GSAP/Timeline/addPause()/) | 给“输入／变换／结果”命名。播放、后退、复位都回到同一节点，停住的帧也能读。 | 已有 HTML/SVG，希望逐步讲解；不为只展示静态图的页装库。 |
+| [GSAP Flip 官方文档](https://gsap.com/docs/v3/Plugins/Flip/) | 用同一 ID 跟踪对象移位、缩放或换容器。 | 同一组 token、patch 或组分确实发生重排。新增、淘汰、分裂要另画不同的进入／退出规则，不伪装成同一对象平移。 |
+| [Motion Canvas 的信号示例](https://github.com/motion-canvas/examples/blob/master/examples/motion-canvas/src/scenes/signalsCode.tsx) · [演示模式](https://motioncanvas.io/docs/presentation/) | 数据、形状、数值标注和线端从同一状态派生。示例让尺寸、面积标注与半径线随同一半径改变；独立演示可设分镜停点。 | 对象之间有真正的计算依赖，或需要单独制作能逐镜讲的动画。不能为动而动。 |
+| [Remotion 官方 Skill：分段](https://github.com/remotion-dev/skills/blob/main/skills/remotion-markup/sequencing.md) · [网页 Player](https://www.remotion.dev/docs/player) | 把旁白、对照、标注放进有明确起止帧的片段；在导出视频和网页播放器之间复用时间轴。 | 需要 MP4、配音或视频版交付时。普通汇报页不必因此整体迁移到 React。 |
+
+问渡的最小动画约定：`对象 ID → 状态及派生几何 → 源端口/目标端口 → 命名停帧`。先把前后两帧画对、在最终尺寸核对，再接可控播放。重点是让同一个真实或可计算的对象在前后可识别，不是把每一个框都加动效。以上是阅读参考，不是本仓库已经安装的依赖。
