@@ -57,7 +57,7 @@
 | `joint-topk-original-indices` | [SVG](../assets/architecture/icml26-echoingpixels.svg) | 已精修 | 按统一分数预算保留原位索引，把未进预算的旁路位独立标出 |
 | `hierarchical-representation-taps` | [SVG](../assets/architecture/icml26-regen.svg) | 待精修 | — |
 | `asymmetric-bidirectional-token-align` | [SVG](../assets/architecture/icml25-open-det.svg) | 待精修 | — |
-| `mask-alpha-foreground-triptych` | [SVG](../assets/architecture/icml26-ghost.svg) | 待精修 | — |
+| `mask-alpha-foreground-triptych` | [SVG](../assets/architecture/icml26-ghost.svg) | 已精修 | 用同一组像素计算二值轮廓、连续透明度与前景 RGB 乘透明度 |
 | `prune-branch-time-bands` | [SVG](../assets/architecture/icml26-prism-search.svg) | 待精修 | — |
 | `matched-block-stacks-different-tokens` | [SVG](../assets/architecture/icml26-prism-model-inference.svg) | 待精修 | — |
 | `table-hyperedges-overlap` | [SVG](../assets/architecture/icml26-hint.svg) | 已精修 | 同一表的单元格逐一映射到节点，用重叠的行、列和分层表头轮廓区分超边 |
@@ -65,17 +65,17 @@
 | `surface-node-curve-edge-lift` | [SVG](../assets/architecture/icml26-equicad.svg) | 已精修 | 三张曲面各自变成节点，三条彩色共享边逐一映射成连接 |
 | `transport-plan-projects-separate-features` | [SVG](../assets/architecture/icml26-scgfm.svg) | 待精修 | — |
 | `compressed-history-append-and-refit` | [SVG](../assets/architecture/icml25-infinity-video.svg) | 已精修 | 旧曲线取样值重用在压缩时间区间，追加新样本后对合并示例实际拟合 |
-| `routing-budget-row-column-joint` | [SVG](../assets/architecture/icml26-usmoe.svg) | 待精修 | — |
+| `routing-budget-row-column-joint` | [SVG](../assets/architecture/icml26-usmoe.svg) | 已精修 | 同一分数矩阵与 8 对预算下直接计算按行、按列、全局三种选择 |
 | `query-point-to-trajectory-with-occlusion` | [SVG](../assets/architecture/icml25-trajan.svg) | 待精修 | — |
 | `adjacent-camera-poses-to-flow-field` | [SVG](../assets/architecture/icml26-cameranoise.svg) | 已精修 | 用两帧平移相机和静态两层深度算出示例重投影，近点位移大于远点 |
 | `candidate-selection-boundary-update` | [SVG](../assets/architecture/icml25-peaks.svg) | 已精修 | 固定示意嵌入中的样本、质心和候选位置，展示被选对象及更新前后边界 |
 | `same-token-bank-alternating-scope` | [SVG](../assets/architecture/cvpr25-vggt.svg) | 已精修 | 固定帧与 token 的位置和编号，以总框与逐帧边界表达两种交替注意力范围 |
 | `typed-tracker-state-residual-loop` | [SVG](../assets/architecture/iccv25-cotracker3.svg) | 待精修 | — |
 | `nested-granularity-budget-selector` | [SVG](../assets/architecture/iclr25-matryoshka.svg) | 待精修 | — |
-| `fixed-anchor-event-and-time-buffers` | [SVG](../assets/architecture/cvpr25-damsam.svg) | 待精修 | — |
+| `fixed-anchor-event-and-time-buffers` | [SVG](../assets/architecture/cvpr25-damsam.svg) | 已精修 | 固定初始化帧，以同一帧编号对比时间 FIFO、事件缓冲和近期缓冲 |
 | `multirate-quantization-residual-steps` | [SVG](../assets/architecture/iclr25-halle.svg) | 待精修 | — |
 | `fixed-cubemap-net-four-encodings` | [SVG](../assets/architecture/iccv25-dreamcube.svg) | 已精修 | 四个立方体展开图锁定同一面顺序，贯穿高亮正面，分别画外观、Z 深度、位置和已知掩码 |
-| `same-regions-paired-supervision-lanes` | [SVG](../assets/architecture/cvpr25-moge.svg) | 待精修 | — |
+| `same-regions-paired-supervision-lanes` | [SVG](../assets/architecture/cvpr25-moge.svg) | 已精修 | 全图与局部均复用相同的对应点，在预测及参照之间对齐比较 |
 | `local-frame-vector-alignment` | [SVG](../assets/architecture/iclr25-bunn.svg) | 待精修 | — |
 | `render-residual-backproject-to-primitive` | [SVG](../assets/architecture/cvpr26-anchorsplat.svg) | 待精修 | — |
 | `frame-then-patch-compression` | [SVG](../assets/architecture/icml25-longvu.svg) | 已精修 | 逐帧画出连续相似区域，整帧移除和保留帧上的局部 token 裁剪各自保留原槽 |
@@ -91,5 +91,5 @@
 | `source-coded-wavelet-band-recombine` | [SVG](../assets/architecture/iccv25-portrait-wavelet.svg) | 待精修 | — |
 | `disk-blocks-vs-shuffled-minibatches` | [SVG](../assets/architecture/icml26-scdataset.svg) | 待精修 | — |
 | `orthogonal-slice-stacks-into-volume` | [SVG](../assets/architecture/icml25-score-fusion.svg) | 待精修 | — |
-| `two-resolution-offset-forecast-windows` | [SVG](../assets/architecture/icml26-nest.svg) | 待精修 | — |
+| `two-resolution-offset-forecast-windows` | [SVG](../assets/architecture/icml26-nest.svg) | 已精修 | 区域与节点的轨迹对齐时间轴，凸显下一窗口的引导和后续区域预测 |
 | `axial-depthwise-kernels-gated-mix` | [SVG](../assets/architecture/icml26-pnp-corrector.svg) | 待精修 | — |
