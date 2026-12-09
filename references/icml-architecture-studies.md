@@ -71,3 +71,8 @@
 - [PMLR 论文](https://proceedings.mlr.press/v267/liu25bj.html) · Fig. 4，PDF 第 4 页。
 - **设计与布局**：用同一句话及同一图像贯穿前段嵌入、局部注意力、后段掩膜。词色延伸为掩膜边框和提示点；普通词也保留自己的位置。雪花贴在真正冻结的模型，火焰贴在唯一优化的嵌入，避免整页的训练状态变模糊。
 - **提取的组件**：`phrase-token-to-mask-strip`、`same-parameter-frozen-vs-optimized`。通用 SVG，无论文图像。
+### 12. WorldMirror · ICML 2026
+
+- [PMLR 论文](https://proceedings.mlr.press/v306/liu26cw.html) · Fig. 2，PDF 第 3 页。
+- **设计与布局**：左端按视图上下排列具体场景图，先验紧挨成小叠片；合并后保留每个视图的 token 包。聚合主干只画一次，右端按任务头展示同一个场景的点图、深度、法向和渲染等多种输出。图例贴到 token 发生的局部。
+- **提取的组件**：`per-view-modality-token-packet`、`same-scene-multi-head-gallery`。示例场景用几何线稿，实际应用优先替换为同场景的真实可公开输出。
