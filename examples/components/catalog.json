@@ -862,6 +862,19 @@
         "file": "icml26-worldmirror.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "布局",
+      "id": "alternating-role-round-swimlanes",
+      "name": "双角色交替迭代泳道",
+      "when": "预测器和评估器多轮交替，并且评估反馈会进入下一轮预测。",
+      "draw": "横轴按轮次、纵轴固定角色，预测与反馈用不同颜色的消息块；每条短垂线只跨到接收角色，再向右走到下一轮。输入只在起点画一次。",
+      "avoid": "不把评估返边跟训练梯度混用；不重复画若干整模型；分清同轮评价与跨轮回传。",
+      "aliases": "critic policy; turn; interaction timeline; 迭代纠错",
+      "asset": {
+        "file": "icml25-reper.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
