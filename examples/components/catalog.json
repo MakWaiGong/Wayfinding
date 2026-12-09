@@ -693,6 +693,32 @@
         "file": "icml26-turbogs.svg",
         "box": "0 0 180 92"
       }
+    },
+    {
+      "cat": "数据",
+      "id": "table-axis-transition",
+      "name": "表格列内／行内／样本间切换",
+      "when": "同一张表分阶段沿不同轴交互，表示的粒度从单元格变成整行或样本集合。",
+      "draw": "固定 rows=样本、cols=特征。先高亮一列并显示每格向量化，再高亮一行并聚成行表示，最后画行表示间交互。每一段标交互轴，不靠三个相同的 Transformer 框交代。",
+      "avoid": "只有一条轴时不套三阶段；列嵌入不等于整列池化，按代码保留单元格是否仍在。",
+      "aliases": "TabICL 表格 column row dataset 轴交互 行 列",
+      "asset": {
+        "file": "icml25-tabicl.svg",
+        "box": "0 0 190 86"
+      }
+    },
+    {
+      "cat": "算子",
+      "id": "visible-context-query-pair",
+      "name": "带标签上下文与无标签查询分区",
+      "when": "同次前向同时放入带标签的支持记录和待预测查询，但两类记录可读取信息不同。",
+      "draw": "按位置明确分组。标签小片只接上下文，查询侧留空标签槽；若需显示可见性就画允许边或掩码，并标真实遮蔽条件。",
+      "avoid": "推理时没有标签的样本不要画标签输入；不要把上下文样本称为这一步正在执行梯度训练。",
+      "aliases": "TabICL ICL support query 样本 in-context 标签 掩码 可见性",
+      "asset": {
+        "file": "icml25-tabicl.svg",
+        "box": "0 0 190 86"
+      }
     }
   ],
   "cases": [
