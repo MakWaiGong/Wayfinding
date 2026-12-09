@@ -68,7 +68,7 @@
 
 ![知识图数据与算子组件](assets/architecture/graph-tensors.svg)
 
-**[打开组件库网页](https://makwaigong.github.io/Wayfinding/examples/components/)**（可搜索 **61 个可编辑组件、94 条触发规则、62 张参考案例的画法索引**）。
+**[打开组件库网页](https://makwaigong.github.io/Wayfinding/examples/components/)**（可搜索 **62 个可编辑组件、95 条触发规则、62 张参考案例的画法索引**）。
 
 [ICML 逐篇拆解](references/icml-architecture-studies.md) · [组件目录与用法](assets/architecture/README.md) · [分布 SVG](assets/architecture/distribution.svg) · [图数据和算子 SVG](assets/architecture/graph-tensors.svg) · [架构图绘制与验收](references/architecture-figures.md)
 

@@ -183,3 +183,7 @@
 ![TRAJAN：查询点、跨帧轨迹与遮挡](icml25-trajan.svg)
 
 [TRAJAN 可编辑组件](icml25-trajan.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![CameraNoise：相邻机位变成图像重投影流](icml26-cameranoise.svg)
+
+[CameraNoise 可编辑组件](icml26-cameranoise.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。

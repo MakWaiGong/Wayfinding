@@ -1122,6 +1122,19 @@
         "file": "icml25-trajan.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "关系",
+      "id": "adjacent-camera-poses-to-flow-field",
+      "name": "前后机位合成边上的像素流",
+      "when": "连续时刻机位先成对求相对变化，再得到可作用于图像或噪声的空间流场。",
+      "draw": "两个时刻各保留一个标号机位，箭头放在时刻之间，接到明确的二维格点流场；流场里画不同方向和幅度的小运动箭头。输入的姿态、重投影流和被变换的内容用不同形状。",
+      "avoid": "不把机位变换画成物体本身形变，不用播放帧替代流场；若图上用同色箭头，只用于同一控制信号。",
+      "aliases": "camera extrinsics; relative pose; reprojection flow; control warp",
+      "asset": {
+        "file": "icml26-cameranoise.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [

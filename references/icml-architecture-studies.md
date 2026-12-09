@@ -202,3 +202,9 @@
 - [PMLR 论文](https://proceedings.mlr.press/v267/allen25a.html) · Fig. 1（第 2 页）、Fig. 2（第 4 页）。
 - **设计与布局**：架构图分轨迹编码器和查询点解码器，固定大小的运动 latent 是明确的交接物；查询一处，输出一条贯穿帧的轨迹及遮挡指标。机制画法可借 Fig. 1 让轨迹穿过帧，而非把轨迹变成抽象线条。原 Fig. 1 的红蓝表示重建误差，不表示遮挡。
 - **提取的组件**：`query-point-to-trajectory-with-occlusion`，将空间位置和可见性联合表达，节点和帧均为原创示例。
+
+## 33｜CameraNoise · ICML 2026
+
+- [PMLR 论文](https://proceedings.mlr.press/v306/zhao26l.html) · Fig. 2，PDF 第 3 页。
+- **设计与布局**：把两个相邻机位放同一组，先进坐标变换与重投影流；再区分普通噪声与由几何控制的带时序相关的噪声。图像内容、几何控制和模型输入不是同一种箭头或缩略图。真实视频帧只在入口/结果说明任务。
+- **提取的组件**：`adjacent-camera-poses-to-flow-field`，局部示意机位关系如何变成二维流场，不复制原图内容。
