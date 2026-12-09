@@ -914,6 +914,19 @@
         "file": "icml26-tsllm.svg",
         "box": "0 0 180 110"
       }
+    },
+    {
+      "cat": "表达",
+      "id": "fixed-tensor-three-axis-attention",
+      "name": "同一张量三轴扫描",
+      "when": "注意力或混合操作按张量轴拆开依次处理，需要让读者看清每层算的维度。",
+      "draw": "并列重复同一投影和同一尺寸的张量，三幅各高亮一条不同轴的切片或扫线。轴的顺序和层的顺序一一对应；其余轴保持淡色，不因操作改变摄像机。",
+      "avoid": "不要在不同小图旋转张量让同一视觉方向代表不同轴，不能画成三组数据或一次联合全维注意力。",
+      "aliases": "factorized axis attention; 3D tensor; variable temporal context; 轴向注意力",
+      "asset": {
+        "file": "icml26-baguan-ts.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [
