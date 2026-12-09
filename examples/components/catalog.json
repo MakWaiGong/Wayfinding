@@ -1096,6 +1096,19 @@
         "file": "icml25-infinity-video.svg",
         "box": "0 0 180 88"
       }
+    },
+    {
+      "cat": "算子",
+      "id": "routing-budget-row-column-joint",
+      "name": "路由：行定额、列定额、共同筛选",
+      "when": "路由可以每个输入选固定数、每个专家接固定数，或在整个矩阵上共同预算，需要明确三者区别。",
+      "draw": "固定同一个 Input × Expert 坐标网格，并排画三小格。第一幅行计数相同，第二幅列计数相同，第三幅只把总选中数标出来；在边上贴着轴写预算施加位置。",
+      "avoid": "不要让行、列对照交换轴的含义；不能用一条笼统 Top‑K 箭头代替不同的约束。",
+      "aliases": "MoE router; token choice; expert choice; shared budget; top-k matrix",
+      "asset": {
+        "file": "icml26-usmoe.svg",
+        "box": "0 0 180 88"
+      }
     }
   ],
   "cases": [

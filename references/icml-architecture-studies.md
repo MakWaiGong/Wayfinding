@@ -190,3 +190,9 @@
 - [PMLR 论文](https://proceedings.mlr.press/v267/santos25a.html) · Fig. 2，PDF 第 4 页。
 - **设计与布局**：先用“连续曲线／离散点”对比旧记忆和新片段；蓝与红贯穿采样与拼接，截点明确哪一段被压缩、哪一段新加入。更新后的连续表征才用一条新曲线，避免把整个记忆更新只画成方框和回线。
 - **提取的组件**：`compressed-history-append-and-refit`，用于需要区分事件新旧与表示转换的位置。
+
+## 31｜USMoE · ICML 2026
+
+- [PMLR 论文](https://proceedings.mlr.press/v306/do26b.html) · Fig. 2，PDF 第 5 页。
+- **设计与布局**：图左上下并排分别让一个 token 选专家、让一个专家选 token，图右把两维合一张着色矩阵。核心差异在预算/筛选沿着哪个轴，不需要重画三套专家网络。
+- **提取的组件**：`routing-budget-row-column-joint`。对照共用同一输入与专家坐标，示例预算为图元演示，不复刻论文路由。

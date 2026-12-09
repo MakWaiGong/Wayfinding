@@ -175,3 +175,7 @@
 ![∞-Video：压缩旧轨迹、追加新片段并回归](icml25-infinity-video.svg)
 
 [∞-Video 可编辑组件](icml25-infinity-video.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![USMoE：三类路由预算放到同一输入 × 专家坐标](icml26-usmoe.svg)
+
+[USMoE 可编辑组件](icml26-usmoe.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
