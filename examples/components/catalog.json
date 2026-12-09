@@ -1244,6 +1244,22 @@
       "venue": "ICCV",
       "paper": "DreamCube",
       "source": "https://openaccess.thecvf.com/content/ICCV2025/papers/Huang_DreamCube_RGB-D_Panorama_Generation_via_Multi-plane_Synchronization_ICCV_2025_paper.pdf#page=5"
+    },
+    {
+      "cat": "布局",
+      "id": "same-regions-paired-supervision-lanes",
+      "name": "监督用同来源区域匹配全局、局部、表面与掩膜",
+      "when": "预测和参考要按多个尺度、表示形式进行监督，且推理主干另有输出。",
+      "draw": "上排画推理主干和后处理；下排另用预测/参考两行。同一局部用同位编号或颜色贯穿全局形体、相同裁片及比较桥；各损失贴在匹配对象之间。",
+      "avoid": "不要暗示推理时会读真值；普通小窗只展开同一区域，不把不同尺度的面片画成来源独立的输入。",
+      "aliases": "local global supervision; loss alignment; train-only panel; same crop",
+      "asset": {
+        "file": "cvpr25-moge.svg",
+        "box": "0 0 206 112"
+      },
+      "venue": "CVPR",
+      "paper": "MoGe",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_MoGe_Unlocking_Accurate_Monocular_Geometry_Estimation_for_Open-Domain_Images_with_CVPR_2025_paper.pdf#page=4"
     }
   ],
   "cases": [
