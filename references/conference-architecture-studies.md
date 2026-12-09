@@ -97,3 +97,9 @@
 - [CVF 官方论文](https://openaccess.thecvf.com/content/ICCV2025/papers/Yu_Dynamic_Reconstruction_of_Hand-Object_Interaction_with_Distributed_Force-aware_Contact_Representation_ICCV_2025_paper.pdf#page=5) · Fig. 3(a–c)，PDF 第 5 页（会议页 8594）。
 - **设计与布局**：主图根据信息流有分有合：手、物分别重建，两种几何网格画在一起才进入接触优化。作者把相对能量与防穿透的标记贴到两个实体的接触界面，而非另凑两个公式框；对象解码器与手解码器分别留在下部展开。
 - **提取的组件**：`contact-fit-and-barrier-same-interface`。原创轮廓把两类接触条件画在同一界面；箭头只是优化方向示意，不是测量的力或论文数值。
+
+## TopoFormer · ICLR 2026
+
+- [ICLR 正式版](https://proceedings.iclr.cc/paper_files/paper/2026/file/716a5d5f4a0c411cf9a1d39118a674d1-Paper-Conference.pdf#page=6) · Fig. 4，第 6 页；参见 Fig. 1，第 3 页。
+- **设计与布局**：Fig. 4 把输入图放在顶端中轴，左右展开各自的扫描、拓扑序列和编码，再在下方中轴汇合。Fig. 1 具体说明节点筛选与边筛选如何从同一图切出序列。图元精简内部 Transformer 层，留下这个“中间起、两边下、回中间”的关系。
+- **提取的组件**：`same-source-mirrored-views-rejoin`，原创示意，可替换示例配色和对象。
