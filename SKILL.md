@@ -58,7 +58,7 @@ description: 为科研组会、阶段汇报、答辩和研究研讨整理证据�
 
 - 组织进展汇报时，查 [进展汇报模块设计稿](references/progress-modules.md)。按本次证据、受众和讨论目标选模块，不能套成固定目录。
 
-- 画算法架构、局部算子或机制图时，先读 [架构图绘制与验收](references/architecture-figures.md)。先核对源码与数据依赖，再拆组件、选素材，最后按实际展示尺寸与参考图对照。
+- 画算法架构、局部算子或机制图时，先读 [架构图绘制与验收](references/architecture-figures.md)。按「读代码取舍并提取灵感 → 排骨架并触发布局经验 → 设计组件并触发素材经验」三步走。组件优先复用已有库或找有出处的素材，不默认从零画。
 - 制作放映稿、动态图、交互 HTML 或逐页口播时，读 [放映与交付](references/presentation.md)。
 - 准备讨论、会后纪要或实验日志时，读 [研讨与进展](references/discussion.md)。
 
