@@ -58,8 +58,8 @@
 | `hierarchical-representation-taps` | [SVG](../assets/architecture/icml26-regen.svg) | 待精修 | — |
 | `asymmetric-bidirectional-token-align` | [SVG](../assets/architecture/icml25-open-det.svg) | 待精修 | — |
 | `mask-alpha-foreground-triptych` | [SVG](../assets/architecture/icml26-ghost.svg) | 已精修 | 用同一组像素计算二值轮廓、连续透明度与前景 RGB 乘透明度 |
-| `prune-branch-time-bands` | [SVG](../assets/architecture/icml26-prism-search.svg) | 待精修 | — |
-| `matched-block-stacks-different-tokens` | [SVG](../assets/architecture/icml26-prism-model-inference.svg) | 待精修 | — |
+| `prune-branch-time-bands` | [SVG](../assets/architecture/icml26-prism-search.svg) | 已精修 | 分叉和剪枝直接作用于示例 token 串，保留对象身份与共享前缀 |
+| `matched-block-stacks-different-tokens` | [SVG](../assets/architecture/icml26-prism-model-inference.svg) | 已精修 | 对齐共同算子与上下文接入位置，分辨注意力类型与结构、参数输出 |
 | `table-hyperedges-overlap` | [SVG](../assets/architecture/icml26-hint.svg) | 已精修 | 同一表的单元格逐一映射到节点，用重叠的行、列和分层表头轮廓区分超边 |
 | `tree-leaf-probability-strip` | [SVG](../assets/architecture/icml26-retreever.svg) | 已精修 | 用相乘的条件分支概率算查询叶权重，两条分布共用叶索引 |
 | `surface-node-curve-edge-lift` | [SVG](../assets/architecture/icml26-equicad.svg) | 已精修 | 三张曲面各自变成节点，三条彩色共享边逐一映射成连接 |
@@ -77,15 +77,15 @@
 | `fixed-cubemap-net-four-encodings` | [SVG](../assets/architecture/iccv25-dreamcube.svg) | 已精修 | 四个立方体展开图锁定同一面顺序，贯穿高亮正面，分别画外观、Z 深度、位置和已知掩码 |
 | `same-regions-paired-supervision-lanes` | [SVG](../assets/architecture/cvpr25-moge.svg) | 已精修 | 全图与局部均复用相同的对应点，在预测及参照之间对齐比较 |
 | `local-frame-vector-alignment` | [SVG](../assets/architecture/iclr25-bunn.svg) | 已精修 | 固定四节点的局部轴，扩散后局部相对方向一致但全局朝向仍不同 |
-| `render-residual-backproject-to-primitive` | [SVG](../assets/architecture/cvpr26-anchorsplat.svg) | 待精修 | — |
+| `render-residual-backproject-to-primitive` | [SVG](../assets/architecture/cvpr26-anchorsplat.svg) | 已精修 | 显示同一特征坐标的实际差值并连接到其对应三维高斯的更新 |
 | `frame-then-patch-compression` | [SVG](../assets/architecture/icml25-longvu.svg) | 已精修 | 逐帧画出连续相似区域，整帧移除和保留帧上的局部 token 裁剪各自保留原槽 |
 | `table-index-to-evidence-crop` | [SVG](../assets/architecture/icml26-disco.svg) | 已精修 | 按选中表行连接证据裁片，保留定位索引、列名与格内原值 |
 | `coarse-coded-cells-refill-finer-grid` | [SVG](../assets/architecture/iccv25-hpcm.svg) | 已精修 | 按两级网格实际嵌套复用位置，编号和着色追踪先编码与后填入的单元 |
 | `coindexed-geometry-texture-to-mesh` | [SVG](../assets/architecture/iclr25-gimdiffusion.svg) | 已精修 | 几何和颜色图用同一格索引，合成网格保留对应面与高亮 |
 | `motion-candidates-vote-in-offset-space` | [SVG](../assets/architecture/cvpr25-voteflow.svg) | 待精修 | — |
-| `local-primitive-set-composition` | [SVG](../assets/architecture/iccv25-gauupdate.svg) | 待精修 | — |
+| `local-primitive-set-composition` | [SVG](../assets/architecture/iccv25-gauupdate.svg) | 已精修 | 同色同编号追踪被分割的高斯子集，目标基础图元在合成后保持位置 |
 | `sample-length-adaptive-patch-width` | [SVG](../assets/architecture/iclr26-timeomni.svg) | 待精修 | — |
-| `slot-permutation-align-mask-pairs-before-fusion` | [SVG](../assets/architecture/cvpr26-mufasa.svg) | 待精修 | — |
+| `slot-permutation-align-mask-pairs-before-fusion` | [SVG](../assets/architecture/cvpr26-mufasa.svg) | 已精修 | 保持槽和同图遮罩配对随层重排，从对齐的同一列进入融合 |
 | `contact-fit-and-barrier-same-interface` | [SVG](../assets/architecture/iccv25-vitam-d.svg) | 待精修 | — |
 | `same-source-mirrored-views-rejoin` | [SVG](../assets/architecture/iclr26-topoformer.svg) | 待精修 | — |
 | `source-coded-wavelet-band-recombine` | [SVG](../assets/architecture/iccv25-portrait-wavelet.svg) | 已精修 | 分开参考低频与输入高频，所得初始信号由两组示例系数逆变换算出 |
