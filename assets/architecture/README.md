@@ -75,3 +75,7 @@
 ![TabICL：表格轴切换与带标签上下文原创示意](icml25-tabicl.svg)
 
 [TabICL 可编辑组件](icml25-tabicl.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![DD3D：标签先于部件点集与组装原创示意](icml25-dd3d.svg)
+
+[DD3D 可编辑组件](icml25-dd3d.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
