@@ -1,6 +1,22 @@
 {
   "rules": [
     {
+      "cat": "算子",
+      "id": "point-cloud-to-knn-graph",
+      "name": "点云 → KNN 图：同一根节点的跨视图邻居",
+      "when": "同一批实体在不同空间按距离建图，需要看见哪条边因距离定义而变。",
+      "draw": "左侧保留各自坐标和相同 ID，按真实距离计算近邻；右侧锁定节点布局，突出根节点在两路实际选中的出邻居。缩短图与下游算子之间的连接。",
+      "avoid": "不要只放两张现成图，不要只用颜色认同一节点，不把右侧固定拓扑布局误称为观测坐标。",
+      "aliases": "point cloud; kNN graph; paired neighborhood; expression and spatial graph",
+      "asset": {
+        "file": "point-cloud-knn.svg",
+        "box": "0 0 500 164"
+      },
+      "venue": "KDD",
+      "paper": "spClust",
+      "source": "https://doi.org/10.1145/3770855.3818990"
+    },
+    {
       "id": "stage-rail",
       "cat": "布局",
       "name": "全局阶段带",
