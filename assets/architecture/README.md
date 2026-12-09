@@ -119,3 +119,7 @@
 ![TsLLM：多模态交错输入、共享主干和双路解码](icml26-tsllm.svg)
 
 [TsLLM 可编辑组件](icml26-tsllm.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
+
+![Baguan-TS：固定投影下的三轴注意力](icml26-baguan-ts.svg)
+
+[Baguan-TS 可编辑组件](icml26-baguan-ts.svg) · [逐篇拆解](../../references/icml-architecture-studies.md)。
