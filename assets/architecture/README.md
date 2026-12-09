@@ -215,3 +215,7 @@
 ![DreamCube：固定展开拓扑的 RGB、深度、位置、掩膜对齐](iccv25-dreamcube.svg)
 
 [DreamCube 可编辑组件](iccv25-dreamcube.svg) · [ICCV 逐篇拆解](../../references/conference-architecture-studies.md)。
+
+![MoGe：监督用同来源区域匹配全局、局部、表面与掩膜](cvpr25-moge.svg)
+
+[MoGe 可编辑组件](cvpr25-moge.svg) · [CVPR 逐篇拆解](../../references/conference-architecture-studies.md)。
