@@ -2,7 +2,7 @@
 
 不是看到模型名就套图。先定位**当前要表达的关系或绘图卡点**，命中「什么时候用」且没有落在「别用」里，再选组件。先选影响主线的一条；次级问题只组合必要的做法。有 SVG 的先复用并改数据；标「画法」的按本页重画，默认不生图。不要用外观推断论文的真实实现。
 
-本表有 50 条，涵盖整图布局、依赖关系、数据、算子和证据。相关训练素材见 [案例盘点](architecture-case-index.md)。
+本表有 52 条，涵盖整图布局、依赖关系、数据、算子和证据。相关训练素材见 [案例盘点](architecture-case-index.md)。
 
 ## 布局
 
@@ -49,6 +49,8 @@
 | `identity-center` · 身份中心 | 需明确区分簇的代表位置和实际样本 | 同一身份用同一中心标记，不改变含义 | 不是采样点或显著性标记 | [SVG](../assets/architecture/distribution.svg) |
 | `distribution-boundary` · 分布边界 | 读者必须看见范围、方向或重叠而不仅是中心 | 浅填色加细虚线，重叠处能辨认 | 没有统计定义不叫置信椭圆 | [SVG](../assets/architecture/distribution.svg) |
 | `domain-gap-band` · 域间隔带 | 对照要直观看出两域分开与部分交叠 | 只在有示意间隔的面板画窄带，统一参考系 | 不暗示可量化距离或对齐成功 | [SVG](../assets/architecture/distribution.svg) |
+| `database-store` · 数据库／持久存储 | 输入或中间状态来自明确的可持久存储数据源 | 用圆柱叠层及数据名称；注明读写方向 | 普通张量、缓存或训练批次别默认画成数据库 | [SVG](../assets/architecture/storage.svg) |
+| `database-lookup` · 数据库检索 | 步骤对某存储执行筛选、查找或查询 | 数据库圆柱加放大镜，另标 query、filter 或 lookup 及返回的数据 | 仅载入整库时用无放大镜版；不暗示向量检索 | [SVG](../assets/architecture/storage.svg) |
 
 ## 算子
 
