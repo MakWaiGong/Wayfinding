@@ -1414,6 +1414,22 @@
       "venue": "CVPR",
       "paper": "MUFASA",
       "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Bock_MUFASA_A_Multi-Layer_Framework_for_Slot_Attention_CVPR_2026_paper.pdf#page=4"
+    },
+    {
+      "cat": "表达",
+      "id": "contact-fit-and-barrier-same-interface",
+      "name": "贴合与防穿透标在同一接触界面",
+      "when": "需说明两个几何体如何在接触面上协同优化，包含相对贴合条件和防穿透约束。",
+      "draw": "把物体和接触体都画成可识别的轮廓，同一界面旁以两组方向与颜色图区分两种约束；用小放大只展开发生冲突的位置。图例明确箭头表示约束方向还是测得的力。",
+      "avoid": "不把两种约束都落到并列损失框；没有测量时，不把示意箭头画成带物理标度的力向量。",
+      "aliases": "contact geometry; barrier constraint; attraction repulsion; same surface annotation",
+      "asset": {
+        "file": "iccv25-vitam-d.svg",
+        "box": "0 0 190 92"
+      },
+      "venue": "ICCV",
+      "paper": "ViTaM-D",
+      "source": "https://openaccess.thecvf.com/content/ICCV2025/papers/Yu_Dynamic_Reconstruction_of_Hand-Object_Interaction_with_Distributed_Force-aware_Contact_Representation_ICCV_2025_paper.pdf#page=5"
     }
   ],
   "cases": [

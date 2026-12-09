@@ -91,3 +91,9 @@
 - 来源：[CVF 正式论文](https://openaccess.thecvf.com/content/CVPR2026/papers/Bock_MUFASA_A_Multi-Layer_Framework_for_Slot_Attention_CVPR_2026_paper.pdf#page=4)，Fig. 3(a–c)，PDF 第 4 页。
 - **设计与布局**：原图用同一张图像的彩色 attention mask 随每套 slots 前后出现，让重排可以被核对；把重排 (b) 和融合 (c) 分框，避免认为直接对同索引求和。融合后 slots 和 masks 仍分别读出。此图元只演示重排语义，不复刻论文中相邻层配对求和。
 - **提取的组件**：`slot-permutation-align-mask-pairs-before-fusion`。原创可编辑示意，不包含原图或实测数据。
+
+## ViTaM-D · ICCV 2025
+
+- [CVF 官方论文](https://openaccess.thecvf.com/content/ICCV2025/papers/Yu_Dynamic_Reconstruction_of_Hand-Object_Interaction_with_Distributed_Force-aware_Contact_Representation_ICCV_2025_paper.pdf#page=5) · Fig. 3(a–c)，PDF 第 5 页（会议页 8594）。
+- **设计与布局**：主图根据信息流有分有合：手、物分别重建，两种几何网格画在一起才进入接触优化。作者把相对能量与防穿透的标记贴到两个实体的接触界面，而非另凑两个公式框；对象解码器与手解码器分别留在下部展开。
+- **提取的组件**：`contact-fit-and-barrier-same-interface`。原创轮廓把两类接触条件画在同一界面；箭头只是优化方向示意，不是测量的力或论文数值。

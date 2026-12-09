@@ -259,3 +259,7 @@
 ![MUFASA：槽位配掩膜先按对象重排再融合](cvpr26-mufasa.svg)
 
 [MUFASA 可编辑组件](cvpr26-mufasa.svg) · [CVPR 逐篇拆解](../../references/conference-architecture-studies.md)。
+
+![ViTaM-D：贴合与防穿透约束共用接触界面](iccv25-vitam-d.svg)
+
+[ViTaM-D 可编辑组件](iccv25-vitam-d.svg) · [ICCV 逐篇拆解](../../references/conference-architecture-studies.md)。
