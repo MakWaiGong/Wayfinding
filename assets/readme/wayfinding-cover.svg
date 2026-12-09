@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<title id="title">问渡 / Wayfinding</title><desc id="desc">暗蓝海图上，一条由金色路标相连的寻路航线。</desc>
+<defs><linearGradient id="sea" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#101d29"/><stop offset="1" stop-color="#16343e"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#c9e4dd" opacity=".10"/></pattern></defs>
+<path fill="url(#sea)" d="M0 0h1200v430H0z"/><path fill="url(#grid)" d="M0 0h1200v430H0z"/>
+<g fill="none" stroke="#78aaa7" opacity=".36" transform="translate(500 -100) rotate(-14 450 260)">
+<path d="M-50 377Q130 341 202 215T525 78T850 175"/><path d="M-45 399Q147 367 222 232T531 102T855 203"/><path d="M-40 422Q159 392 244 245T540 129T864 226"/><path d="M-30 443Q169 420 262 270T559 153T873 252"/><path d="M-20 465Q189 445 280 286T572 176T884 274"/><path d="M-5 490Q208 470 297 313T594 200T890 299"/><path d="M2 515Q234 498 325 329T612 228T901 324"/><path d="M12 540Q256 520 340 352T627 252T909 348"/>
+</g>
+<path d="M603 315Q701 322 785 242T925 173T1063 86" fill="none" stroke="#f2cd8e" stroke-width="2.4" stroke-dasharray="5 8"/>
+<g fill="#f2cd8e"><circle cx="603" cy="315" r="5"/><circle cx="785" cy="242" r="5"/><circle cx="925" cy="173" r="5"/><circle cx="1063" cy="86" r="5"/></g>
+<circle cx="1063" cy="86" r="15" fill="none" stroke="#f2cd8e" opacity=".65"/>
+<path d="M78 67h52M78 363h420" stroke="#f2cd8e" opacity=".68"/>
+<g font-family="Georgia, 'Noto Serif CJK SC', 'Songti SC', serif" fill="#f7f2df">
+<text x="77" y="171" font-size="90" letter-spacing="12">问渡</text>
+<text x="82" y="227" font-size="31" letter-spacing="8">WAYFINDING</text>
+<text x="82" y="310" font-size="24" letter-spacing="3">以证据为路标，经讨论辨方向</text>
+</g>
+</svg>
