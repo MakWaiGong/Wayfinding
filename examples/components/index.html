@@ -48,7 +48,8 @@ let data,mode='元素组件',group='全部元素',cat='全部';
 const $=id=>document.getElementById(id);
 const make=(tag,s,cls)=>{const e=document.createElement(tag);if(s!=null)e.textContent=s;if(cls)e.className=cls;return e};
 const buttons=(box,items,selected,call,local=false)=>{box.replaceChildren();items.forEach(x=>{let b=make('button',x);b.type='button';b.setAttribute('aria-pressed',String(x===selected));b.onclick=()=>{call(x);if(!local)render()};box.append(b)})};
-const has=(obj,q)=>{const hay=JSON.stringify(obj).toLocaleLowerCase();return q.every(k=>hay.includes(k));};
+const searchText=s=>s.normalize("NFKC").toLocaleLowerCase().replace(/\s*×\s*/gu,"×");
+const has=(obj,q)=>{const hay=searchText(JSON.stringify(obj));return q.every(k=>hay.includes(k));};
 const btns=['技法思路','元素组件'];
 const svgNS='http://www.w3.org/2000/svg';
 function card(o,showAsset=true){
@@ -103,7 +104,7 @@ function render(){
  buttons($('tabs'),btns,mode,v=>{mode=v;group='全部元素';cat='全部'});
  $('case-mode').setAttribute('aria-pressed',String(mode==='参考案例'));
  buttons($('groups'),mode==='元素组件'?groups:[],group,v=>{group=v;cat='全部'});
- const q=$('q').value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
+ const q=searchText($('q').value).trim().split(/\s+/).filter(Boolean);
  let all,source=[];
  if(mode==='元素组件'){all=group==='科研素材'?[]:data.rules.filter(x=>x.asset);source=group==='绘图图元'?[]:data.external;}
  else if(mode==='技法思路'){all=data.rules;}
